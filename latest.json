@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T20:35:05.582655+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-04\n\n🔑 Today in 3\n- 台灣 10 月出口年增率達 58.9%，資通與視聽產品及電子零組件均呈現較大幅度成長。\n- 美國 10 月 Core PCE 年增率為 3.26%，結合前次 FOMC 聲明顯示通膨壓力仍持續存在。\n- 外資於 12 月 4 日在台股淨賣超 412 億元，當日新台幣對美元匯率收在 32.981。\n\n🌐 Cross-Market\n- 美債市場：美國 10 年期公債殖利率微升 1.0 bps 至 5.08%。\n- 美股市場（⚠️ 資料涵蓋至 12 月 2 日）：標普 500 指數收在 7401.26 點，與那斯達克指數收在 24773.02 點呈現分歧。\n- 原油市場（⚠️ 資料涵蓋至 12 月 1 日）：WTI 原油收在每桶 86.72 美元，Brent 原油收在每桶 98.28 美元。\n- AI 企業動態：Google 推出 Gemini API 中途指令更新功能，OpenAI 則與 Intuit 合作打造 NightFalcon 安全自動化工具。\n- 台灣市場：台股加權指數 12 月 3 日收在 42043.09 點；台積電 12 月 4 日收盤價為 2260 元。\n\n🚨 Event Focus\n- 台灣出口統計（估計發布窗口：12-08）：關注最新外需數據與相關電子品項出口走勢。\n- 美國 CPI 物價指數（估計發布窗口：12-10）：觀察通膨數據對貨幣政策預期的潛在影響。\n\n👀 Watch Next\n- 官方外需與貿易數據：持續追蹤即將估計發布的台灣出口統計，評估整體出口品項年增變化情況。\n- 個股與產業基本面：針對個別企業營運狀況，等待公司官方發布之營收、財報或財測數據獨立驗證。\n\n🎯 Bottom Line\n當前市場呈現台灣出口高成長與美國通膨居高並存的情況，同時籌碼面出現外資單日賣超動向。後續需密切關注美國通膨數據公布及企業官方營運報告。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T13:43:37.126806+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-05\n\n🔑 Today in 3\n1. 科技股出現調整，Nasdaq 指數下跌 2.37%，台股加權指數於 12/04 同步下跌 1,079.63 點。\n2. 台灣 10 月出口年增 58.9%，其中資通與視聽產品年增 72.9%，展現外需擴張趨勢。\n3. 美國 10 月 Core PCE 年增 3.26% 顯示通膨仍有黏性，配合 11 月非農就業月減 6 千人，市場維持對勞動市場與通膨走勢的雙向觀察。\n\n🌐 Cross-Market\n* Fed與總體經濟：FOMC 10月會議將基準利率維持在 3.75% 至 4.00% 區間；美國 10 年期公債殖利率（⚠️ 12/03 資料）收在 5.08%（上升 1.0 bps）。\n* 能源市場：原油期貨走勢分化（🔴 12/01 資料），WTI 上漲 4.77% 至每桶 86.72 美元，Brent 下跌 0.86% 至每桶 98.28 美元；截至 11/27 當週 EIA 原油庫存增加 3.3 百萬桶。\n* 台灣市場籌碼：12/04 外資在台股賣超 412 億元，三大法人合計賣超 387 億元，美元兌新台幣匯率收在 32.981（微升 0.11%）。\n* AI企業動態：OpenAI 推出加州公務機關推廣方案與企業應用案例，Google 發表 Gemini API 中途指令更新功能，Meta 則公布 Muse Charm 硬體裝置與歐盟 WhatsApp 跨平台群組功能。\n\n🚨 Event Focus\n* 台灣預計於 12/08（估計發布窗口）公布 11 月出口統計，市場關注外需擴張動能是否延續。\n* 美國預計於 12/10（估計發布窗口）公布 11 月 CPI 數據，將提供最新物價走勢與利率政策預期線索。\n\n👀 Watch Next\n1. 觀察 12/09 EIA 週度石油庫存報告與後續物價數據，追蹤能源庫存變化與通膨政策環境。\n2. 台灣整體出口數據作為總體外需線索，個別企業營收與獲利走勢仍需獨立等待各公司官方財報與營收公告驗證。\n\n🎯 Bottom Line\n目前市場呈現通膨黏性與科技資產價格波動並存的狀態。核心觀察聚焦於物價走勢與外需貿易數據，主要不確定性來自總體通膨降溫進程及外資資金籌碼動向。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 38,
@@ -10,6 +10,12 @@
   },
   "signals": {
     "signals": [
+      {
+        "name": "Nasdaq",
+        "score": 2,
+        "direction": "down",
+        "evidence": "-2.37%"
+      },
       {
         "name": "Taiwan Exports YoY",
         "score": 2,
@@ -25,14 +31,8 @@
       {
         "name": "S&P 500",
         "score": 0,
-        "direction": "down",
-        "evidence": "-0.04%"
-      },
-      {
-        "name": "Nasdaq",
-        "score": 0,
         "direction": "up",
-        "evidence": "+0.34%"
+        "evidence": "+0.06%"
       },
       {
         "name": "US 10Y",
@@ -48,6 +48,12 @@
       }
     ],
     "notable": [
+      {
+        "name": "Nasdaq",
+        "score": 2,
+        "direction": "down",
+        "evidence": "-2.37%"
+      },
       {
         "name": "Taiwan Exports YoY",
         "score": 2,
@@ -76,16 +82,16 @@
       "evidence": "YoY +58.9%"
     },
     {
+      "name": "Labor Cooling",
+      "score": 1,
+      "label": "mixed",
+      "evidence": "unemployment 4.0%, -0.1 pp; NFP monthly -6k"
+    },
+    {
       "name": "Taiwan Foreign Flow",
       "score": 1,
       "label": "net-sell",
       "evidence": "-412 億元"
-    },
-    {
-      "name": "Labor Cooling",
-      "score": 0,
-      "label": "not-confirmed",
-      "evidence": "unemployment 4.1%, -0.1 pp; NFP monthly +165k"
     },
     {
       "name": "Oil Inventory Signal",
@@ -99,7 +105,7 @@
       "date": "2026-12-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "priority": "WATCH",
       "related_data": [
         "Taiwan Exports",
@@ -112,7 +118,7 @@
       "date": "2026-12-09",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 5,
+      "days_ahead": 4,
       "priority": "WATCH",
       "related_data": [
         "WTI",
@@ -124,7 +130,7 @@
       "date": "2026-12-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 6,
+      "days_ahead": 5,
       "priority": "WATCH",
       "related_data": [
         "CPI",
@@ -135,7 +141,7 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 24,
+      "days_ahead": 23,
       "priority": "MONITOR",
       "related_data": [
         "PCE",
@@ -238,11 +244,11 @@
         {
           "label": "Unemployment rate",
           "status": "available",
-          "date": "2026-10",
+          "date": "2026-11",
           "frequency": "monthly",
-          "value": 4.1,
-          "value_text": "4.1%",
-          "change_pp": -0.10000000000000053,
+          "value": 4.0,
+          "value_text": "4.0%",
+          "change_pp": -0.09999999999999964,
           "source": "BLS",
           "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000",
           "series_id": "LNS14000000",
@@ -251,11 +257,11 @@
         {
           "label": "Nonfarm payrolls",
           "status": "available",
-          "date": "2026-10",
+          "date": "2026-11",
           "frequency": "monthly",
-          "value": 159293.0,
-          "value_text": "159,293k payroll level",
-          "change_thousands": 165.0,
+          "value": 159209.0,
+          "value_text": "159,209k payroll level",
+          "change_thousands": -6.0,
           "source": "BLS",
           "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CES0000000001",
           "series_id": "CES0000000001",
@@ -1558,7 +1564,7 @@
         "title": "總體經濟脈動",
         "source": "BLS / BEA via FRED",
         "date": "",
-        "fact": "CPI 2026-10：MoM +0.35%；核心 PCE 2026-10：YoY +3.26%；失業率 2026-10：4.1%；非農就業月變動 2026-10：+165k",
+        "fact": "CPI 2026-10：MoM +0.35%；核心 PCE 2026-10：YoY +3.26%；失業率 2026-11：4.0%；非農就業月變動 2026-11：-6k",
         "context": "通膨與就業資料提供 Fed 雙重使命的當期背景，也可搭配 US 10Y 的變化觀察市場利率環境。",
         "limits": "不同資料的發布月份可能不同，不能把不同期別直接視為同一天的因果關係。",
         "original_title": "Macro Pulse",
@@ -1579,6 +1585,16 @@
     ],
     "AI / Tech": [
       {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
+        "date": "2026-12-04",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Expanding AI access for California’s public servants",
+        "original_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      },
+      {
         "title": "Meta 官方 AI / 科技更新",
         "source": "Meta",
         "date": "2026-12-04",
@@ -1587,6 +1603,16 @@
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
         "original_title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
         "original_summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements und..."
+      },
+      {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
+        "date": "2026-12-04",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Sierra completes 3 months of work in 2 days with Codex",
+        "original_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
       },
       {
         "title": "Google 官方 AI / 科技更新",
@@ -1617,26 +1643,6 @@
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
         "original_title": "Meet Muse Charm, the First Device Made Just for Your Muse",
         "original_summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom ."
-      },
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-03",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "original_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-      },
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-03",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "How we measure alignment",
-        "original_summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
       }
     ],
     "Taiwan": [
@@ -1719,30 +1725,30 @@
       "ok": true,
       "data": {
         "latest": {
+          "date": "2026-12-03",
+          "value": 7405.98
+        },
+        "previous": {
           "date": "2026-12-02",
           "value": 7401.26
         },
-        "previous": {
-          "date": "2026-12-01",
-          "value": 7404.2
-        },
-        "change": -2.9399999999996,
-        "change_pct": -0.039707193214656544
+        "change": 4.719999999999345,
+        "change_pct": 0.06377292515057362
       }
     },
     "Nasdaq Composite": {
       "ok": true,
       "data": {
         "latest": {
+          "date": "2026-12-04",
+          "value": 24186.78
+        },
+        "previous": {
           "date": "2026-12-03",
           "value": 24773.02
         },
-        "previous": {
-          "date": "2026-12-02",
-          "value": 24689.01
-        },
-        "change": 84.01000000000204,
-        "change_pct": 0.3402728582474633
+        "change": -586.2400000000016,
+        "change_pct": -2.3664454313604137
       }
     },
     "WTI": {
@@ -1790,17 +1796,17 @@
         "trends": [
           {
             "label": "S&P 500",
-            "latest_date": "2026-12-02",
-            "latest_value": 7401.26,
-            "ret_5": 2.7797180704587787,
-            "ret_20": -2.215111270828597
+            "latest_date": "2026-12-03",
+            "latest_value": 7405.98,
+            "ret_5": 3.1074319413931626,
+            "ret_20": -3.6760823138612695
           },
           {
             "label": "Nasdaq Composite",
-            "latest_date": "2026-12-03",
-            "latest_value": 24773.02,
-            "ret_5": 5.0336219250566065,
-            "ret_20": -3.7436699847803685
+            "latest_date": "2026-12-04",
+            "latest_value": 24186.78,
+            "ret_5": 0.23738577260199686,
+            "ret_20": -0.5273288093769326
           },
           {
             "label": "WTI Spot",
@@ -2155,12 +2161,28 @@
         "source": "Official company news",
         "items": [
           {
+            "source": "OpenAI",
+            "date": "2026-12-04",
+            "title": "Expanding AI access for California’s public servants",
+            "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+            "link": "https://openai.com/index/expanding-ai-access-california-government",
+            "sort_key": 1796400000.0
+          },
+          {
             "source": "Meta",
             "date": "2026-12-04",
             "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
             "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out one-to-one messaging. Today we’re taking the next step and starting to roll out third-party group chats. WhatsApp users in Europe who have turned on third-party chats can now start a...",
             "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
             "sort_key": 1796378425.0
+          },
+          {
+            "source": "OpenAI",
+            "date": "2026-12-04",
+            "title": "Sierra completes 3 months of work in 2 days with Codex",
+            "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+            "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+            "sort_key": 1796342400.0
           },
           {
             "source": "Google",
@@ -2185,22 +2207,6 @@
             "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .",
             "link": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
             "sort_key": 1796306427.0
-          },
-          {
-            "source": "OpenAI",
-            "date": "2026-12-03",
-            "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-            "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-            "link": "https://openai.com/business/customer-stories/intuit",
-            "sort_key": 1796306400.0
-          },
-          {
-            "source": "OpenAI",
-            "date": "2026-12-03",
-            "title": "How we measure alignment",
-            "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-            "link": "https://openai.com/index/how-we-measure-alignment",
-            "sort_key": 1796299200.0
           }
         ],
         "source_status": {
@@ -2298,14 +2304,14 @@
         "source": "BLS",
         "series_id": "LNS14000000",
         "latest": {
+          "date": "2026-11",
+          "value": 4.0
+        },
+        "previous": {
           "date": "2026-10",
           "value": 4.1
         },
-        "previous": {
-          "date": "2026-09",
-          "value": 4.2
-        },
-        "change_pp": -0.10000000000000053
+        "change_pp": -0.09999999999999964
       }
     },
     "Nonfarm Payrolls": {
@@ -2314,14 +2320,14 @@
         "source": "BLS",
         "series_id": "CES0000000001",
         "latest": {
-          "date": "2026-10",
-          "value": 159293.0
+          "date": "2026-11",
+          "value": 159209.0
         },
         "previous": {
-          "date": "2026-09",
-          "value": 159128.0
+          "date": "2026-10",
+          "value": 159215.0
         },
-        "change_thousands": 165.0
+        "change_thousands": -6.0
       }
     },
     "PCE": {
@@ -3079,11 +3085,11 @@
       "ok": true,
       "data": {
         "source": "TWSE OpenAPI",
-        "date": "1151203",
-        "close": "42043.09",
-        "direction": "+",
-        "change": "791.08",
-        "change_pct": "1.92"
+        "date": "1151204",
+        "close": "40963.46",
+        "direction": "-",
+        "change": "1,079.63",
+        "change_pct": "-2.57"
       }
     },
     "TAIEX History": {
