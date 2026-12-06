@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-05",
-  "generated_at": "2026-12-05T13:43:37.126806+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-05\n\n🔑 Today in 3\n1. 科技股出現調整，Nasdaq 指數下跌 2.37%，台股加權指數於 12/04 同步下跌 1,079.63 點。\n2. 台灣 10 月出口年增 58.9%，其中資通與視聽產品年增 72.9%，展現外需擴張趨勢。\n3. 美國 10 月 Core PCE 年增 3.26% 顯示通膨仍有黏性，配合 11 月非農就業月減 6 千人，市場維持對勞動市場與通膨走勢的雙向觀察。\n\n🌐 Cross-Market\n* Fed與總體經濟：FOMC 10月會議將基準利率維持在 3.75% 至 4.00% 區間；美國 10 年期公債殖利率（⚠️ 12/03 資料）收在 5.08%（上升 1.0 bps）。\n* 能源市場：原油期貨走勢分化（🔴 12/01 資料），WTI 上漲 4.77% 至每桶 86.72 美元，Brent 下跌 0.86% 至每桶 98.28 美元；截至 11/27 當週 EIA 原油庫存增加 3.3 百萬桶。\n* 台灣市場籌碼：12/04 外資在台股賣超 412 億元，三大法人合計賣超 387 億元，美元兌新台幣匯率收在 32.981（微升 0.11%）。\n* AI企業動態：OpenAI 推出加州公務機關推廣方案與企業應用案例，Google 發表 Gemini API 中途指令更新功能，Meta 則公布 Muse Charm 硬體裝置與歐盟 WhatsApp 跨平台群組功能。\n\n🚨 Event Focus\n* 台灣預計於 12/08（估計發布窗口）公布 11 月出口統計，市場關注外需擴張動能是否延續。\n* 美國預計於 12/10（估計發布窗口）公布 11 月 CPI 數據，將提供最新物價走勢與利率政策預期線索。\n\n👀 Watch Next\n1. 觀察 12/09 EIA 週度石油庫存報告與後續物價數據，追蹤能源庫存變化與通膨政策環境。\n2. 台灣整體出口數據作為總體外需線索，個別企業營收與獲利走勢仍需獨立等待各公司官方財報與營收公告驗證。\n\n🎯 Bottom Line\n目前市場呈現通膨黏性與科技資產價格波動並存的狀態。核心觀察聚焦於物價走勢與外需貿易數據，主要不確定性來自總體通膨降溫進程及外資資金籌碼動向。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T13:27:40.532947+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-06\n\n🔑 Today in 3\n科技股最新可得收盤呈現拉回，Nasdaq 指數下跌 2.37%（⚠️ 資料較舊），標普 500 指數則微幅收高 0.06%。\n台灣 10 月出口年增 58.9% 展現成長動能，然 12 月 4 日台股加權指數下跌 1,079.63 點，外資賣超 412 億元。\n美國 10 月 PCE 年增 3.84% 顯示通膨壓力仍存，配合 11 月非農就業減少 6,000 人與失業率 4.0%，勞動市場呈現交錯訊號。\n\n🌐 Cross-Market\n- 美國聯準會維持基準利率於 3.75% 至 4.00% 區間，10 年期美債殖利率收在 5.08%（⚠️ 資料較舊），單日微幅上升 1.0 bps。\n- 原油市場中，WTI 原油每桶報 86.72 美元（⚠️ 資料較舊），與 Brent 原油每桶 98.28 美元走勢呈現分歧。\n- 台灣 10 月資通與視聽產品出口年增 72.9%、電子零組件年增 61.4%，提供外需表現線索。\n- AI 產業方面，OpenAI 與 Anthropic 發布後量子密碼學安全聯合聲明，Meta 則發表 Muse Charm 裝置及歐洲 WhatsApp 跨平台群組功能。\n\n🚨 Event Focus\n- 台灣出口數據：預計發布時間落在 12 月 8 日（估計發布窗口），為觀察最新外需動向的重要指標。\n- 美國 CPI 通膨數據：估計發布窗口為 12 月 10 日，將影響市場對後續貨幣政策路徑的方向性預期。\n\n👀 Watch Next\n- 追蹤即將公布的台灣官方出口統計與美國 CPI 數據，評估整體外需變化及通膨走勢。\n- 個別企業之實際訂單、營收與資本支出狀況，需等待各公司後續官方財報與營收公告獨立驗證。\n\n🎯 Bottom Line\n當前市場主線聚焦於通膨數據與經濟動能交錯之影響，最新數據顯示資產價格修正與法人籌碼調節同時出現。行情走勢仍受後續官方通膨數據及總體經濟指標變化所約束。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 38,
@@ -105,8 +105,8 @@
       "date": "2026-12-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 3,
-      "priority": "WATCH",
+      "days_ahead": 2,
+      "priority": "HIGH",
       "related_data": [
         "Taiwan Exports",
         "TAIEX",
@@ -118,7 +118,7 @@
       "date": "2026-12-09",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "priority": "WATCH",
       "related_data": [
         "WTI",
@@ -130,7 +130,7 @@
       "date": "2026-12-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 5,
+      "days_ahead": 4,
       "priority": "WATCH",
       "related_data": [
         "CPI",
@@ -141,7 +141,7 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 23,
+      "days_ahead": 22,
       "priority": "MONITOR",
       "related_data": [
         "PCE",
@@ -1587,6 +1587,16 @@
       {
         "title": "OpenAI 官方 AI / 科技更新",
         "source": "OpenAI",
+        "date": "2026-12-05",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "original_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      },
+      {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
         "date": "2026-12-04",
         "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
         "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
@@ -1603,16 +1613,6 @@
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
         "original_title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
         "original_summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements und..."
-      },
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-04",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Sierra completes 3 months of work in 2 days with Codex",
-        "original_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
       },
       {
         "title": "Google 官方 AI / 科技更新",
@@ -2162,6 +2162,14 @@
         "items": [
           {
             "source": "OpenAI",
+            "date": "2026-12-05",
+            "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+            "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+            "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "sort_key": 1796461200.0
+          },
+          {
+            "source": "OpenAI",
             "date": "2026-12-04",
             "title": "Expanding AI access for California’s public servants",
             "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -2175,14 +2183,6 @@
             "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out one-to-one messaging. Today we’re taking the next step and starting to roll out third-party group chats. WhatsApp users in Europe who have turned on third-party chats can now start a...",
             "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
             "sort_key": 1796378425.0
-          },
-          {
-            "source": "OpenAI",
-            "date": "2026-12-04",
-            "title": "Sierra completes 3 months of work in 2 days with Codex",
-            "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-            "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-            "sort_key": 1796342400.0
           },
           {
             "source": "Google",
