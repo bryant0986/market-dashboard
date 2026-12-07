@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-06",
-  "generated_at": "2026-12-06T13:27:40.532947+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-06\n\n🔑 Today in 3\n科技股最新可得收盤呈現拉回，Nasdaq 指數下跌 2.37%（⚠️ 資料較舊），標普 500 指數則微幅收高 0.06%。\n台灣 10 月出口年增 58.9% 展現成長動能，然 12 月 4 日台股加權指數下跌 1,079.63 點，外資賣超 412 億元。\n美國 10 月 PCE 年增 3.84% 顯示通膨壓力仍存，配合 11 月非農就業減少 6,000 人與失業率 4.0%，勞動市場呈現交錯訊號。\n\n🌐 Cross-Market\n- 美國聯準會維持基準利率於 3.75% 至 4.00% 區間，10 年期美債殖利率收在 5.08%（⚠️ 資料較舊），單日微幅上升 1.0 bps。\n- 原油市場中，WTI 原油每桶報 86.72 美元（⚠️ 資料較舊），與 Brent 原油每桶 98.28 美元走勢呈現分歧。\n- 台灣 10 月資通與視聽產品出口年增 72.9%、電子零組件年增 61.4%，提供外需表現線索。\n- AI 產業方面，OpenAI 與 Anthropic 發布後量子密碼學安全聯合聲明，Meta 則發表 Muse Charm 裝置及歐洲 WhatsApp 跨平台群組功能。\n\n🚨 Event Focus\n- 台灣出口數據：預計發布時間落在 12 月 8 日（估計發布窗口），為觀察最新外需動向的重要指標。\n- 美國 CPI 通膨數據：估計發布窗口為 12 月 10 日，將影響市場對後續貨幣政策路徑的方向性預期。\n\n👀 Watch Next\n- 追蹤即將公布的台灣官方出口統計與美國 CPI 數據，評估整體外需變化及通膨走勢。\n- 個別企業之實際訂單、營收與資本支出狀況，需等待各公司後續官方財報與營收公告獨立驗證。\n\n🎯 Bottom Line\n當前市場主線聚焦於通膨數據與經濟動能交錯之影響，最新數據顯示資產價格修正與法人籌碼調節同時出現。行情走勢仍受後續官方通膨數據及總體經濟指標變化所約束。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T13:50:25.389669+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-07\n\n🔑 Today in 3\n1. 納斯達克指數下跌 2.37%（截至 12/4 較舊資料），科技類股出現拉回表現。\n2. 台灣 10 月出口年增率達 58.9%，顯示外需數據呈現高成長動能。\n3. 台灣加權指數下跌 1,079.63 點與外資賣超 412 億元同時出現（截至 12/4 較舊資料），籌碼面呈現淨賣出。\n\n🌐 Cross-Market\n- 美國 10 年期公債殖利率報 5.08%（截至 12/3 較舊資料）；Fed 10 月決議維持利率於 3.75% 至 4.00%。\n- WTI 原油現貨價上漲 4.77% 至每桶 86.72 美元（截至 12/1 較舊資料）。\n- Meta 公布澳洲社交媒體禁令實施進度，已移除逾 150 萬個未滿 16 歲帳號並升級 AI 檢測。\n- 台積電今日收盤價報 2,140 元，單日下跌 120 元。\n- 美國 10 月 PCE 年增 3.84%、核心 PCE 年增 3.26%，通膨水準持續處於偏高狀態。\n\n🚨 Event Focus\n- 12 月 8 日台灣出口數據（估計發布窗口）：關注最新出口總額及主要品項數據。\n- 12 月 10 日美國 CPI 通膨數據（估計發布窗口）：觀察消費者物價動向對利率政策預期的影響。\n\n👀 Watch Next\n- 後續需關注即將公布之台灣出口數據，檢視資通與電子零組件等品項年增變化。\n- 個別企業之基本面、訂單與獲利狀況，需等待各公司後續官方財報、營收與財測獨立驗證。\n\n🎯 Bottom Line\n當前市場同時出現出口數據高成長與通膨升高的現象，主要不確定性落在利率政策走向與資產價格波動。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜TSMC｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 38,
@@ -105,7 +105,7 @@
       "date": "2026-12-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "priority": "HIGH",
       "related_data": [
         "Taiwan Exports",
@@ -118,8 +118,8 @@
       "date": "2026-12-09",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 3,
-      "priority": "WATCH",
+      "days_ahead": 2,
+      "priority": "HIGH",
       "related_data": [
         "WTI",
         "Brent",
@@ -130,7 +130,7 @@
       "date": "2026-12-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "priority": "WATCH",
       "related_data": [
         "CPI",
@@ -141,7 +141,7 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 22,
+      "days_ahead": 21,
       "priority": "MONITOR",
       "related_data": [
         "PCE",
@@ -1585,6 +1585,16 @@
     ],
     "AI / Tech": [
       {
+        "title": "Meta 官方 AI / 科技更新",
+        "source": "Meta",
+        "date": "2026-12-07",
+        "fact": "Meta 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "One-year update on Meta’s compliance with Australia’s social media ban",
+        "original_summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and imp..."
+      },
+      {
         "title": "OpenAI 官方 AI / 科技更新",
         "source": "OpenAI",
         "date": "2026-12-05",
@@ -1615,6 +1625,16 @@
         "original_summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements und..."
       },
       {
+        "title": "TSMC 官方 AI / 科技更新",
+        "source": "TSMC",
+        "date": "2026-12-04",
+        "fact": "TSMC 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是台積電官方公司／技術訊息，可作為公司事件背景；若要判斷營運影響，仍需搭配正式財報、法說或公司指引。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "TSMC Celebrates Continued U.S. Expansion",
+        "original_summary": ""
+      },
+      {
         "title": "Google 官方 AI / 科技更新",
         "source": "Google",
         "date": "2026-12-03",
@@ -1623,26 +1643,6 @@
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
         "original_title": "Introducing mid-conversation instructions in the Gemini API",
         "original_summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
-      },
-      {
-        "title": "Google 官方 AI / 科技更新",
-        "source": "Google",
-        "date": "2026-12-03",
-        "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "The latest AI news we announced in November 2026",
-        "original_summary": "Here are Google’s latest AI updates from November 2026"
-      },
-      {
-        "title": "Meta 官方 AI / 科技更新",
-        "source": "Meta",
-        "date": "2026-12-03",
-        "fact": "Meta 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Meet Muse Charm, the First Device Made Just for Your Muse",
-        "original_summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom ."
       }
     ],
     "Taiwan": [
@@ -2161,6 +2161,14 @@
         "source": "Official company news",
         "items": [
           {
+            "source": "Meta",
+            "date": "2026-12-07",
+            "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+            "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our approach. Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figure...",
+            "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+            "sort_key": 1796614431.0
+          },
+          {
             "source": "OpenAI",
             "date": "2026-12-05",
             "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -2185,6 +2193,14 @@
             "sort_key": 1796378425.0
           },
           {
+            "source": "TSMC",
+            "date": "2026-12-04",
+            "title": "TSMC Celebrates Continued U.S. Expansion",
+            "summary": "",
+            "link": "https://pr.tsmc.com/english/latest-news",
+            "sort_key": 1796342400.0
+          },
+          {
             "source": "Google",
             "date": "2026-12-03",
             "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -2199,14 +2215,6 @@
             "summary": "Here are Google’s latest AI updates from November 2026",
             "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
             "sort_key": 1796317200.0
-          },
-          {
-            "source": "Meta",
-            "date": "2026-12-03",
-            "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
-            "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .",
-            "link": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-            "sort_key": 1796306427.0
           }
         ],
         "source_status": {
@@ -2227,8 +2235,8 @@
             "count": 2
           },
           "TSMC": {
-            "ok": false,
-            "error": "HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/english/latest-news"
+            "ok": true,
+            "count": 1
           }
         }
       }
@@ -3213,12 +3221,12 @@
     "TSMC 2330": {
       "ok": true,
       "data": {
-        "date": "115/12/04",
-        "open": "2,330.00",
-        "high": "2,335.00",
-        "low": "2,255.00",
-        "close": "2,260.00",
-        "change": "-55.00"
+        "date": "115/12/07",
+        "open": "2,215.00",
+        "high": "2,235.00",
+        "low": "2,140.00",
+        "close": "2,140.00",
+        "change": "-120.00"
       }
     },
     "TSMC History": {
