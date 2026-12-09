@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-08",
-  "generated_at": "2026-12-08T17:32:17.068315+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-08\n\n🔑 Today in 3\n1. 美國股市主要指數出現回檔，S&P 500 下跌 1.02%，Nasdaq 下跌 1.49%。\n2. 台灣 10 月出口金額為 968 億美元，年增 58.9%，資通與視聽產品及電子零組件展現較高年增率。\n3. 籌碼方面，12 月 8 日外資在台灣證券交易所賣超 249 億元，當日新台幣對美元匯率報 32.979。\n\n🌐 Cross-Market\n- 美國 10 年期公債收益率維持在 5.01%，日變動 0.0 bps。\n- 原油市場（⚠️ 數據截至 12 月 1 日較舊）WTI 報每桶 86.72 美元，Brent 報每桶 98.28 美元。\n- 美聯儲 10 月 28 日會議維持基準利率於 3.75% 至 4.00%，10 月 PCE 年增 3.84%、核心 PCE 年增 3.26%。\n- 美國 11 月就業數據顯示，失業率下降 0.1 個百分點至 4.0%，非農就業人數減少 6 千人。\n- AI 企業動態方面，Meta 宣布個人 AI 代理 Muse 於歐盟上線，Google 推出 AI 評估課程。\n\n🚨 Event Focus\n- 台灣出口統計預計今日公布（12 月 8 日估計發布窗口），提供最新外需表現線索。\n- 美國 11 月 CPI 數據預計於 12 月 10 日（估計發布窗口）公布，為評估通膨與貨幣政策意向的重要指標。\n\n👀 Watch Next\n1. 關注 12 月 9 日將公布的 EIA 週度石油庫存數據，觀察原油庫存與市場供需變動。\n2. 特定企業之訂單與營收表現，後續需等待企業官方發布之營收報告與財報數據獨立驗證。\n\n🎯 Bottom Line\n通膨率居高與勞動市場放緩現象交織，美聯儲維持當前利率政策；近期市場焦點集中於即將公布的通膨數據與總體經濟走向。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-09",
+  "generated_at": "2026-12-09T17:09:43.174102+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-09\n\n🔑 Today in 3\n- 台灣11月出口金額927億美元，年增44.8%，資通與電子零組件出口分別年增47.4%與54.8%。\n- 12月09日外資在台股賣超357億元，同日新台幣對美元匯率收在33.016元，呈現資金流出與匯率走弱方向一致。\n- 美國10月PCE年增3.84%、核心PCE年增3.26%，顯示通膨壓力維持高檔。\n\n🌐 Cross-Market\n- 聯準會10月FOMC維持利率於3.75%至4.00%區間，11月非農就業減少6千人，失業率下降0.1個百分點至4.0%。\n- 美國10年期公債殖利率於12月08日收在5.01%（持平+0.0 bps）；標普500指數（12月07日資料較舊⚠️）下跌1.02%，那斯達克指數（12月08日）上漲0.84%。\n- 12月01日原油現貨（資料較舊🔴）WTI收在每桶86.72美元，Brent收在每桶98.28美元；截至11月27日當週EIA原油庫存增加330萬桶。\n- OpenAI發布Codex於漏洞應對與開發之應用；Google於搜尋服務推出Nano Banana 3圖像模型與Ask Advisor工具。\n- 12月08日台股加權指數收在38976.81點；12月09日台積電收在2120元，三大法人合計賣超355億元。\n\n🚨 Event Focus\n- 12月10日美國CPI（估計發布窗口）：將提供最新物價線索，可能對聯準會利率預期形成方向性影響。\n- 12月16日EIA週度石油庫存：提供原油供給與庫存變化數據。\n\n👀 Watch Next\n- 觀察12月10日美國CPI與12月28日（估計發布窗口）PCE數據，評估美國通膨與貨幣政策走向。\n- 個別企業基本面狀況，獨立等待公司未來發布的官方財報、營收與財測驗證。\n\n🎯 Bottom Line\n當前市場聚焦於美國通膨指標與貨幣政策預期，同時關注外資資金流向變化。主要不確定性來自即將發布的物價數據對跨市場資產的潛在影響。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 38,
@@ -17,16 +17,22 @@
         "evidence": "-1.02%"
       },
       {
-        "name": "Nasdaq",
-        "score": 2,
-        "direction": "down",
-        "evidence": "-1.49%"
-      },
-      {
         "name": "Taiwan Exports YoY",
         "score": 2,
         "direction": "up",
-        "evidence": "+58.9%"
+        "evidence": "+44.8%"
+      },
+      {
+        "name": "Nasdaq",
+        "score": 1,
+        "direction": "up",
+        "evidence": "+0.84%"
+      },
+      {
+        "name": "TWSE Foreign Flow",
+        "score": 1,
+        "direction": "sell",
+        "evidence": "-357 億元"
       },
       {
         "name": "US 10Y",
@@ -39,12 +45,6 @@
         "score": 0,
         "direction": "build",
         "evidence": "+3.3 mb"
-      },
-      {
-        "name": "TWSE Foreign Flow",
-        "score": 0,
-        "direction": "sell",
-        "evidence": "-249 億元"
       }
     ],
     "notable": [
@@ -55,16 +55,22 @@
         "evidence": "-1.02%"
       },
       {
-        "name": "Nasdaq",
-        "score": 2,
-        "direction": "down",
-        "evidence": "-1.49%"
-      },
-      {
         "name": "Taiwan Exports YoY",
         "score": 2,
         "direction": "up",
-        "evidence": "+58.9%"
+        "evidence": "+44.8%"
+      },
+      {
+        "name": "Nasdaq",
+        "score": 1,
+        "direction": "up",
+        "evidence": "+0.84%"
+      },
+      {
+        "name": "TWSE Foreign Flow",
+        "score": 1,
+        "direction": "sell",
+        "evidence": "-357 億元"
       }
     ]
   },
@@ -79,7 +85,7 @@
       "name": "Taiwan Export Momentum",
       "score": 2,
       "label": "high-growth",
-      "evidence": "YoY +58.9%"
+      "evidence": "YoY +44.8%"
     },
     {
       "name": "Labor Cooling",
@@ -88,49 +94,24 @@
       "evidence": "unemployment 4.0%, -0.1 pp; NFP monthly -6k"
     },
     {
+      "name": "Taiwan Foreign Flow",
+      "score": 1,
+      "label": "net-sell",
+      "evidence": "-357 億元"
+    },
+    {
       "name": "Oil Inventory Signal",
       "score": 0,
       "label": "balanced",
       "evidence": "weekly +3.3 mb"
-    },
-    {
-      "name": "Taiwan Foreign Flow",
-      "score": 0,
-      "label": "net-sell",
-      "evidence": "-249 億元"
     }
   ],
   "events": [
     {
-      "date": "2026-12-08",
-      "label": "台灣出口",
-      "certainty": "estimated-window",
-      "days_ahead": 0,
-      "priority": "HIGH",
-      "related_data": [
-        "Taiwan Exports",
-        "TAIEX",
-        "TSMC 2330",
-        "TWSE Institutional Flows"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "label": "EIA 週度石油庫存",
-      "certainty": "scheduled-cadence",
-      "days_ahead": 1,
-      "priority": "HIGH",
-      "related_data": [
-        "WTI",
-        "Brent",
-        "EIA Crude Inventory"
-      ]
-    },
-    {
       "date": "2026-12-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "priority": "HIGH",
       "related_data": [
         "CPI",
@@ -138,15 +119,40 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "label": "EIA 週度石油庫存",
+      "certainty": "scheduled-cadence",
+      "days_ahead": 7,
+      "priority": "WATCH",
+      "related_data": [
+        "WTI",
+        "Brent",
+        "EIA Crude Inventory"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 20,
+      "days_ahead": 19,
       "priority": "MONITOR",
       "related_data": [
         "PCE",
         "Core PCE",
         "US 10Y Treasury"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "台灣出口",
+      "certainty": "estimated-window",
+      "days_ahead": 30,
+      "priority": "MONITOR",
+      "related_data": [
+        "Taiwan Exports",
+        "TAIEX",
+        "TSMC 2330",
+        "TWSE Institutional Flows"
       ]
     }
   ],
@@ -272,18 +278,18 @@
         {
           "label": "US 2Y Treasury",
           "status": "available",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "frequency": "daily",
-          "value": 4.79,
-          "value_text": "4.79%",
-          "change_bps": 0.0,
+          "value": 4.83,
+          "value_text": "4.83%",
+          "change_bps": 4.0000000000000036,
           "source": "U.S. Treasury",
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
         },
         {
           "label": "US 10Y Treasury",
           "status": "available",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "frequency": "daily",
           "value": 5.01,
           "value_text": "5.01%",
@@ -294,13 +300,13 @@
         {
           "label": "2Y-10Y yield spread",
           "status": "available",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "frequency": "daily",
-          "spread_bps": 21.999999999999975,
-          "value_text": "+22.0 bps",
-          "two_year": 4.79,
+          "spread_bps": 17.99999999999997,
+          "value_text": "+18.0 bps",
+          "two_year": 4.83,
           "ten_year": 5.01,
-          "change_bps": 0.0,
+          "change_bps": -4.0000000000000036,
           "source": "U.S. Treasury",
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
           "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
@@ -722,16 +728,26 @@
             "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-08",
-              "close": 38976.81,
-              "official_direction": "<p style ='color:red'>+</p>",
-              "official_change": 90.53,
-              "official_change_pct": 0.23,
-              "previous_close": 38886.28,
-              "consecutive_close_change": 90.52999999999884,
-              "consecutive_close_change_pct": 0.23280704659843737
+              "date": "2026-12-09",
+              "close": 38633.29,
+              "official_direction": "<p style ='color:green'>-</p>",
+              "official_change": 343.52,
+              "official_change_pct": -0.88,
+              "previous_close": 38976.81,
+              "consecutive_close_change": -343.5199999999968,
+              "consecutive_close_change_pct": -0.881344573863271
             },
             "history": [
+              {
+                "date": "2026-12-09",
+                "close": 38633.29,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 343.52,
+                "official_change_pct": -0.88,
+                "previous_close": 38976.81,
+                "consecutive_close_change": -343.5199999999968,
+                "consecutive_close_change_pct": -0.881344573863271
+              },
               {
                 "date": "2026-12-08",
                 "close": 38976.81,
@@ -817,17 +833,7 @@
                 "close": 39151.81,
                 "official_direction": "<p style ='color:red'>+</p>",
                 "official_change": 956.38,
-                "official_change_pct": 2.5,
-                "previous_close": 38195.43,
-                "consecutive_close_change": 956.3799999999974,
-                "consecutive_close_change_pct": 2.503912117234961
-              },
-              {
-                "date": "2026-11-25",
-                "close": 38195.43,
-                "official_direction": "<p style ='color:green'>-</p>",
-                "official_change": 1926.92,
-                "official_change_pct": -4.8
+                "official_change_pct": 2.5
               }
             ],
             "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
@@ -841,18 +847,30 @@
             "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-08",
-              "open": 2125.0,
-              "high": 2150.0,
-              "low": 2105.0,
-              "close": 2130.0,
+              "date": "2026-12-09",
+              "open": 2110.0,
+              "high": 2135.0,
+              "low": 2100.0,
+              "close": 2120.0,
               "official_change": -10.0,
-              "volume_shares": 39129002.0,
-              "previous_close": 2140.0,
+              "volume_shares": 26240682.0,
+              "previous_close": 2130.0,
               "consecutive_close_change": -10.0,
-              "consecutive_close_change_pct": -0.46728971962616817
+              "consecutive_close_change_pct": -0.4694835680751174
             },
             "history": [
+              {
+                "date": "2026-12-09",
+                "open": 2110.0,
+                "high": 2135.0,
+                "low": 2100.0,
+                "close": 2120.0,
+                "official_change": -10.0,
+                "volume_shares": 26240682.0,
+                "previous_close": 2130.0,
+                "consecutive_close_change": -10.0,
+                "consecutive_close_change_pct": -0.4694835680751174
+              },
               {
                 "date": "2026-12-08",
                 "open": 2125.0,
@@ -1080,18 +1098,6 @@
                 "previous_close": 2395.0,
                 "consecutive_close_change": -55.0,
                 "consecutive_close_change_pct": -2.2964509394572024
-              },
-              {
-                "date": "2026-11-11",
-                "open": 2330.0,
-                "high": 2395.0,
-                "low": 2305.0,
-                "close": 2395.0,
-                "official_change": 110.0,
-                "volume_shares": 33056476.0,
-                "previous_close": 2285.0,
-                "consecutive_close_change": 110.0,
-                "consecutive_close_change_pct": 4.814004376367615
               }
             ],
             "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
@@ -1105,31 +1111,44 @@
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-08",
-              "foreign_net_twd": -24945966032.0,
-              "investment_trust_net_twd": -5053920410.0,
-              "dealer_proprietary_net_twd": 1000212841.0,
-              "dealer_hedge_net_twd": 815834227.0,
-              "institutional_total_net_twd": -28183839374.0,
-              "foreign_net_change_twd": -14238831671.0,
-              "investment_trust_net_change_twd": 1670705187.0,
-              "dealer_proprietary_net_change_twd": 2126402531.0,
-              "dealer_hedge_net_change_twd": 2935354031.0,
-              "institutional_total_net_change_twd": -7506369922.0
+              "date": "2026-12-09",
+              "foreign_net_twd": -35730599876.0,
+              "investment_trust_net_twd": 1992336337.0,
+              "dealer_proprietary_net_twd": -901472137.0,
+              "dealer_hedge_net_twd": -854079178.0,
+              "institutional_total_net_twd": -35493814854.0,
+              "foreign_net_change_twd": -10784633844.0,
+              "investment_trust_net_change_twd": 7075421294.0,
+              "dealer_proprietary_net_change_twd": -1901684978.0,
+              "dealer_hedge_net_change_twd": -1669913405.0,
+              "institutional_total_net_change_twd": -7280810933.0
             },
             "history": [
               {
+                "date": "2026-12-09",
+                "foreign_net_twd": -35730599876.0,
+                "investment_trust_net_twd": 1992336337.0,
+                "dealer_proprietary_net_twd": -901472137.0,
+                "dealer_hedge_net_twd": -854079178.0,
+                "institutional_total_net_twd": -35493814854.0,
+                "foreign_net_change_twd": -10784633844.0,
+                "investment_trust_net_change_twd": 7075421294.0,
+                "dealer_proprietary_net_change_twd": -1901684978.0,
+                "dealer_hedge_net_change_twd": -1669913405.0,
+                "institutional_total_net_change_twd": -7280810933.0
+              },
+              {
                 "date": "2026-12-08",
                 "foreign_net_twd": -24945966032.0,
-                "investment_trust_net_twd": -5053920410.0,
+                "investment_trust_net_twd": -5083084957.0,
                 "dealer_proprietary_net_twd": 1000212841.0,
                 "dealer_hedge_net_twd": 815834227.0,
-                "institutional_total_net_twd": -28183839374.0,
+                "institutional_total_net_twd": -28213003921.0,
                 "foreign_net_change_twd": -14238831671.0,
-                "investment_trust_net_change_twd": 1670705187.0,
+                "investment_trust_net_change_twd": 1641540640.0,
                 "dealer_proprietary_net_change_twd": 2126402531.0,
                 "dealer_hedge_net_change_twd": 2935354031.0,
-                "institutional_total_net_change_twd": -7506369922.0
+                "institutional_total_net_change_twd": -7535534469.0
               },
               {
                 "date": "2026-12-07",
@@ -1228,20 +1247,7 @@
                 "investment_trust_net_twd": 21213076619.0,
                 "dealer_proprietary_net_twd": 4003444121.0,
                 "dealer_hedge_net_twd": 8861705660.0,
-                "institutional_total_net_twd": -15102907225.0,
-                "foreign_net_change_twd": 74473664528.0,
-                "investment_trust_net_change_twd": -33821647676.0,
-                "dealer_proprietary_net_change_twd": 11366296223.0,
-                "dealer_hedge_net_change_twd": 14332070088.0,
-                "institutional_total_net_change_twd": 66350383163.0
-              },
-              {
-                "date": "2026-11-25",
-                "foreign_net_twd": -123654798153.0,
-                "investment_trust_net_twd": 55034724295.0,
-                "dealer_proprietary_net_twd": -7362852102.0,
-                "dealer_hedge_net_twd": -5470364428.0,
-                "institutional_total_net_twd": -81453290388.0
+                "institutional_total_net_twd": -15102907225.0
               }
             ],
             "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
@@ -1252,11 +1258,60 @@
             "label": "Taiwan export categories",
             "status": "available",
             "source": "Taiwan MOF",
-            "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11510/表2.xlsx",
-            "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f9fc5a222a1148e6b642c711a7b507fb",
+            "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+            "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
             "frequency": "monthly",
-            "latest_period": "2026-10",
+            "latest_period": "2026-11",
             "periods": [
+              {
+                "period": "2026-11",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 47.43410631618028,
+                    "value_usd_bn": 41.803869,
+                    "share_pct": 45.08037658774729,
+                    "value_change_usd_bn": -5.791713999999999,
+                    "value_change_pct": -12.168595560642673,
+                    "yoy_change_pp": -25.498678246145275,
+                    "share_change_pp": -4.108844198086437
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 54.82755274551666,
+                    "value_usd_bn": 33.490285,
+                    "share_pct": 36.11518971679354,
+                    "value_change_usd_bn": 0.8068010000000001,
+                    "value_change_pct": 2.4685281410023485,
+                    "yoy_change_pp": -6.555353303648033,
+                    "share_change_pp": 2.337368137714151
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 35.879169320679544,
+                    "value_usd_bn": 3.0099940000000003,
+                    "value_change_usd_bn": 0.13182300000000025,
+                    "value_change_pct": 4.580096179135994,
+                    "yoy_change_pp": 0.13521117147948303
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 31.909129764339113,
+                    "value_usd_bn": 3.1479850000000003,
+                    "value_change_usd_bn": 0.26550100000000043,
+                    "value_change_pct": 9.21084037240104,
+                    "yoy_change_pp": -3.5433356721820815
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": 13.476537264947098,
+                    "value_usd_bn": 1.659945,
+                    "value_change_usd_bn": 0.10231900000000005,
+                    "value_change_pct": 6.568906785069076,
+                    "yoy_change_pp": 1.9993605047163605
+                  }
+                ]
+              },
               {
                 "period": "2026-10",
                 "categories": [
@@ -1265,44 +1320,44 @@
                     "yoy_pct": 72.93278456232555,
                     "value_usd_bn": 47.595583,
                     "share_pct": 49.189220785833726,
-                    "value_change_usd_bn": 8.467861999999997,
-                    "value_change_pct": 21.64159267032188,
-                    "yoy_change_pp": -30.088991556730477,
-                    "share_change_pp": 4.329382296620402
+                    "value_change_usd_bn": 8.436803999999995,
+                    "value_change_pct": 21.545115081346115,
+                    "yoy_change_pp": -30.25014201889786,
+                    "share_change_pp": 4.2907084611861706
                   },
                   {
                     "name": "電子零組件",
                     "yoy_pct": 61.382906049164696,
                     "value_usd_bn": 32.683484,
                     "share_pct": 33.77782157907939,
-                    "value_change_usd_bn": 1.5524479999999983,
-                    "value_change_pct": 4.986817656823236,
-                    "yoy_change_pp": 16.075061343681007,
-                    "share_change_pp": -1.9138366946515504
+                    "value_change_usd_bn": 1.5880909999999986,
+                    "value_change_pct": 5.107158478427974,
+                    "yoy_change_pp": 16.241429321567693,
+                    "share_change_pp": -1.8754066753117726
                   },
                   {
                     "name": "基本金屬及其製品",
                     "yoy_pct": 35.74395814920006,
                     "value_usd_bn": 2.878171,
-                    "value_change_usd_bn": 0.1864539999999999,
-                    "value_change_pct": 6.926954059434921,
-                    "yoy_change_pp": 12.796442891051647
+                    "value_change_usd_bn": 0.1872149999999997,
+                    "value_change_pct": 6.957192908393882,
+                    "yoy_change_pp": 12.831202510696453
                   },
                   {
                     "name": "機械",
                     "yoy_pct": 35.452465436521194,
                     "value_usd_bn": 2.882484,
-                    "value_change_usd_bn": 0.14737899999999993,
-                    "value_change_pct": 5.388422016705023,
-                    "yoy_change_pp": 4.768404839669152
+                    "value_change_usd_bn": 0.14353099999999985,
+                    "value_change_pct": 5.240360093802261,
+                    "yoy_change_pp": 4.58454635336728
                   },
                   {
                     "name": "塑膠、橡膠及其製品",
                     "yoy_pct": 11.477176760230737,
                     "value_usd_bn": 1.557626,
-                    "value_change_usd_bn": -0.019809999999999883,
-                    "value_change_pct": -1.2558354189963894,
-                    "yoy_change_pp": -2.716165660679472
+                    "value_change_usd_bn": -0.018644000000000105,
+                    "value_change_pct": -1.1827922881232342,
+                    "yoy_change_pp": -2.6317568876688533
                   }
                 ]
               },
@@ -1311,47 +1366,47 @@
                 "categories": [
                   {
                     "name": "資通與視聽產品",
-                    "yoy_pct": 103.02177611905603,
-                    "value_usd_bn": 39.127721,
-                    "share_pct": 44.859838489213324,
-                    "value_change_usd_bn": 5.991089000000002,
-                    "value_change_pct": 18.07995755271689,
-                    "yoy_change_pp": 61.075941284123815,
-                    "share_change_pp": 4.6362532251175566
+                    "yoy_pct": 103.18292658122341,
+                    "value_usd_bn": 39.158779,
+                    "share_pct": 44.898512324647555,
+                    "value_change_usd_bn": 6.022147000000004,
+                    "value_change_pct": 18.173684640008087,
+                    "yoy_change_pp": 61.2370917462912,
+                    "share_change_pp": 4.674927060551788
                   },
                   {
                     "name": "電子零組件",
-                    "yoy_pct": 45.30784470548369,
-                    "value_usd_bn": 31.131036,
-                    "share_pct": 35.69165827373094,
-                    "value_change_usd_bn": -1.0463090000000008,
-                    "value_change_pct": -3.2516946317354667,
-                    "yoy_change_pp": -12.50027274483098,
-                    "share_change_pp": -3.3674766492064876
+                    "yoy_pct": 45.141476727597,
+                    "value_usd_bn": 31.095393,
+                    "share_pct": 35.65322825439116,
+                    "value_change_usd_bn": -1.0819520000000011,
+                    "value_change_pct": -3.3624651132652525,
+                    "yoy_change_pp": -12.666640722717666,
+                    "share_change_pp": -3.4059066685462653
                   },
                   {
                     "name": "基本金屬及其製品",
-                    "yoy_pct": 22.947515258148414,
-                    "value_usd_bn": 2.691717,
-                    "value_change_usd_bn": -0.26422399999999957,
-                    "value_change_pct": -8.938744041237616,
-                    "yoy_change_pp": 0.5895946392268492
+                    "yoy_pct": 22.912755638503608,
+                    "value_usd_bn": 2.6909560000000003,
+                    "value_change_usd_bn": -0.26498499999999936,
+                    "value_change_pct": -8.964488804072863,
+                    "yoy_change_pp": 0.5548350195820433
                   },
                   {
                     "name": "機械",
-                    "yoy_pct": 30.684060596852042,
-                    "value_usd_bn": 2.735105,
-                    "value_change_usd_bn": 0.053996000000000155,
-                    "value_change_pct": 2.01394273787452,
-                    "yoy_change_pp": 15.51802808363705
+                    "yoy_pct": 30.867919083153915,
+                    "value_usd_bn": 2.738953,
+                    "value_change_usd_bn": 0.05784400000000023,
+                    "value_change_pct": 2.1574654368770623,
+                    "yoy_change_pp": 15.701886569938923
                   },
                   {
                     "name": "塑膠、橡膠及其製品",
-                    "yoy_pct": 14.19334242091021,
-                    "value_usd_bn": 1.5774359999999998,
-                    "value_change_usd_bn": 0.004646999999999846,
-                    "value_change_pct": 0.29546239196738056,
-                    "yoy_change_pp": 15.291532457338375
+                    "yoy_pct": 14.10893364789959,
+                    "value_usd_bn": 1.57627,
+                    "value_change_usd_bn": 0.0034810000000000674,
+                    "value_change_pct": 0.22132657336744263,
+                    "yoy_change_pp": 15.207123684327756
                   }
                 ]
               },
@@ -1460,77 +1515,28 @@
                     "name": "資通與視聽產品",
                     "yoy_pct": 72.33445834521682,
                     "value_usd_bn": 33.916595,
-                    "share_pct": 45.33515991417749,
-                    "value_change_usd_bn": -0.9308830000000015,
-                    "value_change_pct": -2.671306658117415,
-                    "yoy_change_pp": -2.8917859190396626,
-                    "share_change_pp": 0.9301325444928992
+                    "share_pct": 45.33515991417749
                   },
                   {
                     "name": "電子零組件",
                     "yoy_pct": 32.78420495640533,
                     "value_usd_bn": 25.382856,
-                    "share_pct": 33.92840100365439,
-                    "value_change_usd_bn": -1.4477890000000002,
-                    "value_change_pct": -5.39602756474919,
-                    "yoy_change_pp": -23.157317739050285,
-                    "share_change_pp": -0.2610323197927471
+                    "share_pct": 33.92840100365439
                   },
                   {
                     "name": "基本金屬及其製品",
                     "yoy_pct": -1.5869414488099525,
-                    "value_usd_bn": 2.481068,
-                    "value_change_usd_bn": -0.26488299999999976,
-                    "value_change_pct": -9.646311969878552,
-                    "yoy_change_pp": -3.186102297285383
+                    "value_usd_bn": 2.481068
                   },
                   {
                     "name": "機械",
                     "yoy_pct": 14.91550501233736,
-                    "value_usd_bn": 2.5242109999999998,
-                    "value_change_usd_bn": -0.27708100000000035,
-                    "value_change_pct": -9.89118592420927,
-                    "yoy_change_pp": -7.670800798330518
+                    "value_usd_bn": 2.5242109999999998
                   },
                   {
                     "name": "塑膠、橡膠及其製品",
                     "yoy_pct": -0.414293679878039,
-                    "value_usd_bn": 1.5448879999999998,
-                    "value_change_usd_bn": -0.2235950000000002,
-                    "value_change_pct": -12.643321988393454,
-                    "yoy_change_pp": -6.3706118167064965
-                  }
-                ]
-              },
-              {
-                "period": "2026-05",
-                "categories": [
-                  {
-                    "name": "資通與視聽產品",
-                    "yoy_pct": 75.22624426425648,
-                    "value_usd_bn": 34.847478,
-                    "share_pct": 44.40502736968459
-                  },
-                  {
-                    "name": "電子零組件",
-                    "yoy_pct": 55.94152269545562,
-                    "value_usd_bn": 26.830645,
-                    "share_pct": 34.18943332344714
-                  },
-                  {
-                    "name": "基本金屬及其製品",
-                    "yoy_pct": 1.5991608484754303,
-                    "value_usd_bn": 2.745951
-                  },
-                  {
-                    "name": "機械",
-                    "yoy_pct": 22.586305810667877,
-                    "value_usd_bn": 2.801292
-                  },
-                  {
-                    "name": "塑膠、橡膠及其製品",
-                    "yoy_pct": 5.9563181368284575,
-                    "value_usd_bn": 1.768483
+                    "value_usd_bn": 1.5448879999999998
                   }
                 ]
               }
@@ -1585,62 +1591,72 @@
     ],
     "AI / Tech": [
       {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
+        "date": "2026-12-08",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Scaling a coordinated response to critical vulnerabilities",
+        "original_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      {
         "title": "Google 官方 AI / 科技更新",
         "source": "Google",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
         "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-        "original_summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+        "original_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "original_summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+      },
+      {
+        "title": "Google 官方 AI / 科技更新",
+        "source": "Google",
+        "date": "2026-12-08",
+        "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "original_summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
       },
       {
         "title": "Meta 官方 AI / 科技更新",
         "source": "Meta",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "fact": "Meta 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
         "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-        "original_summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI..."
+        "original_title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+        "original_summary": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a..."
       },
       {
         "title": "Meta 官方 AI / 科技更新",
         "source": "Meta",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "fact": "Meta 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
         "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "One-year update on Meta’s compliance with Australia’s social media ban",
-        "original_summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered..."
+        "original_title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+        "original_summary": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom ."
       },
       {
         "title": "OpenAI 官方 AI / 科技更新",
         "source": "OpenAI",
-        "date": "2026-12-05",
+        "date": "2026-12-08",
         "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
         "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "original_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-      },
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-04",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Expanding AI access for California’s public servants",
-        "original_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+        "original_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "original_summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
       }
     ],
     "Taiwan": [
       {
         "title": "台灣出口動能",
         "source": "Taiwan MOF",
-        "date": "2026-11-09",
-        "fact": "2026-10 台灣出口 USD 96.8 bn，MoM +10.9%，YoY +58.9%；主要品項：資通與視聽產品 +72.9%、電子零組件 +61.4%、基本金屬及其製品 +35.7%",
+        "date": "2026-12-09",
+        "fact": "2026-11 台灣出口 USD 92.7 bn，MoM -4.2%，YoY +44.8%；主要品項：資通與視聽產品 +47.4%、電子零組件 +54.8%、基本金屬及其製品 +35.9%",
         "context": "出口總額與品項結構可用來觀察台灣外需環境與產業出口動能。",
         "limits": "出口成長不能直接等同於台積電、AI 伺服器或任何特定公司的訂單、營收、獲利或股價表現。",
         "original_title": "Taiwan Export Momentum",
@@ -1649,8 +1665,8 @@
       {
         "title": "台股法人資金流向",
         "source": "TWSE BFI82U",
-        "date": "2026-12-08",
-        "fact": "外資及陸資 -249 億元；三大法人合計 -282 億元",
+        "date": "2026-12-09",
+        "fact": "外資及陸資 -357 億元；三大法人合計 -355 億元",
         "context": "法人買賣超提供當日資金方向資訊，可與大盤及匯率同時觀察，但不預設彼此存在因果關係。",
         "limits": "單日法人流向不能代表長期趨勢，也不能單獨解釋匯率、景氣或未來股市方向。",
         "original_title": "TWSE Institutional Flow",
@@ -1730,15 +1746,15 @@
       "ok": true,
       "data": {
         "latest": {
+          "date": "2026-12-08",
+          "value": 24026.1
+        },
+        "previous": {
           "date": "2026-12-07",
           "value": 23826.04
         },
-        "previous": {
-          "date": "2026-12-04",
-          "value": 24186.78
-        },
-        "change": -360.73999999999796,
-        "change_pct": -1.4914759219705889
+        "change": 200.05999999999767,
+        "change_pct": 0.8396695380348462
       }
     },
     "WTI": {
@@ -1793,10 +1809,10 @@
           },
           {
             "label": "Nasdaq Composite",
-            "latest_date": "2026-12-07",
-            "latest_value": 23826.04,
-            "ret_5": -2.668264212774833,
-            "ret_20": -3.0650845300661995
+            "latest_date": "2026-12-08",
+            "latest_value": 24026.1,
+            "ret_5": -3.1207598371777507,
+            "ret_20": -4.858960113475002
           },
           {
             "label": "WTI Spot",
@@ -2151,44 +2167,52 @@
         "source": "Official company news",
         "items": [
           {
+            "source": "OpenAI",
+            "date": "2026-12-08",
+            "title": "Scaling a coordinated response to critical vulnerabilities",
+            "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+            "link": "https://openai.com/index/vulnerability-response-with-ai",
+            "sort_key": 1796752800.0
+          },
+          {
             "source": "Google",
-            "date": "2026-12-07",
-            "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-            "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-            "sort_key": 1796666400.0
+            "date": "2026-12-08",
+            "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+            "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+            "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "sort_key": 1796749200.0
+          },
+          {
+            "source": "Google",
+            "date": "2026-12-08",
+            "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+            "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+            "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+            "sort_key": 1796749200.0
           },
           {
             "source": "Meta",
-            "date": "2026-12-07",
-            "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-            "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark – the first model from Meta Superintellige...",
-            "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-            "sort_key": 1796652055.0
+            "date": "2026-12-08",
+            "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+            "summary": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about themselves, and give you a glimpse into what — and who’s — inside their green circle of trust. Previous episodes have featured international artists and personalities like J Balvin & Ryan Castro, KATSEYE x Larray, Charli X...",
+            "link": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+            "sort_key": 1796735975.0
           },
           {
             "source": "Meta",
-            "date": "2026-12-07",
-            "title": "One-year update on Meta’s compliance with Australia’s social media ban",
-            "summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will continue to refine.” Understanding age online is not a one-off check. We’ve continued to innovate and improve the tools and methods we use to identify and remove under-16 accounts. Account removals to date As of 30 Nove...",
-            "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
-            "sort_key": 1796614431.0
+            "date": "2026-12-08",
+            "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+            "summary": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom .",
+            "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+            "sort_key": 1796731220.0
           },
           {
             "source": "OpenAI",
-            "date": "2026-12-05",
-            "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-            "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-            "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-            "sort_key": 1796461200.0
-          },
-          {
-            "source": "OpenAI",
-            "date": "2026-12-04",
-            "title": "Expanding AI access for California’s public servants",
-            "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-            "link": "https://openai.com/index/expanding-ai-access-california-government",
-            "sort_key": 1796400000.0
+            "date": "2026-12-08",
+            "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+            "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+            "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+            "sort_key": 1796716800.0
           }
         ],
         "source_status": {
@@ -2202,7 +2226,7 @@
           },
           "Google": {
             "ok": true,
-            "count": 1
+            "count": 2
           },
           "Meta": {
             "ok": true,
@@ -2660,11 +2684,11 @@
       "data": {
         "source": "U.S. Treasury",
         "latest": {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 5.01
         },
         "previous": {
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "value": 5.01
         },
         "change_bps": 0.0
@@ -2678,14 +2702,14 @@
         "label": "2-year Treasury par yield",
         "frequency": "daily",
         "latest": {
+          "date": "2026-12-08",
+          "value": 4.83
+        },
+        "previous": {
           "date": "2026-12-07",
           "value": 4.79
         },
-        "previous": {
-          "date": "2026-12-04",
-          "value": 4.79
-        },
-        "change_bps": 0.0
+        "change_bps": 4.0000000000000036
       }
     },
     "2Y-10Y Yield Spread": {
@@ -2696,18 +2720,18 @@
         "label": "2Y-10Y Treasury yield spread",
         "frequency": "daily",
         "latest": {
+          "date": "2026-12-08",
+          "spread_bps": 17.99999999999997,
+          "two_year": 4.83,
+          "ten_year": 5.01
+        },
+        "previous": {
           "date": "2026-12-07",
           "spread_bps": 21.999999999999975,
           "two_year": 4.79,
           "ten_year": 5.01
         },
-        "previous": {
-          "date": "2026-12-04",
-          "spread_bps": 21.999999999999975,
-          "two_year": 4.79,
-          "ten_year": 5.01
-        },
-        "change_bps": 0.0,
+        "change_bps": -4.0000000000000036,
         "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
       }
     },
@@ -2716,72 +2740,121 @@
       "data": {
         "source": "CBC Taiwan",
         "latest": {
+          "date": "2026-12-09",
+          "value": 33.016
+        },
+        "previous": {
           "date": "2026-12-08",
           "value": 32.979
         },
-        "previous": {
-          "date": "2026-12-07",
-          "value": 32.955
-        },
-        "change": 0.02400000000000091,
-        "change_pct": 0.07282658170232412
+        "change": 0.036999999999999034,
+        "change_pct": 0.11219260741683809
       }
     },
     "Taiwan Exports": {
       "ok": true,
       "data": {
         "source": "Taiwan MOF",
-        "period": "2026-10",
-        "release_date": "2026-11-09",
-        "value_usd_bn": 96.76,
-        "mom_pct": 10.9,
-        "yoy_pct": 58.9,
+        "period": "2026-11",
+        "release_date": "2026-12-09",
+        "value_usd_bn": 92.72999999999999,
+        "mom_pct": -4.2,
+        "yoy_pct": 44.8,
         "cumulative": {
-          "through_month": 10,
-          "value_usd_bn": 758.29,
-          "yoy_pct": 47.7
+          "through_month": 11,
+          "value_usd_bn": 851.0200000000001,
+          "yoy_pct": 47.4
         },
         "categories": [
           {
             "name": "資通與視聽產品",
-            "yoy_pct": 72.93278456232555,
-            "value_usd_bn": 47.595583,
-            "share_pct": 49.189220785833726
+            "yoy_pct": 47.43410631618028,
+            "value_usd_bn": 41.803869,
+            "share_pct": 45.08037658774729
           },
           {
             "name": "電子零組件",
-            "yoy_pct": 61.382906049164696,
-            "value_usd_bn": 32.683484,
-            "share_pct": 33.77782157907939
+            "yoy_pct": 54.82755274551666,
+            "value_usd_bn": 33.490285,
+            "share_pct": 36.11518971679354
           },
           {
             "name": "基本金屬及其製品",
-            "yoy_pct": 35.74395814920006,
-            "value_usd_bn": 2.878171
+            "yoy_pct": 35.879169320679544,
+            "value_usd_bn": 3.0099940000000003
           },
           {
             "name": "機械",
-            "yoy_pct": 35.452465436521194,
-            "value_usd_bn": 2.882484
+            "yoy_pct": 31.909129764339113,
+            "value_usd_bn": 3.1479850000000003
           },
           {
             "name": "塑膠、橡膠及其製品",
-            "yoy_pct": 11.477176760230737,
-            "value_usd_bn": 1.557626
+            "yoy_pct": 13.476537264947098,
+            "value_usd_bn": 1.659945
           }
         ],
-        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f9fc5a222a1148e6b642c711a7b507fb"
+        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169"
       }
     },
     "Taiwan Export Category History": {
       "ok": true,
       "data": {
         "source": "Taiwan MOF",
-        "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11510/表2.xlsx",
-        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f9fc5a222a1148e6b642c711a7b507fb",
+        "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
         "frequency": "monthly",
-        "latest_period": "2026-10",
+        "latest_period": "2026-11",
         "periods": [
+          {
+            "period": "2026-11",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 47.43410631618028,
+                "value_usd_bn": 41.803869,
+                "share_pct": 45.08037658774729,
+                "value_change_usd_bn": -5.791713999999999,
+                "value_change_pct": -12.168595560642673,
+                "yoy_change_pp": -25.498678246145275,
+                "share_change_pp": -4.108844198086437
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 54.82755274551666,
+                "value_usd_bn": 33.490285,
+                "share_pct": 36.11518971679354,
+                "value_change_usd_bn": 0.8068010000000001,
+                "value_change_pct": 2.4685281410023485,
+                "yoy_change_pp": -6.555353303648033,
+                "share_change_pp": 2.337368137714151
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 35.879169320679544,
+                "value_usd_bn": 3.0099940000000003,
+                "value_change_usd_bn": 0.13182300000000025,
+                "value_change_pct": 4.580096179135994,
+                "yoy_change_pp": 0.13521117147948303
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 31.909129764339113,
+                "value_usd_bn": 3.1479850000000003,
+                "value_change_usd_bn": 0.26550100000000043,
+                "value_change_pct": 9.21084037240104,
+                "yoy_change_pp": -3.5433356721820815
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": 13.476537264947098,
+                "value_usd_bn": 1.659945,
+                "value_change_usd_bn": 0.10231900000000005,
+                "value_change_pct": 6.568906785069076,
+                "yoy_change_pp": 1.9993605047163605
+              }
+            ]
+          },
           {
             "period": "2026-10",
             "categories": [
@@ -2790,44 +2863,44 @@
                 "yoy_pct": 72.93278456232555,
                 "value_usd_bn": 47.595583,
                 "share_pct": 49.189220785833726,
-                "value_change_usd_bn": 8.467861999999997,
-                "value_change_pct": 21.64159267032188,
-                "yoy_change_pp": -30.088991556730477,
-                "share_change_pp": 4.329382296620402
+                "value_change_usd_bn": 8.436803999999995,
+                "value_change_pct": 21.545115081346115,
+                "yoy_change_pp": -30.25014201889786,
+                "share_change_pp": 4.2907084611861706
               },
               {
                 "name": "電子零組件",
                 "yoy_pct": 61.382906049164696,
                 "value_usd_bn": 32.683484,
                 "share_pct": 33.77782157907939,
-                "value_change_usd_bn": 1.5524479999999983,
-                "value_change_pct": 4.986817656823236,
-                "yoy_change_pp": 16.075061343681007,
-                "share_change_pp": -1.9138366946515504
+                "value_change_usd_bn": 1.5880909999999986,
+                "value_change_pct": 5.107158478427974,
+                "yoy_change_pp": 16.241429321567693,
+                "share_change_pp": -1.8754066753117726
               },
               {
                 "name": "基本金屬及其製品",
                 "yoy_pct": 35.74395814920006,
                 "value_usd_bn": 2.878171,
-                "value_change_usd_bn": 0.1864539999999999,
-                "value_change_pct": 6.926954059434921,
-                "yoy_change_pp": 12.796442891051647
+                "value_change_usd_bn": 0.1872149999999997,
+                "value_change_pct": 6.957192908393882,
+                "yoy_change_pp": 12.831202510696453
               },
               {
                 "name": "機械",
                 "yoy_pct": 35.452465436521194,
                 "value_usd_bn": 2.882484,
-                "value_change_usd_bn": 0.14737899999999993,
-                "value_change_pct": 5.388422016705023,
-                "yoy_change_pp": 4.768404839669152
+                "value_change_usd_bn": 0.14353099999999985,
+                "value_change_pct": 5.240360093802261,
+                "yoy_change_pp": 4.58454635336728
               },
               {
                 "name": "塑膠、橡膠及其製品",
                 "yoy_pct": 11.477176760230737,
                 "value_usd_bn": 1.557626,
-                "value_change_usd_bn": -0.019809999999999883,
-                "value_change_pct": -1.2558354189963894,
-                "yoy_change_pp": -2.716165660679472
+                "value_change_usd_bn": -0.018644000000000105,
+                "value_change_pct": -1.1827922881232342,
+                "yoy_change_pp": -2.6317568876688533
               }
             ]
           },
@@ -2836,47 +2909,47 @@
             "categories": [
               {
                 "name": "資通與視聽產品",
-                "yoy_pct": 103.02177611905603,
-                "value_usd_bn": 39.127721,
-                "share_pct": 44.859838489213324,
-                "value_change_usd_bn": 5.991089000000002,
-                "value_change_pct": 18.07995755271689,
-                "yoy_change_pp": 61.075941284123815,
-                "share_change_pp": 4.6362532251175566
+                "yoy_pct": 103.18292658122341,
+                "value_usd_bn": 39.158779,
+                "share_pct": 44.898512324647555,
+                "value_change_usd_bn": 6.022147000000004,
+                "value_change_pct": 18.173684640008087,
+                "yoy_change_pp": 61.2370917462912,
+                "share_change_pp": 4.674927060551788
               },
               {
                 "name": "電子零組件",
-                "yoy_pct": 45.30784470548369,
-                "value_usd_bn": 31.131036,
-                "share_pct": 35.69165827373094,
-                "value_change_usd_bn": -1.0463090000000008,
-                "value_change_pct": -3.2516946317354667,
-                "yoy_change_pp": -12.50027274483098,
-                "share_change_pp": -3.3674766492064876
+                "yoy_pct": 45.141476727597,
+                "value_usd_bn": 31.095393,
+                "share_pct": 35.65322825439116,
+                "value_change_usd_bn": -1.0819520000000011,
+                "value_change_pct": -3.3624651132652525,
+                "yoy_change_pp": -12.666640722717666,
+                "share_change_pp": -3.4059066685462653
               },
               {
                 "name": "基本金屬及其製品",
-                "yoy_pct": 22.947515258148414,
-                "value_usd_bn": 2.691717,
-                "value_change_usd_bn": -0.26422399999999957,
-                "value_change_pct": -8.938744041237616,
-                "yoy_change_pp": 0.5895946392268492
+                "yoy_pct": 22.912755638503608,
+                "value_usd_bn": 2.6909560000000003,
+                "value_change_usd_bn": -0.26498499999999936,
+                "value_change_pct": -8.964488804072863,
+                "yoy_change_pp": 0.5548350195820433
               },
               {
                 "name": "機械",
-                "yoy_pct": 30.684060596852042,
-                "value_usd_bn": 2.735105,
-                "value_change_usd_bn": 0.053996000000000155,
-                "value_change_pct": 2.01394273787452,
-                "yoy_change_pp": 15.51802808363705
+                "yoy_pct": 30.867919083153915,
+                "value_usd_bn": 2.738953,
+                "value_change_usd_bn": 0.05784400000000023,
+                "value_change_pct": 2.1574654368770623,
+                "yoy_change_pp": 15.701886569938923
               },
               {
                 "name": "塑膠、橡膠及其製品",
-                "yoy_pct": 14.19334242091021,
-                "value_usd_bn": 1.5774359999999998,
-                "value_change_usd_bn": 0.004646999999999846,
-                "value_change_pct": 0.29546239196738056,
-                "yoy_change_pp": 15.291532457338375
+                "yoy_pct": 14.10893364789959,
+                "value_usd_bn": 1.57627,
+                "value_change_usd_bn": 0.0034810000000000674,
+                "value_change_pct": 0.22132657336744263,
+                "yoy_change_pp": 15.207123684327756
               }
             ]
           },
@@ -2985,77 +3058,28 @@
                 "name": "資通與視聽產品",
                 "yoy_pct": 72.33445834521682,
                 "value_usd_bn": 33.916595,
-                "share_pct": 45.33515991417749,
-                "value_change_usd_bn": -0.9308830000000015,
-                "value_change_pct": -2.671306658117415,
-                "yoy_change_pp": -2.8917859190396626,
-                "share_change_pp": 0.9301325444928992
+                "share_pct": 45.33515991417749
               },
               {
                 "name": "電子零組件",
                 "yoy_pct": 32.78420495640533,
                 "value_usd_bn": 25.382856,
-                "share_pct": 33.92840100365439,
-                "value_change_usd_bn": -1.4477890000000002,
-                "value_change_pct": -5.39602756474919,
-                "yoy_change_pp": -23.157317739050285,
-                "share_change_pp": -0.2610323197927471
+                "share_pct": 33.92840100365439
               },
               {
                 "name": "基本金屬及其製品",
                 "yoy_pct": -1.5869414488099525,
-                "value_usd_bn": 2.481068,
-                "value_change_usd_bn": -0.26488299999999976,
-                "value_change_pct": -9.646311969878552,
-                "yoy_change_pp": -3.186102297285383
+                "value_usd_bn": 2.481068
               },
               {
                 "name": "機械",
                 "yoy_pct": 14.91550501233736,
-                "value_usd_bn": 2.5242109999999998,
-                "value_change_usd_bn": -0.27708100000000035,
-                "value_change_pct": -9.89118592420927,
-                "yoy_change_pp": -7.670800798330518
+                "value_usd_bn": 2.5242109999999998
               },
               {
                 "name": "塑膠、橡膠及其製品",
                 "yoy_pct": -0.414293679878039,
-                "value_usd_bn": 1.5448879999999998,
-                "value_change_usd_bn": -0.2235950000000002,
-                "value_change_pct": -12.643321988393454,
-                "yoy_change_pp": -6.3706118167064965
-              }
-            ]
-          },
-          {
-            "period": "2026-05",
-            "categories": [
-              {
-                "name": "資通與視聽產品",
-                "yoy_pct": 75.22624426425648,
-                "value_usd_bn": 34.847478,
-                "share_pct": 44.40502736968459
-              },
-              {
-                "name": "電子零組件",
-                "yoy_pct": 55.94152269545562,
-                "value_usd_bn": 26.830645,
-                "share_pct": 34.18943332344714
-              },
-              {
-                "name": "基本金屬及其製品",
-                "yoy_pct": 1.5991608484754303,
-                "value_usd_bn": 2.745951
-              },
-              {
-                "name": "機械",
-                "yoy_pct": 22.586305810667877,
-                "value_usd_bn": 2.801292
-              },
-              {
-                "name": "塑膠、橡膠及其製品",
-                "yoy_pct": 5.9563181368284575,
-                "value_usd_bn": 1.768483
+                "value_usd_bn": 1.5448879999999998
               }
             ]
           }
@@ -3067,11 +3091,11 @@
       "ok": true,
       "data": {
         "source": "TWSE OpenAPI",
-        "date": "1151207",
-        "close": "38886.28",
-        "direction": "-",
-        "change": "2,077.18",
-        "change_pct": "-5.07"
+        "date": "1151208",
+        "close": "38976.81",
+        "direction": "+",
+        "change": "90.53",
+        "change_pct": "0.23"
       }
     },
     "TAIEX History": {
@@ -3081,6 +3105,16 @@
         "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
         "frequency": "daily",
         "history": [
+          {
+            "date": "2026-12-09",
+            "close": 38633.29,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 343.52,
+            "official_change_pct": -0.88,
+            "previous_close": 38976.81,
+            "consecutive_close_change": -343.5199999999968,
+            "consecutive_close_change_pct": -0.881344573863271
+          },
           {
             "date": "2026-12-08",
             "close": 38976.81,
@@ -3166,28 +3200,18 @@
             "close": 39151.81,
             "official_direction": "<p style ='color:red'>+</p>",
             "official_change": 956.38,
-            "official_change_pct": 2.5,
-            "previous_close": 38195.43,
-            "consecutive_close_change": 956.3799999999974,
-            "consecutive_close_change_pct": 2.503912117234961
-          },
-          {
-            "date": "2026-11-25",
-            "close": 38195.43,
-            "official_direction": "<p style ='color:green'>-</p>",
-            "official_change": 1926.92,
-            "official_change_pct": -4.8
+            "official_change_pct": 2.5
           }
         ],
         "latest": {
-          "date": "2026-12-08",
-          "close": 38976.81,
-          "official_direction": "<p style ='color:red'>+</p>",
-          "official_change": 90.53,
-          "official_change_pct": 0.23,
-          "previous_close": 38886.28,
-          "consecutive_close_change": 90.52999999999884,
-          "consecutive_close_change_pct": 0.23280704659843737
+          "date": "2026-12-09",
+          "close": 38633.29,
+          "official_direction": "<p style ='color:green'>-</p>",
+          "official_change": 343.52,
+          "official_change_pct": -0.88,
+          "previous_close": 38976.81,
+          "consecutive_close_change": -343.5199999999968,
+          "consecutive_close_change_pct": -0.881344573863271
         },
         "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
       }
@@ -3195,11 +3219,11 @@
     "TSMC 2330": {
       "ok": true,
       "data": {
-        "date": "115/12/08",
-        "open": "2,125.00",
-        "high": "2,150.00",
-        "low": "2,105.00",
-        "close": "2,130.00",
+        "date": "115/12/09",
+        "open": "2,110.00",
+        "high": "2,135.00",
+        "low": "2,100.00",
+        "close": "2,120.00",
         "change": "-10.00"
       }
     },
@@ -3211,6 +3235,18 @@
         "stock_no": "2330",
         "frequency": "daily",
         "history": [
+          {
+            "date": "2026-12-09",
+            "open": 2110.0,
+            "high": 2135.0,
+            "low": 2100.0,
+            "close": 2120.0,
+            "official_change": -10.0,
+            "volume_shares": 26240682.0,
+            "previous_close": 2130.0,
+            "consecutive_close_change": -10.0,
+            "consecutive_close_change_pct": -0.4694835680751174
+          },
           {
             "date": "2026-12-08",
             "open": 2125.0,
@@ -3438,31 +3474,19 @@
             "previous_close": 2395.0,
             "consecutive_close_change": -55.0,
             "consecutive_close_change_pct": -2.2964509394572024
-          },
-          {
-            "date": "2026-11-11",
-            "open": 2330.0,
-            "high": 2395.0,
-            "low": 2305.0,
-            "close": 2395.0,
-            "official_change": 110.0,
-            "volume_shares": 33056476.0,
-            "previous_close": 2285.0,
-            "consecutive_close_change": 110.0,
-            "consecutive_close_change_pct": 4.814004376367615
           }
         ],
         "latest": {
-          "date": "2026-12-08",
-          "open": 2125.0,
-          "high": 2150.0,
-          "low": 2105.0,
-          "close": 2130.0,
+          "date": "2026-12-09",
+          "open": 2110.0,
+          "high": 2135.0,
+          "low": 2100.0,
+          "close": 2120.0,
           "official_change": -10.0,
-          "volume_shares": 39129002.0,
-          "previous_close": 2140.0,
+          "volume_shares": 26240682.0,
+          "previous_close": 2130.0,
           "consecutive_close_change": -10.0,
-          "consecutive_close_change_pct": -0.46728971962616817
+          "consecutive_close_change_pct": -0.4694835680751174
         },
         "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
       }
@@ -3471,12 +3495,12 @@
       "ok": true,
       "data": {
         "source": "TWSE BFI82U",
-        "date": "2026-12-08",
-        "foreign_net_twd": -24945966032.0,
-        "investment_trust_net_twd": -5053920410.0,
-        "dealer_proprietary_net_twd": 1000212841.0,
-        "dealer_hedge_net_twd": 815834227.0,
-        "institutional_total_net_twd": -28183839374.0
+        "date": "2026-12-09",
+        "foreign_net_twd": -35730599876.0,
+        "investment_trust_net_twd": 1992336337.0,
+        "dealer_proprietary_net_twd": -901472137.0,
+        "dealer_hedge_net_twd": -854079178.0,
+        "institutional_total_net_twd": -35493814854.0
       }
     },
     "TWSE Institutional Flow History": {
@@ -3487,17 +3511,30 @@
         "frequency": "daily",
         "history": [
           {
+            "date": "2026-12-09",
+            "foreign_net_twd": -35730599876.0,
+            "investment_trust_net_twd": 1992336337.0,
+            "dealer_proprietary_net_twd": -901472137.0,
+            "dealer_hedge_net_twd": -854079178.0,
+            "institutional_total_net_twd": -35493814854.0,
+            "foreign_net_change_twd": -10784633844.0,
+            "investment_trust_net_change_twd": 7075421294.0,
+            "dealer_proprietary_net_change_twd": -1901684978.0,
+            "dealer_hedge_net_change_twd": -1669913405.0,
+            "institutional_total_net_change_twd": -7280810933.0
+          },
+          {
             "date": "2026-12-08",
             "foreign_net_twd": -24945966032.0,
-            "investment_trust_net_twd": -5053920410.0,
+            "investment_trust_net_twd": -5083084957.0,
             "dealer_proprietary_net_twd": 1000212841.0,
             "dealer_hedge_net_twd": 815834227.0,
-            "institutional_total_net_twd": -28183839374.0,
+            "institutional_total_net_twd": -28213003921.0,
             "foreign_net_change_twd": -14238831671.0,
-            "investment_trust_net_change_twd": 1670705187.0,
+            "investment_trust_net_change_twd": 1641540640.0,
             "dealer_proprietary_net_change_twd": 2126402531.0,
             "dealer_hedge_net_change_twd": 2935354031.0,
-            "institutional_total_net_change_twd": -7506369922.0
+            "institutional_total_net_change_twd": -7535534469.0
           },
           {
             "date": "2026-12-07",
@@ -3596,34 +3633,21 @@
             "investment_trust_net_twd": 21213076619.0,
             "dealer_proprietary_net_twd": 4003444121.0,
             "dealer_hedge_net_twd": 8861705660.0,
-            "institutional_total_net_twd": -15102907225.0,
-            "foreign_net_change_twd": 74473664528.0,
-            "investment_trust_net_change_twd": -33821647676.0,
-            "dealer_proprietary_net_change_twd": 11366296223.0,
-            "dealer_hedge_net_change_twd": 14332070088.0,
-            "institutional_total_net_change_twd": 66350383163.0
-          },
-          {
-            "date": "2026-11-25",
-            "foreign_net_twd": -123654798153.0,
-            "investment_trust_net_twd": 55034724295.0,
-            "dealer_proprietary_net_twd": -7362852102.0,
-            "dealer_hedge_net_twd": -5470364428.0,
-            "institutional_total_net_twd": -81453290388.0
+            "institutional_total_net_twd": -15102907225.0
           }
         ],
         "latest": {
-          "date": "2026-12-08",
-          "foreign_net_twd": -24945966032.0,
-          "investment_trust_net_twd": -5053920410.0,
-          "dealer_proprietary_net_twd": 1000212841.0,
-          "dealer_hedge_net_twd": 815834227.0,
-          "institutional_total_net_twd": -28183839374.0,
-          "foreign_net_change_twd": -14238831671.0,
-          "investment_trust_net_change_twd": 1670705187.0,
-          "dealer_proprietary_net_change_twd": 2126402531.0,
-          "dealer_hedge_net_change_twd": 2935354031.0,
-          "institutional_total_net_change_twd": -7506369922.0
+          "date": "2026-12-09",
+          "foreign_net_twd": -35730599876.0,
+          "investment_trust_net_twd": 1992336337.0,
+          "dealer_proprietary_net_twd": -901472137.0,
+          "dealer_hedge_net_twd": -854079178.0,
+          "institutional_total_net_twd": -35493814854.0,
+          "foreign_net_change_twd": -10784633844.0,
+          "investment_trust_net_change_twd": 7075421294.0,
+          "dealer_proprietary_net_change_twd": -1901684978.0,
+          "dealer_hedge_net_change_twd": -1669913405.0,
+          "institutional_total_net_change_twd": -7280810933.0
         },
         "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
       }
@@ -3643,16 +3667,26 @@
               "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-08",
-                "close": 38976.81,
-                "official_direction": "<p style ='color:red'>+</p>",
-                "official_change": 90.53,
-                "official_change_pct": 0.23,
-                "previous_close": 38886.28,
-                "consecutive_close_change": 90.52999999999884,
-                "consecutive_close_change_pct": 0.23280704659843737
+                "date": "2026-12-09",
+                "close": 38633.29,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 343.52,
+                "official_change_pct": -0.88,
+                "previous_close": 38976.81,
+                "consecutive_close_change": -343.5199999999968,
+                "consecutive_close_change_pct": -0.881344573863271
               },
               "history": [
+                {
+                  "date": "2026-12-09",
+                  "close": 38633.29,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 343.52,
+                  "official_change_pct": -0.88,
+                  "previous_close": 38976.81,
+                  "consecutive_close_change": -343.5199999999968,
+                  "consecutive_close_change_pct": -0.881344573863271
+                },
                 {
                   "date": "2026-12-08",
                   "close": 38976.81,
@@ -3738,17 +3772,7 @@
                   "close": 39151.81,
                   "official_direction": "<p style ='color:red'>+</p>",
                   "official_change": 956.38,
-                  "official_change_pct": 2.5,
-                  "previous_close": 38195.43,
-                  "consecutive_close_change": 956.3799999999974,
-                  "consecutive_close_change_pct": 2.503912117234961
-                },
-                {
-                  "date": "2026-11-25",
-                  "close": 38195.43,
-                  "official_direction": "<p style ='color:green'>-</p>",
-                  "official_change": 1926.92,
-                  "official_change_pct": -4.8
+                  "official_change_pct": 2.5
                 }
               ],
               "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
@@ -3762,18 +3786,30 @@
               "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-08",
-                "open": 2125.0,
-                "high": 2150.0,
-                "low": 2105.0,
-                "close": 2130.0,
+                "date": "2026-12-09",
+                "open": 2110.0,
+                "high": 2135.0,
+                "low": 2100.0,
+                "close": 2120.0,
                 "official_change": -10.0,
-                "volume_shares": 39129002.0,
-                "previous_close": 2140.0,
+                "volume_shares": 26240682.0,
+                "previous_close": 2130.0,
                 "consecutive_close_change": -10.0,
-                "consecutive_close_change_pct": -0.46728971962616817
+                "consecutive_close_change_pct": -0.4694835680751174
               },
               "history": [
+                {
+                  "date": "2026-12-09",
+                  "open": 2110.0,
+                  "high": 2135.0,
+                  "low": 2100.0,
+                  "close": 2120.0,
+                  "official_change": -10.0,
+                  "volume_shares": 26240682.0,
+                  "previous_close": 2130.0,
+                  "consecutive_close_change": -10.0,
+                  "consecutive_close_change_pct": -0.4694835680751174
+                },
                 {
                   "date": "2026-12-08",
                   "open": 2125.0,
@@ -4001,18 +4037,6 @@
                   "previous_close": 2395.0,
                   "consecutive_close_change": -55.0,
                   "consecutive_close_change_pct": -2.2964509394572024
-                },
-                {
-                  "date": "2026-11-11",
-                  "open": 2330.0,
-                  "high": 2395.0,
-                  "low": 2305.0,
-                  "close": 2395.0,
-                  "official_change": 110.0,
-                  "volume_shares": 33056476.0,
-                  "previous_close": 2285.0,
-                  "consecutive_close_change": 110.0,
-                  "consecutive_close_change_pct": 4.814004376367615
                 }
               ],
               "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
@@ -4026,31 +4050,44 @@
               "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-08",
-                "foreign_net_twd": -24945966032.0,
-                "investment_trust_net_twd": -5053920410.0,
-                "dealer_proprietary_net_twd": 1000212841.0,
-                "dealer_hedge_net_twd": 815834227.0,
-                "institutional_total_net_twd": -28183839374.0,
-                "foreign_net_change_twd": -14238831671.0,
-                "investment_trust_net_change_twd": 1670705187.0,
-                "dealer_proprietary_net_change_twd": 2126402531.0,
-                "dealer_hedge_net_change_twd": 2935354031.0,
-                "institutional_total_net_change_twd": -7506369922.0
+                "date": "2026-12-09",
+                "foreign_net_twd": -35730599876.0,
+                "investment_trust_net_twd": 1992336337.0,
+                "dealer_proprietary_net_twd": -901472137.0,
+                "dealer_hedge_net_twd": -854079178.0,
+                "institutional_total_net_twd": -35493814854.0,
+                "foreign_net_change_twd": -10784633844.0,
+                "investment_trust_net_change_twd": 7075421294.0,
+                "dealer_proprietary_net_change_twd": -1901684978.0,
+                "dealer_hedge_net_change_twd": -1669913405.0,
+                "institutional_total_net_change_twd": -7280810933.0
               },
               "history": [
                 {
+                  "date": "2026-12-09",
+                  "foreign_net_twd": -35730599876.0,
+                  "investment_trust_net_twd": 1992336337.0,
+                  "dealer_proprietary_net_twd": -901472137.0,
+                  "dealer_hedge_net_twd": -854079178.0,
+                  "institutional_total_net_twd": -35493814854.0,
+                  "foreign_net_change_twd": -10784633844.0,
+                  "investment_trust_net_change_twd": 7075421294.0,
+                  "dealer_proprietary_net_change_twd": -1901684978.0,
+                  "dealer_hedge_net_change_twd": -1669913405.0,
+                  "institutional_total_net_change_twd": -7280810933.0
+                },
+                {
                   "date": "2026-12-08",
                   "foreign_net_twd": -24945966032.0,
-                  "investment_trust_net_twd": -5053920410.0,
+                  "investment_trust_net_twd": -5083084957.0,
                   "dealer_proprietary_net_twd": 1000212841.0,
                   "dealer_hedge_net_twd": 815834227.0,
-                  "institutional_total_net_twd": -28183839374.0,
+                  "institutional_total_net_twd": -28213003921.0,
                   "foreign_net_change_twd": -14238831671.0,
-                  "investment_trust_net_change_twd": 1670705187.0,
+                  "investment_trust_net_change_twd": 1641540640.0,
                   "dealer_proprietary_net_change_twd": 2126402531.0,
                   "dealer_hedge_net_change_twd": 2935354031.0,
-                  "institutional_total_net_change_twd": -7506369922.0
+                  "institutional_total_net_change_twd": -7535534469.0
                 },
                 {
                   "date": "2026-12-07",
@@ -4149,20 +4186,7 @@
                   "investment_trust_net_twd": 21213076619.0,
                   "dealer_proprietary_net_twd": 4003444121.0,
                   "dealer_hedge_net_twd": 8861705660.0,
-                  "institutional_total_net_twd": -15102907225.0,
-                  "foreign_net_change_twd": 74473664528.0,
-                  "investment_trust_net_change_twd": -33821647676.0,
-                  "dealer_proprietary_net_change_twd": 11366296223.0,
-                  "dealer_hedge_net_change_twd": 14332070088.0,
-                  "institutional_total_net_change_twd": 66350383163.0
-                },
-                {
-                  "date": "2026-11-25",
-                  "foreign_net_twd": -123654798153.0,
-                  "investment_trust_net_twd": 55034724295.0,
-                  "dealer_proprietary_net_twd": -7362852102.0,
-                  "dealer_hedge_net_twd": -5470364428.0,
-                  "institutional_total_net_twd": -81453290388.0
+                  "institutional_total_net_twd": -15102907225.0
                 }
               ],
               "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
@@ -4173,11 +4197,60 @@
               "label": "Taiwan export categories",
               "status": "available",
               "source": "Taiwan MOF",
-              "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11510/表2.xlsx",
-              "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f9fc5a222a1148e6b642c711a7b507fb",
+              "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+              "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
               "frequency": "monthly",
-              "latest_period": "2026-10",
+              "latest_period": "2026-11",
               "periods": [
+                {
+                  "period": "2026-11",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 47.43410631618028,
+                      "value_usd_bn": 41.803869,
+                      "share_pct": 45.08037658774729,
+                      "value_change_usd_bn": -5.791713999999999,
+                      "value_change_pct": -12.168595560642673,
+                      "yoy_change_pp": -25.498678246145275,
+                      "share_change_pp": -4.108844198086437
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 54.82755274551666,
+                      "value_usd_bn": 33.490285,
+                      "share_pct": 36.11518971679354,
+                      "value_change_usd_bn": 0.8068010000000001,
+                      "value_change_pct": 2.4685281410023485,
+                      "yoy_change_pp": -6.555353303648033,
+                      "share_change_pp": 2.337368137714151
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 35.879169320679544,
+                      "value_usd_bn": 3.0099940000000003,
+                      "value_change_usd_bn": 0.13182300000000025,
+                      "value_change_pct": 4.580096179135994,
+                      "yoy_change_pp": 0.13521117147948303
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 31.909129764339113,
+                      "value_usd_bn": 3.1479850000000003,
+                      "value_change_usd_bn": 0.26550100000000043,
+                      "value_change_pct": 9.21084037240104,
+                      "yoy_change_pp": -3.5433356721820815
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": 13.476537264947098,
+                      "value_usd_bn": 1.659945,
+                      "value_change_usd_bn": 0.10231900000000005,
+                      "value_change_pct": 6.568906785069076,
+                      "yoy_change_pp": 1.9993605047163605
+                    }
+                  ]
+                },
                 {
                   "period": "2026-10",
                   "categories": [
@@ -4186,44 +4259,44 @@
                       "yoy_pct": 72.93278456232555,
                       "value_usd_bn": 47.595583,
                       "share_pct": 49.189220785833726,
-                      "value_change_usd_bn": 8.467861999999997,
-                      "value_change_pct": 21.64159267032188,
-                      "yoy_change_pp": -30.088991556730477,
-                      "share_change_pp": 4.329382296620402
+                      "value_change_usd_bn": 8.436803999999995,
+                      "value_change_pct": 21.545115081346115,
+                      "yoy_change_pp": -30.25014201889786,
+                      "share_change_pp": 4.2907084611861706
                     },
                     {
                       "name": "電子零組件",
                       "yoy_pct": 61.382906049164696,
                       "value_usd_bn": 32.683484,
                       "share_pct": 33.77782157907939,
-                      "value_change_usd_bn": 1.5524479999999983,
-                      "value_change_pct": 4.986817656823236,
-                      "yoy_change_pp": 16.075061343681007,
-                      "share_change_pp": -1.9138366946515504
+                      "value_change_usd_bn": 1.5880909999999986,
+                      "value_change_pct": 5.107158478427974,
+                      "yoy_change_pp": 16.241429321567693,
+                      "share_change_pp": -1.8754066753117726
                     },
                     {
                       "name": "基本金屬及其製品",
                       "yoy_pct": 35.74395814920006,
                       "value_usd_bn": 2.878171,
-                      "value_change_usd_bn": 0.1864539999999999,
-                      "value_change_pct": 6.926954059434921,
-                      "yoy_change_pp": 12.796442891051647
+                      "value_change_usd_bn": 0.1872149999999997,
+                      "value_change_pct": 6.957192908393882,
+                      "yoy_change_pp": 12.831202510696453
                     },
                     {
                       "name": "機械",
                       "yoy_pct": 35.452465436521194,
                       "value_usd_bn": 2.882484,
-                      "value_change_usd_bn": 0.14737899999999993,
-                      "value_change_pct": 5.388422016705023,
-                      "yoy_change_pp": 4.768404839669152
+                      "value_change_usd_bn": 0.14353099999999985,
+                      "value_change_pct": 5.240360093802261,
+                      "yoy_change_pp": 4.58454635336728
                     },
                     {
                       "name": "塑膠、橡膠及其製品",
                       "yoy_pct": 11.477176760230737,
                       "value_usd_bn": 1.557626,
-                      "value_change_usd_bn": -0.019809999999999883,
-                      "value_change_pct": -1.2558354189963894,
-                      "yoy_change_pp": -2.716165660679472
+                      "value_change_usd_bn": -0.018644000000000105,
+                      "value_change_pct": -1.1827922881232342,
+                      "yoy_change_pp": -2.6317568876688533
                     }
                   ]
                 },
@@ -4232,47 +4305,47 @@
                   "categories": [
                     {
                       "name": "資通與視聽產品",
-                      "yoy_pct": 103.02177611905603,
-                      "value_usd_bn": 39.127721,
-                      "share_pct": 44.859838489213324,
-                      "value_change_usd_bn": 5.991089000000002,
-                      "value_change_pct": 18.07995755271689,
-                      "yoy_change_pp": 61.075941284123815,
-                      "share_change_pp": 4.6362532251175566
+                      "yoy_pct": 103.18292658122341,
+                      "value_usd_bn": 39.158779,
+                      "share_pct": 44.898512324647555,
+                      "value_change_usd_bn": 6.022147000000004,
+                      "value_change_pct": 18.173684640008087,
+                      "yoy_change_pp": 61.2370917462912,
+                      "share_change_pp": 4.674927060551788
                     },
                     {
                       "name": "電子零組件",
-                      "yoy_pct": 45.30784470548369,
-                      "value_usd_bn": 31.131036,
-                      "share_pct": 35.69165827373094,
-                      "value_change_usd_bn": -1.0463090000000008,
-                      "value_change_pct": -3.2516946317354667,
-                      "yoy_change_pp": -12.50027274483098,
-                      "share_change_pp": -3.3674766492064876
+                      "yoy_pct": 45.141476727597,
+                      "value_usd_bn": 31.095393,
+                      "share_pct": 35.65322825439116,
+                      "value_change_usd_bn": -1.0819520000000011,
+                      "value_change_pct": -3.3624651132652525,
+                      "yoy_change_pp": -12.666640722717666,
+                      "share_change_pp": -3.4059066685462653
                     },
                     {
                       "name": "基本金屬及其製品",
-                      "yoy_pct": 22.947515258148414,
-                      "value_usd_bn": 2.691717,
-                      "value_change_usd_bn": -0.26422399999999957,
-                      "value_change_pct": -8.938744041237616,
-                      "yoy_change_pp": 0.5895946392268492
+                      "yoy_pct": 22.912755638503608,
+                      "value_usd_bn": 2.6909560000000003,
+                      "value_change_usd_bn": -0.26498499999999936,
+                      "value_change_pct": -8.964488804072863,
+                      "yoy_change_pp": 0.5548350195820433
                     },
                     {
                       "name": "機械",
-                      "yoy_pct": 30.684060596852042,
-                      "value_usd_bn": 2.735105,
-                      "value_change_usd_bn": 0.053996000000000155,
-                      "value_change_pct": 2.01394273787452,
-                      "yoy_change_pp": 15.51802808363705
+                      "yoy_pct": 30.867919083153915,
+                      "value_usd_bn": 2.738953,
+                      "value_change_usd_bn": 0.05784400000000023,
+                      "value_change_pct": 2.1574654368770623,
+                      "yoy_change_pp": 15.701886569938923
                     },
                     {
                       "name": "塑膠、橡膠及其製品",
-                      "yoy_pct": 14.19334242091021,
-                      "value_usd_bn": 1.5774359999999998,
-                      "value_change_usd_bn": 0.004646999999999846,
-                      "value_change_pct": 0.29546239196738056,
-                      "yoy_change_pp": 15.291532457338375
+                      "yoy_pct": 14.10893364789959,
+                      "value_usd_bn": 1.57627,
+                      "value_change_usd_bn": 0.0034810000000000674,
+                      "value_change_pct": 0.22132657336744263,
+                      "yoy_change_pp": 15.207123684327756
                     }
                   ]
                 },
@@ -4381,77 +4454,28 @@
                       "name": "資通與視聽產品",
                       "yoy_pct": 72.33445834521682,
                       "value_usd_bn": 33.916595,
-                      "share_pct": 45.33515991417749,
-                      "value_change_usd_bn": -0.9308830000000015,
-                      "value_change_pct": -2.671306658117415,
-                      "yoy_change_pp": -2.8917859190396626,
-                      "share_change_pp": 0.9301325444928992
+                      "share_pct": 45.33515991417749
                     },
                     {
                       "name": "電子零組件",
                       "yoy_pct": 32.78420495640533,
                       "value_usd_bn": 25.382856,
-                      "share_pct": 33.92840100365439,
-                      "value_change_usd_bn": -1.4477890000000002,
-                      "value_change_pct": -5.39602756474919,
-                      "yoy_change_pp": -23.157317739050285,
-                      "share_change_pp": -0.2610323197927471
+                      "share_pct": 33.92840100365439
                     },
                     {
                       "name": "基本金屬及其製品",
                       "yoy_pct": -1.5869414488099525,
-                      "value_usd_bn": 2.481068,
-                      "value_change_usd_bn": -0.26488299999999976,
-                      "value_change_pct": -9.646311969878552,
-                      "yoy_change_pp": -3.186102297285383
+                      "value_usd_bn": 2.481068
                     },
                     {
                       "name": "機械",
                       "yoy_pct": 14.91550501233736,
-                      "value_usd_bn": 2.5242109999999998,
-                      "value_change_usd_bn": -0.27708100000000035,
-                      "value_change_pct": -9.89118592420927,
-                      "yoy_change_pp": -7.670800798330518
+                      "value_usd_bn": 2.5242109999999998
                     },
                     {
                       "name": "塑膠、橡膠及其製品",
                       "yoy_pct": -0.414293679878039,
-                      "value_usd_bn": 1.5448879999999998,
-                      "value_change_usd_bn": -0.2235950000000002,
-                      "value_change_pct": -12.643321988393454,
-                      "yoy_change_pp": -6.3706118167064965
-                    }
-                  ]
-                },
-                {
-                  "period": "2026-05",
-                  "categories": [
-                    {
-                      "name": "資通與視聽產品",
-                      "yoy_pct": 75.22624426425648,
-                      "value_usd_bn": 34.847478,
-                      "share_pct": 44.40502736968459
-                    },
-                    {
-                      "name": "電子零組件",
-                      "yoy_pct": 55.94152269545562,
-                      "value_usd_bn": 26.830645,
-                      "share_pct": 34.18943332344714
-                    },
-                    {
-                      "name": "基本金屬及其製品",
-                      "yoy_pct": 1.5991608484754303,
-                      "value_usd_bn": 2.745951
-                    },
-                    {
-                      "name": "機械",
-                      "yoy_pct": 22.586305810667877,
-                      "value_usd_bn": 2.801292
-                    },
-                    {
-                      "name": "塑膠、橡膠及其製品",
-                      "yoy_pct": 5.9563181368284575,
-                      "value_usd_bn": 1.768483
+                      "value_usd_bn": 1.5448879999999998
                     }
                   ]
                 }
