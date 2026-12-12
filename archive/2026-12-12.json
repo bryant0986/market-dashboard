@@ -1,0 +1,4463 @@
+{
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12T21:24:19.235245+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-12\n\n🔑 Today in 3\n1. 台灣 11 月出口年增率增長 44.8%，其中資通與視聽產品以及電子零組件維持主要成長動能。\n2. 美國通膨處於高位，FOMC 於 12 月 9 日決議調升聯邦基金利率 1 碼至 4% 至 4.25% 區間。\n3. 12 月 11 日美股 Nasdaq 上漲 1.09%，同日台股 TAIEX 下跌 5.31%，外資單日賣超 502 億元。\n\n🌐 Cross-Market\n- 總體經濟與利率：美國 11 月 CPI 年增 3.73%，美債 10 年期殖利率下降 5.0 bps 至 4.88%。\n- 原油市場（⚠️ 12/08資料）：布蘭特原油現貨收在每桶 101.36 美元，日變動為 +6.48%。\n- AI 發展：OpenAI 推出新旗艦模型 GPT-6.3 Astra，Google 升級 SynthID 驗證機制。\n- 匯率動態：12 月 11 日新台幣對美元收在 33.096，日變動幅度為 +0.27%。\n\n🚨 Event Focus\n- 12 月 16 日將發布 EIA 週度石油庫存數據，持續觀察庫存變化對市場的影響。\n- 12 月 28 日（估計發布窗口）將迎來 PCE 與 Core PCE 數據發布，為物價走勢提供最新佐證。\n\n👀 Watch Next\n- 留意美聯儲高利率背景下，通膨數據對後續政策立場可能產生的方向性影響。\n- 台灣出口數據僅作為總體外需線索，特定企業營收與訂單表現仍需等待公司官方財報獨立驗證。\n\n🎯 Bottom Line\n當前市場呈現通膨壓力與政策緊縮交織狀態，各類資產表現方向分歧。主要不確定性聚焦於物價降溫進程與能源價格波動。\n\n📚 Sources\nEIA｜Federal Reserve｜OpenAI｜Google｜Meta｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "data_health": {
+    "total": 38,
+    "success": 38,
+    "failed_count": 0,
+    "failed_items": []
+  },
+  "signals": {
+    "signals": [
+      {
+        "name": "Taiwan Exports YoY",
+        "score": 2,
+        "direction": "up",
+        "evidence": "+44.8%"
+      },
+      {
+        "name": "Nasdaq",
+        "score": 1,
+        "direction": "up",
+        "evidence": "+1.09%"
+      },
+      {
+        "name": "TWSE Foreign Flow",
+        "score": 1,
+        "direction": "sell",
+        "evidence": "-502 億元"
+      },
+      {
+        "name": "S&P 500",
+        "score": 0,
+        "direction": "up",
+        "evidence": "+0.28%"
+      },
+      {
+        "name": "US 10Y",
+        "score": 0,
+        "direction": "down",
+        "evidence": "-5.0 bps"
+      },
+      {
+        "name": "EIA Crude Inventory",
+        "score": 0,
+        "direction": "build",
+        "evidence": "+2.4 mb"
+      }
+    ],
+    "notable": [
+      {
+        "name": "Taiwan Exports YoY",
+        "score": 2,
+        "direction": "up",
+        "evidence": "+44.8%"
+      },
+      {
+        "name": "Nasdaq",
+        "score": 1,
+        "direction": "up",
+        "evidence": "+1.09%"
+      },
+      {
+        "name": "TWSE Foreign Flow",
+        "score": 1,
+        "direction": "sell",
+        "evidence": "-502 億元"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "Inflation Pressure",
+      "score": 2,
+      "label": "elevated",
+      "evidence": "CPI YoY 3.73%; PCE YoY 3.84%; Core PCE YoY 3.26%"
+    },
+    {
+      "name": "Taiwan Export Momentum",
+      "score": 2,
+      "label": "high-growth",
+      "evidence": "YoY +44.8%"
+    },
+    {
+      "name": "Labor Cooling",
+      "score": 1,
+      "label": "mixed",
+      "evidence": "unemployment 4.0%, -0.1 pp; NFP monthly -6k"
+    },
+    {
+      "name": "Taiwan Foreign Flow",
+      "score": 1,
+      "label": "net-sell",
+      "evidence": "-502 億元"
+    },
+    {
+      "name": "Oil Inventory Signal",
+      "score": 0,
+      "label": "balanced",
+      "evidence": "weekly +2.4 mb"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-16",
+      "label": "EIA 週度石油庫存",
+      "certainty": "scheduled-cadence",
+      "days_ahead": 4,
+      "priority": "WATCH",
+      "related_data": [
+        "WTI",
+        "Brent",
+        "EIA Crude Inventory"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "label": "PCE / Core PCE",
+      "certainty": "estimated-window",
+      "days_ahead": 16,
+      "priority": "MONITOR",
+      "related_data": [
+        "PCE",
+        "Core PCE",
+        "US 10Y Treasury"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "台灣出口",
+      "certainty": "estimated-window",
+      "days_ahead": 27,
+      "priority": "MONITOR",
+      "related_data": [
+        "Taiwan Exports",
+        "TAIEX",
+        "TSMC 2330",
+        "TWSE Institutional Flows"
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "label": "美國 CPI",
+      "certainty": "estimated-window",
+      "days_ahead": 29,
+      "priority": "MONITOR",
+      "related_data": [
+        "CPI",
+        "US 10Y Treasury"
+      ]
+    }
+  ],
+  "macro_intelligence": {
+    "version": "V28 Macro Intelligence",
+    "scope": "Official/free macro data expansion for dashboard and archive only.",
+    "panels": {
+      "Inflation": [
+        {
+          "label": "Headline CPI",
+          "status": "available",
+          "date": "2026-11",
+          "frequency": "monthly",
+          "value": 337.196,
+          "value_text": "337.196 index",
+          "mom_pct": -0.08296886297098838,
+          "yoy_pct": 3.732507237058674,
+          "source": "BLS",
+          "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SA0",
+          "series_id": "CUSR0000SA0",
+          "interpretation_limits": "Index data only; no consensus, surprise, causality, or forecast."
+        },
+        {
+          "label": "Core CPI",
+          "status": "available",
+          "date": "2026-11",
+          "frequency": "monthly",
+          "value": 340.732,
+          "value_text": "340.732 index",
+          "mom_pct": 0.2447778758458519,
+          "yoy_pct": 2.9268101122814927,
+          "source": "BLS",
+          "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SA0L1E",
+          "series_id": "CUSR0000SA0L1E",
+          "interpretation_limits": "BLS index data only; no consensus, surprise, policy causality, or forecast is inferred."
+        },
+        {
+          "label": "PPI final demand",
+          "status": "available",
+          "date": "2026-10",
+          "frequency": "monthly",
+          "value": 160.254,
+          "value_text": "160.254 index",
+          "mom_pct": 0.34752878853341496,
+          "yoy_pct": 6.524239060350041,
+          "source": "BLS",
+          "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPSFD4",
+          "series_id": "WPSFD4",
+          "interpretation_limits": "BLS index data only; no consensus, surprise, policy causality, or forecast is inferred."
+        },
+        {
+          "label": "PCE price index",
+          "status": "available",
+          "date": "2026-10-01",
+          "frequency": "monthly",
+          "value": 132.703,
+          "value_text": "132.703 index",
+          "mom_pct": 0.31750111503368983,
+          "yoy_pct": 3.844588778464666,
+          "source": "BEA via FRED",
+          "source_url": null,
+          "series_id": "PCEPI",
+          "interpretation_limits": "Index data only; no consensus, surprise, causality, or forecast."
+        },
+        {
+          "label": "Core PCE price index",
+          "status": "available",
+          "date": "2026-10-01",
+          "frequency": "monthly",
+          "value": 131.312,
+          "value_text": "131.312 index",
+          "mom_pct": 0.29252495627401853,
+          "yoy_pct": 3.2611174458380887,
+          "source": "BEA via FRED",
+          "source_url": null,
+          "series_id": "PCEPILFE",
+          "interpretation_limits": "Index data only; no consensus, surprise, causality, or forecast."
+        }
+      ],
+      "Labor": [
+        {
+          "label": "Initial jobless claims",
+          "status": "available",
+          "date": "2026-11-28",
+          "frequency": "weekly",
+          "value": 265613,
+          "value_text": "265,613 claims",
+          "weekly_change": 84156,
+          "source": "DOL ETA",
+          "source_url": "https://oui.doleta.gov/unemploy/csv/ar539.csv",
+          "aggregation": "sum of jurisdiction rows",
+          "series_id": "ETA 539 c3",
+          "interpretation_limits": "Official weekly claims data only; no consensus, surprise, seasonal-adjustment assumption, causality, or forecast is inferred."
+        },
+        {
+          "label": "Unemployment rate",
+          "status": "available",
+          "date": "2026-11",
+          "frequency": "monthly",
+          "value": 4.0,
+          "value_text": "4.0%",
+          "change_pp": -0.09999999999999964,
+          "source": "BLS",
+          "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000",
+          "series_id": "LNS14000000",
+          "interpretation_limits": "BLS labor-force series only; no policy causality or forecast."
+        },
+        {
+          "label": "Nonfarm payrolls",
+          "status": "available",
+          "date": "2026-11",
+          "frequency": "monthly",
+          "value": 159209.0,
+          "value_text": "159,209k payroll level",
+          "change_thousands": -6.0,
+          "source": "BLS",
+          "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CES0000000001",
+          "series_id": "CES0000000001",
+          "interpretation_limits": "BLS payroll level/change only; no policy causality or forecast."
+        }
+      ],
+      "Rates": [
+        {
+          "label": "US 2Y Treasury",
+          "status": "available",
+          "date": "2026-12-11",
+          "frequency": "daily",
+          "value": 4.74,
+          "value_text": "4.74%",
+          "change_bps": -4.0000000000000036,
+          "source": "U.S. Treasury",
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+        },
+        {
+          "label": "US 10Y Treasury",
+          "status": "available",
+          "date": "2026-12-11",
+          "frequency": "daily",
+          "value": 4.88,
+          "value_text": "4.88%",
+          "change_bps": -4.999999999999982,
+          "source": "U.S. Treasury",
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+        },
+        {
+          "label": "2Y-10Y yield spread",
+          "status": "available",
+          "date": "2026-12-11",
+          "frequency": "daily",
+          "spread_bps": 13.999999999999968,
+          "value_text": "+14.0 bps",
+          "two_year": 4.74,
+          "ten_year": 4.88,
+          "change_bps": -0.9999999999999787,
+          "source": "U.S. Treasury",
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+          "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
+        }
+      ],
+      "Retail": [
+        {
+          "label": "Retail and food services sales",
+          "status": "available",
+          "date": "2026-10",
+          "frequency": "monthly",
+          "value_usd_bn": 748.22,
+          "value_text": "USD 748.2B",
+          "mom_pct": 0.21201735247516532,
+          "yoy_pct": 6.823409148990544,
+          "source": "U.S. Census Bureau MARTS",
+          "source_url": "https://www.census.gov/retail/marts/www/adv44X72.txt",
+          "interpretation_limits": "Adjusted sales data are not price-adjusted; no consensus, surprise, causality, or forecast is inferred."
+        }
+      ]
+    },
+    "guardrails": [
+      "Native dates and frequencies are retained.",
+      "Monthly, weekly, and daily series are not treated as same-day causes.",
+      "Missing values, consensus, surprise, causality, and forecasts are not inferred.",
+      "Partial data-source failure remains visible at the dataset level."
+    ]
+  },
+  "fed_intelligence": {
+    "ok": true,
+    "data": {
+      "version": "V29 Fed Intelligence",
+      "source": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "frequency": "event",
+      "statements": [
+        {
+          "source": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "date": "2026-12-09",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "frequency": "event",
+          "fields": {
+            "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate.",
+            "economic_activity": "Economic activity is expanding at a strong pace.",
+            "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+            "inflation": "Inflation remains elevated.",
+            "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+          },
+          "policy_action": {
+            "action": "hike",
+            "rate_range": null,
+            "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+          }
+        },
+        {
+          "source": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "date": "2026-10-28",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "frequency": "event",
+          "fields": {
+            "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+            "economic_activity": "Economic activity is expanding at a strong pace.",
+            "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+            "inflation": "Inflation remains elevated.",
+            "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+          },
+          "policy_action": {
+            "action": "hold",
+            "rate_range": {
+              "low": 3.75,
+              "high": 4.0,
+              "text": "3.75-4.00%"
+            },
+            "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+          }
+        },
+        {
+          "source": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "date": "2026-09-16",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "frequency": "event",
+          "fields": {
+            "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+            "economic_activity": "Economic activity is expanding at a solid pace.",
+            "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+            "inflation": "Inflation remains elevated.",
+            "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+          },
+          "policy_action": {
+            "action": "hike",
+            "rate_range": null,
+            "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+          }
+        },
+        {
+          "source": "Federal Reserve",
+          "title": "Federal Reserve issues FOMC statement",
+          "date": "2026-07-29",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+          "frequency": "event",
+          "fields": {
+            "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate.",
+            "economic_activity": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East.",
+            "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+            "inflation": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy.",
+            "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+          },
+          "policy_action": {
+            "action": "hold",
+            "rate_range": {
+              "low": 3.5,
+              "high": 3.75,
+              "text": "3.50-3.75%"
+            },
+            "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate."
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "newer_date": "2026-12-09",
+          "older_date": "2026-10-28",
+          "policy_action": {
+            "status": "changed",
+            "newer_action": {
+              "action": "hike",
+              "rate_range": null,
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+            },
+            "older_action": {
+              "action": "hold",
+              "rate_range": {
+                "low": 3.75,
+                "high": 4.0,
+                "text": "3.75-4.00%"
+              },
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          "wording_changes": [
+            {
+              "field": "economic_activity",
+              "status": "unchanged",
+              "newer_text": "Economic activity is expanding at a strong pace.",
+              "older_text": "Economic activity is expanding at a strong pace."
+            },
+            {
+              "field": "labor_market",
+              "status": "unchanged",
+              "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+            },
+            {
+              "field": "inflation",
+              "status": "unchanged",
+              "newer_text": "Inflation remains elevated.",
+              "older_text": "Inflation remains elevated."
+            },
+            {
+              "field": "balance_sheet",
+              "status": "unchanged",
+              "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+              "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            }
+          ],
+          "market_interpretation": {
+            "label": "policy action changed",
+            "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+            "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+          }
+        },
+        {
+          "newer_date": "2026-10-28",
+          "older_date": "2026-09-16",
+          "policy_action": {
+            "status": "changed",
+            "newer_action": {
+              "action": "hold",
+              "rate_range": {
+                "low": 3.75,
+                "high": 4.0,
+                "text": "3.75-4.00%"
+              },
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            },
+            "older_action": {
+              "action": "hike",
+              "rate_range": null,
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          "wording_changes": [
+            {
+              "field": "economic_activity",
+              "status": "changed",
+              "newer_text": "Economic activity is expanding at a strong pace.",
+              "older_text": "Economic activity is expanding at a solid pace."
+            },
+            {
+              "field": "labor_market",
+              "status": "unchanged",
+              "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+            },
+            {
+              "field": "inflation",
+              "status": "unchanged",
+              "newer_text": "Inflation remains elevated.",
+              "older_text": "Inflation remains elevated."
+            },
+            {
+              "field": "balance_sheet",
+              "status": "unchanged",
+              "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+              "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            }
+          ],
+          "market_interpretation": {
+            "label": "policy action changed",
+            "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+            "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+          }
+        },
+        {
+          "newer_date": "2026-09-16",
+          "older_date": "2026-07-29",
+          "policy_action": {
+            "status": "changed",
+            "newer_action": {
+              "action": "hike",
+              "rate_range": null,
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            },
+            "older_action": {
+              "action": "hold",
+              "rate_range": {
+                "low": 3.5,
+                "high": 3.75,
+                "text": "3.50-3.75%"
+              },
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          "wording_changes": [
+            {
+              "field": "economic_activity",
+              "status": "changed",
+              "newer_text": "Economic activity is expanding at a solid pace.",
+              "older_text": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East."
+            },
+            {
+              "field": "labor_market",
+              "status": "unchanged",
+              "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+            },
+            {
+              "field": "inflation",
+              "status": "changed",
+              "newer_text": "Inflation remains elevated.",
+              "older_text": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy."
+            },
+            {
+              "field": "balance_sheet",
+              "status": "unchanged",
+              "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+              "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            }
+          ],
+          "market_interpretation": {
+            "label": "policy action changed",
+            "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+            "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+          }
+        }
+      ],
+      "guardrails": [
+        "Policy action, wording changes, and market interpretation are separated.",
+        "Only official Federal Reserve statements are used for policy text.",
+        "Market interpretation is textual and constrained; it is not a price reaction, forecast, or causal claim."
+      ]
+    }
+  },
+  "oil_intelligence": {
+    "ok": true,
+    "data": {
+      "version": "V30 Oil Intelligence",
+      "source": "EIA",
+      "frequency": "weekly",
+      "panels": {
+        "Inventories": [
+          {
+            "label": "Commercial crude oil inventories ex-SPR",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 424.555,
+            "value_text": "424.6 million barrels",
+            "change": 2.361,
+            "change_unit": "million barrels",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+            "series_id": "PET.WCESTUS1.W",
+            "group": "Inventories",
+            "interpretation_limits": "EIA weekly petroleum data only; no consensus, surprise, price causality, or forecast is inferred."
+          },
+          {
+            "label": "Total motor gasoline stocks",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 223.235,
+            "value_text": "223.2 million barrels",
+            "change": 4.4150000000000205,
+            "change_unit": "million barrels",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WGTSTUS1&f=W",
+            "series_id": "PET.WGTSTUS1.W",
+            "group": "Inventories",
+            "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+          },
+          {
+            "label": "Distillate fuel oil stocks",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 112.703,
+            "value_text": "112.7 million barrels",
+            "change": 5.8940000000000055,
+            "change_unit": "million barrels",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+            "series_id": "PET.WDISTUS1.W",
+            "group": "Inventories",
+            "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+          }
+        ],
+        "Supply": [
+          {
+            "label": "U.S. crude oil field production",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 14.215,
+            "value_text": "14.215 million barrels per day",
+            "change": 0.1269999999999989,
+            "change_unit": "million barrels per day",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
+            "series_id": "PET.WCRFPUS2.W",
+            "group": "Supply",
+            "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+          },
+          {
+            "label": "U.S. crude oil imports",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 6.444,
+            "value_text": "6.444 million barrels per day",
+            "change": 0.7400000000000002,
+            "change_unit": "million barrels per day",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRIMUS2&f=W",
+            "series_id": "PET.WCRIMUS2.W",
+            "group": "Supply",
+            "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+          }
+        ],
+        "Refining": [
+          {
+            "label": "Refinery operable capacity utilization",
+            "status": "available",
+            "date": "2026-12-04",
+            "frequency": "weekly",
+            "value": 97.7,
+            "value_text": "97.7 percent",
+            "change": -0.09999999999999432,
+            "change_unit": "percentage points",
+            "source": "EIA",
+            "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WPULEUS3&f=W",
+            "series_id": "PET.WPULEUS3.W",
+            "group": "Refining",
+            "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+          }
+        ]
+      },
+      "guardrails": [
+        "All oil data uses official EIA weekly series.",
+        "Inventory and flow series are not mixed into same-unit calculations.",
+        "No inventory surprise, consensus estimate, causal price claim, or forecast is generated.",
+        "Partial source failures remain visible at the individual dataset level."
+      ]
+    }
+  },
+  "taiwan_intelligence": {
+    "ok": true,
+    "data": {
+      "version": "V31 Taiwan Intelligence",
+      "source": "TWSE / Taiwan MOF",
+      "frequency": "mixed",
+      "panels": {
+        "Equity Index": [
+          {
+            "label": "TAIEX multi-day history",
+            "status": "available",
+            "source": "TWSE MI_INDEX",
+            "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
+            "frequency": "daily",
+            "latest": {
+              "date": "2026-12-11",
+              "close": 36814.39,
+              "official_direction": "<p style ='color:green'>-</p>",
+              "official_change": 2065.73,
+              "official_change_pct": -5.31,
+              "previous_close": 38880.12,
+              "consecutive_close_change": -2065.730000000003,
+              "consecutive_close_change_pct": -5.313075165405876
+            },
+            "history": [
+              {
+                "date": "2026-12-11",
+                "close": 36814.39,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 2065.73,
+                "official_change_pct": -5.31,
+                "previous_close": 38880.12,
+                "consecutive_close_change": -2065.730000000003,
+                "consecutive_close_change_pct": -5.313075165405876
+              },
+              {
+                "date": "2026-12-10",
+                "close": 38880.12,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 246.83,
+                "official_change_pct": 0.64,
+                "previous_close": 38633.29,
+                "consecutive_close_change": 246.83000000000175,
+                "consecutive_close_change_pct": 0.6389049444145237
+              },
+              {
+                "date": "2026-12-09",
+                "close": 38633.29,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 343.52,
+                "official_change_pct": -0.88,
+                "previous_close": 38976.81,
+                "consecutive_close_change": -343.5199999999968,
+                "consecutive_close_change_pct": -0.881344573863271
+              },
+              {
+                "date": "2026-12-08",
+                "close": 38976.81,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 90.53,
+                "official_change_pct": 0.23,
+                "previous_close": 38886.28,
+                "consecutive_close_change": 90.52999999999884,
+                "consecutive_close_change_pct": 0.23280704659843737
+              },
+              {
+                "date": "2026-12-07",
+                "close": 38886.28,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 2077.18,
+                "official_change_pct": -5.07,
+                "previous_close": 40963.46,
+                "consecutive_close_change": -2077.1800000000003,
+                "consecutive_close_change_pct": -5.070811889425357
+              },
+              {
+                "date": "2026-12-04",
+                "close": 40963.46,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 1079.63,
+                "official_change_pct": -2.57,
+                "previous_close": 42043.09,
+                "consecutive_close_change": -1079.6299999999974,
+                "consecutive_close_change_pct": -2.5679130625270346
+              },
+              {
+                "date": "2026-12-03",
+                "close": 42043.09,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 791.08,
+                "official_change_pct": 1.92,
+                "previous_close": 41252.01,
+                "consecutive_close_change": 791.0799999999945,
+                "consecutive_close_change_pct": 1.91767625383586
+              },
+              {
+                "date": "2026-12-02",
+                "close": 41252.01,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 288.03,
+                "official_change_pct": -0.69,
+                "previous_close": 41540.04,
+                "consecutive_close_change": -288.02999999999884,
+                "consecutive_close_change_pct": -0.6933792071456812
+              },
+              {
+                "date": "2026-12-01",
+                "close": 41540.04,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 420.49,
+                "official_change_pct": 1.02,
+                "previous_close": 41119.55,
+                "consecutive_close_change": 420.48999999999796,
+                "consecutive_close_change_pct": 1.0226036033954602
+              },
+              {
+                "date": "2026-11-30",
+                "close": 41119.55,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 1811.47,
+                "official_change_pct": 4.61
+              }
+            ],
+            "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
+          }
+        ],
+        "TSMC": [
+          {
+            "label": "TSMC 2330 multi-day history",
+            "status": "available",
+            "source": "TWSE STOCK_DAY",
+            "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
+            "frequency": "daily",
+            "latest": {
+              "date": "2026-12-11",
+              "open": 2010.0,
+              "high": 2035.0,
+              "low": 2000.0,
+              "close": 2010.0,
+              "official_change": -100.0,
+              "volume_shares": 39832879.0,
+              "previous_close": 2110.0,
+              "consecutive_close_change": -100.0,
+              "consecutive_close_change_pct": -4.739336492890995
+            },
+            "history": [
+              {
+                "date": "2026-12-11",
+                "open": 2010.0,
+                "high": 2035.0,
+                "low": 2000.0,
+                "close": 2010.0,
+                "official_change": -100.0,
+                "volume_shares": 39832879.0,
+                "previous_close": 2110.0,
+                "consecutive_close_change": -100.0,
+                "consecutive_close_change_pct": -4.739336492890995
+              },
+              {
+                "date": "2026-12-10",
+                "open": 2160.0,
+                "high": 2160.0,
+                "low": 2110.0,
+                "close": 2110.0,
+                "official_change": null,
+                "volume_shares": 28217385.0,
+                "previous_close": 2120.0,
+                "consecutive_close_change": -10.0,
+                "consecutive_close_change_pct": -0.4716981132075472
+              },
+              {
+                "date": "2026-12-09",
+                "open": 2110.0,
+                "high": 2135.0,
+                "low": 2100.0,
+                "close": 2120.0,
+                "official_change": -10.0,
+                "volume_shares": 30235682.0,
+                "previous_close": 2130.0,
+                "consecutive_close_change": -10.0,
+                "consecutive_close_change_pct": -0.4694835680751174
+              },
+              {
+                "date": "2026-12-08",
+                "open": 2125.0,
+                "high": 2150.0,
+                "low": 2105.0,
+                "close": 2130.0,
+                "official_change": -10.0,
+                "volume_shares": 39129002.0,
+                "previous_close": 2140.0,
+                "consecutive_close_change": -10.0,
+                "consecutive_close_change_pct": -0.46728971962616817
+              },
+              {
+                "date": "2026-12-07",
+                "open": 2215.0,
+                "high": 2235.0,
+                "low": 2140.0,
+                "close": 2140.0,
+                "official_change": -120.0,
+                "volume_shares": 34631897.0,
+                "previous_close": 2260.0,
+                "consecutive_close_change": -120.0,
+                "consecutive_close_change_pct": -5.3097345132743365
+              },
+              {
+                "date": "2026-12-04",
+                "open": 2330.0,
+                "high": 2335.0,
+                "low": 2255.0,
+                "close": 2260.0,
+                "official_change": -55.0,
+                "volume_shares": 29037807.0,
+                "previous_close": 2315.0,
+                "consecutive_close_change": -55.0,
+                "consecutive_close_change_pct": -2.375809935205184
+              },
+              {
+                "date": "2026-12-03",
+                "open": 2300.0,
+                "high": 2330.0,
+                "low": 2280.0,
+                "close": 2315.0,
+                "official_change": 5.0,
+                "volume_shares": 25137280.0,
+                "previous_close": 2310.0,
+                "consecutive_close_change": 5.0,
+                "consecutive_close_change_pct": 0.21645021645021645
+              },
+              {
+                "date": "2026-12-02",
+                "open": 2340.0,
+                "high": 2350.0,
+                "low": 2280.0,
+                "close": 2310.0,
+                "official_change": 30.0,
+                "volume_shares": 30189343.0,
+                "previous_close": 2280.0,
+                "consecutive_close_change": 30.0,
+                "consecutive_close_change_pct": 1.3157894736842104
+              },
+              {
+                "date": "2026-12-01",
+                "open": 2270.0,
+                "high": 2335.0,
+                "low": 2270.0,
+                "close": 2280.0,
+                "official_change": 0.0,
+                "volume_shares": 40249937.0,
+                "previous_close": 2280.0,
+                "consecutive_close_change": 0.0,
+                "consecutive_close_change_pct": 0.0
+              },
+              {
+                "date": "2026-11-30",
+                "open": 2225.0,
+                "high": 2295.0,
+                "low": 2205.0,
+                "close": 2280.0,
+                "official_change": 100.0,
+                "volume_shares": 67300182.0,
+                "previous_close": 2180.0,
+                "consecutive_close_change": 100.0,
+                "consecutive_close_change_pct": 4.587155963302752
+              },
+              {
+                "date": "2026-11-27",
+                "open": 2145.0,
+                "high": 2180.0,
+                "low": 2135.0,
+                "close": 2180.0,
+                "official_change": 35.0,
+                "volume_shares": 42505491.0,
+                "previous_close": 2145.0,
+                "consecutive_close_change": 35.0,
+                "consecutive_close_change_pct": 1.6317016317016315
+              },
+              {
+                "date": "2026-11-26",
+                "open": 2150.0,
+                "high": 2170.0,
+                "low": 2120.0,
+                "close": 2145.0,
+                "official_change": -5.0,
+                "volume_shares": 45892693.0,
+                "previous_close": 2150.0,
+                "consecutive_close_change": -5.0,
+                "consecutive_close_change_pct": -0.23255813953488372
+              },
+              {
+                "date": "2026-11-25",
+                "open": 2150.0,
+                "high": 2170.0,
+                "low": 2020.0,
+                "close": 2150.0,
+                "official_change": -80.0,
+                "volume_shares": 84911914.0,
+                "previous_close": 2230.0,
+                "consecutive_close_change": -80.0,
+                "consecutive_close_change_pct": -3.587443946188341
+              },
+              {
+                "date": "2026-11-24",
+                "open": 2230.0,
+                "high": 2230.0,
+                "low": 2230.0,
+                "close": 2230.0,
+                "official_change": 200.0,
+                "volume_shares": 13213039.0,
+                "previous_close": 2030.0,
+                "consecutive_close_change": 200.0,
+                "consecutive_close_change_pct": 9.852216748768473
+              },
+              {
+                "date": "2026-11-23",
+                "open": 1990.0,
+                "high": 2050.0,
+                "low": 1970.0,
+                "close": 2030.0,
+                "official_change": 30.0,
+                "volume_shares": 69364106.0,
+                "previous_close": 2000.0,
+                "consecutive_close_change": 30.0,
+                "consecutive_close_change_pct": 1.5
+              },
+              {
+                "date": "2026-11-20",
+                "open": 2035.0,
+                "high": 2060.0,
+                "low": 1970.0,
+                "close": 2000.0,
+                "official_change": -100.0,
+                "volume_shares": 88179393.0,
+                "previous_close": 2100.0,
+                "consecutive_close_change": -100.0,
+                "consecutive_close_change_pct": -4.761904761904762
+              },
+              {
+                "date": "2026-11-19",
+                "open": 2165.0,
+                "high": 2190.0,
+                "low": 2085.0,
+                "close": 2100.0,
+                "official_change": -75.0,
+                "volume_shares": 56582314.0,
+                "previous_close": 2175.0,
+                "consecutive_close_change": -75.0,
+                "consecutive_close_change_pct": -3.4482758620689653
+              },
+              {
+                "date": "2026-11-18",
+                "open": 2200.0,
+                "high": 2210.0,
+                "low": 2150.0,
+                "close": 2175.0,
+                "official_change": 5.0,
+                "volume_shares": 50794225.0,
+                "previous_close": 2170.0,
+                "consecutive_close_change": 5.0,
+                "consecutive_close_change_pct": 0.2304147465437788
+              },
+              {
+                "date": "2026-11-17",
+                "open": 2195.0,
+                "high": 2270.0,
+                "low": 2155.0,
+                "close": 2170.0,
+                "official_change": -45.0,
+                "volume_shares": 61610981.0,
+                "previous_close": 2215.0,
+                "consecutive_close_change": -45.0,
+                "consecutive_close_change_pct": -2.0316027088036117
+              },
+              {
+                "date": "2026-11-16",
+                "open": 2340.0,
+                "high": 2350.0,
+                "low": 2215.0,
+                "close": 2215.0,
+                "official_change": -135.0,
+                "volume_shares": 52604545.0,
+                "previous_close": 2350.0,
+                "consecutive_close_change": -135.0,
+                "consecutive_close_change_pct": -5.74468085106383
+              }
+            ],
+            "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
+          }
+        ],
+        "Institutional Flows": [
+          {
+            "label": "TWSE institutional-flow multi-day history",
+            "status": "available",
+            "source": "TWSE BFI82U",
+            "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
+            "frequency": "daily",
+            "latest": {
+              "date": "2026-12-11",
+              "foreign_net_twd": -50187919204.0,
+              "investment_trust_net_twd": -9715877066.0,
+              "dealer_proprietary_net_twd": -7577655137.0,
+              "dealer_hedge_net_twd": -3272198929.0,
+              "institutional_total_net_twd": -70753650336.0,
+              "foreign_net_change_twd": -41890101563.0,
+              "investment_trust_net_change_twd": -11558469174.0,
+              "dealer_proprietary_net_change_twd": -6698255136.0,
+              "dealer_hedge_net_change_twd": -3693077985.0,
+              "institutional_total_net_change_twd": -63839903858.0
+            },
+            "history": [
+              {
+                "date": "2026-12-11",
+                "foreign_net_twd": -50187919204.0,
+                "investment_trust_net_twd": -9715877066.0,
+                "dealer_proprietary_net_twd": -7577655137.0,
+                "dealer_hedge_net_twd": -3272198929.0,
+                "institutional_total_net_twd": -70753650336.0,
+                "foreign_net_change_twd": -41890101563.0,
+                "investment_trust_net_change_twd": -11558469174.0,
+                "dealer_proprietary_net_change_twd": -6698255136.0,
+                "dealer_hedge_net_change_twd": -3693077985.0,
+                "institutional_total_net_change_twd": -63839903858.0
+              },
+              {
+                "date": "2026-12-10",
+                "foreign_net_twd": -8297817641.0,
+                "investment_trust_net_twd": 1842592108.0,
+                "dealer_proprietary_net_twd": -879400001.0,
+                "dealer_hedge_net_twd": 420879056.0,
+                "institutional_total_net_twd": -6913746478.0,
+                "foreign_net_change_twd": 27432782235.0,
+                "investment_trust_net_change_twd": -306647446.0,
+                "dealer_proprietary_net_change_twd": 22072136.0,
+                "dealer_hedge_net_change_twd": 1274958234.0,
+                "institutional_total_net_change_twd": 28423165159.0
+              },
+              {
+                "date": "2026-12-09",
+                "foreign_net_twd": -35730599876.0,
+                "investment_trust_net_twd": 2149239554.0,
+                "dealer_proprietary_net_twd": -901472137.0,
+                "dealer_hedge_net_twd": -854079178.0,
+                "institutional_total_net_twd": -35336911637.0,
+                "foreign_net_change_twd": -10784633844.0,
+                "investment_trust_net_change_twd": 7232324511.0,
+                "dealer_proprietary_net_change_twd": -1901684978.0,
+                "dealer_hedge_net_change_twd": -1669913405.0,
+                "institutional_total_net_change_twd": -7123907716.0
+              },
+              {
+                "date": "2026-12-08",
+                "foreign_net_twd": -24945966032.0,
+                "investment_trust_net_twd": -5083084957.0,
+                "dealer_proprietary_net_twd": 1000212841.0,
+                "dealer_hedge_net_twd": 815834227.0,
+                "institutional_total_net_twd": -28213003921.0,
+                "foreign_net_change_twd": -14238831671.0,
+                "investment_trust_net_change_twd": 1641540640.0,
+                "dealer_proprietary_net_change_twd": 2126402531.0,
+                "dealer_hedge_net_change_twd": 2935354031.0,
+                "institutional_total_net_change_twd": -7535534469.0
+              },
+              {
+                "date": "2026-12-07",
+                "foreign_net_twd": -10707134361.0,
+                "investment_trust_net_twd": -6724625597.0,
+                "dealer_proprietary_net_twd": -1126189690.0,
+                "dealer_hedge_net_twd": -2119519804.0,
+                "institutional_total_net_twd": -20677469452.0,
+                "foreign_net_change_twd": 30511224878.0,
+                "investment_trust_net_change_twd": -14129876818.0,
+                "dealer_proprietary_net_change_twd": 1619671075.0,
+                "dealer_hedge_net_change_twd": 55897517.0,
+                "institutional_total_net_change_twd": 18056916652.0
+              },
+              {
+                "date": "2026-12-04",
+                "foreign_net_twd": -41218359239.0,
+                "investment_trust_net_twd": 7405251221.0,
+                "dealer_proprietary_net_twd": -2745860765.0,
+                "dealer_hedge_net_twd": -2175417321.0,
+                "institutional_total_net_twd": -38734386104.0,
+                "foreign_net_change_twd": -75595202714.0,
+                "investment_trust_net_change_twd": -1827033460.0,
+                "dealer_proprietary_net_change_twd": -6968296357.0,
+                "dealer_hedge_net_change_twd": -5183130521.0,
+                "institutional_total_net_change_twd": -89573663052.0
+              },
+              {
+                "date": "2026-12-03",
+                "foreign_net_twd": 34376843475.0,
+                "investment_trust_net_twd": 9232284681.0,
+                "dealer_proprietary_net_twd": 4222435592.0,
+                "dealer_hedge_net_twd": 3007713200.0,
+                "institutional_total_net_twd": 50839276948.0,
+                "foreign_net_change_twd": 34643961532.0,
+                "investment_trust_net_change_twd": 4318198995.0,
+                "dealer_proprietary_net_change_twd": 7435698479.0,
+                "dealer_hedge_net_change_twd": 5489011250.0,
+                "institutional_total_net_change_twd": 51886870256.0
+              },
+              {
+                "date": "2026-12-02",
+                "foreign_net_twd": -267118057.0,
+                "investment_trust_net_twd": 4914085686.0,
+                "dealer_proprietary_net_twd": -3213262887.0,
+                "dealer_hedge_net_twd": -2481298050.0,
+                "institutional_total_net_twd": -1047593308.0,
+                "foreign_net_change_twd": -2027803703.0,
+                "investment_trust_net_change_twd": -19669740202.0,
+                "dealer_proprietary_net_change_twd": -2079169080.0,
+                "dealer_hedge_net_change_twd": -3815123507.0,
+                "institutional_total_net_change_twd": -27591836492.0
+              },
+              {
+                "date": "2026-12-01",
+                "foreign_net_twd": 1760685646.0,
+                "investment_trust_net_twd": 24583825888.0,
+                "dealer_proprietary_net_twd": -1134093807.0,
+                "dealer_hedge_net_twd": 1333825457.0,
+                "institutional_total_net_twd": 26544243184.0,
+                "foreign_net_change_twd": -32493945184.0,
+                "investment_trust_net_change_twd": 12147102611.0,
+                "dealer_proprietary_net_change_twd": -1560548715.0,
+                "dealer_hedge_net_change_twd": -5233098157.0,
+                "institutional_total_net_change_twd": -27140489445.0
+              },
+              {
+                "date": "2026-11-30",
+                "foreign_net_twd": 34254630830.0,
+                "investment_trust_net_twd": 12436723277.0,
+                "dealer_proprietary_net_twd": 426454908.0,
+                "dealer_hedge_net_twd": 6566923614.0,
+                "institutional_total_net_twd": 53684732629.0
+              }
+            ],
+            "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
+          }
+        ],
+        "Export Categories": [
+          {
+            "label": "Taiwan export categories",
+            "status": "available",
+            "source": "Taiwan MOF",
+            "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+            "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+            "frequency": "monthly",
+            "latest_period": "2026-11",
+            "periods": [
+              {
+                "period": "2026-11",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 47.43410631618028,
+                    "value_usd_bn": 41.803869,
+                    "share_pct": 45.08037658774729,
+                    "value_change_usd_bn": -5.791713999999999,
+                    "value_change_pct": -12.168595560642673,
+                    "yoy_change_pp": -25.498678246145275,
+                    "share_change_pp": -4.108844198086437
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 54.82755274551666,
+                    "value_usd_bn": 33.490285,
+                    "share_pct": 36.11518971679354,
+                    "value_change_usd_bn": 0.8068010000000001,
+                    "value_change_pct": 2.4685281410023485,
+                    "yoy_change_pp": -6.555353303648033,
+                    "share_change_pp": 2.337368137714151
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 35.879169320679544,
+                    "value_usd_bn": 3.0099940000000003,
+                    "value_change_usd_bn": 0.13182300000000025,
+                    "value_change_pct": 4.580096179135994,
+                    "yoy_change_pp": 0.13521117147948303
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 31.909129764339113,
+                    "value_usd_bn": 3.1479850000000003,
+                    "value_change_usd_bn": 0.26550100000000043,
+                    "value_change_pct": 9.21084037240104,
+                    "yoy_change_pp": -3.5433356721820815
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": 13.476537264947098,
+                    "value_usd_bn": 1.659945,
+                    "value_change_usd_bn": 0.10231900000000005,
+                    "value_change_pct": 6.568906785069076,
+                    "yoy_change_pp": 1.9993605047163605
+                  }
+                ]
+              },
+              {
+                "period": "2026-10",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 72.93278456232555,
+                    "value_usd_bn": 47.595583,
+                    "share_pct": 49.189220785833726,
+                    "value_change_usd_bn": 8.436803999999995,
+                    "value_change_pct": 21.545115081346115,
+                    "yoy_change_pp": -30.25014201889786,
+                    "share_change_pp": 4.2907084611861706
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 61.382906049164696,
+                    "value_usd_bn": 32.683484,
+                    "share_pct": 33.77782157907939,
+                    "value_change_usd_bn": 1.5880909999999986,
+                    "value_change_pct": 5.107158478427974,
+                    "yoy_change_pp": 16.241429321567693,
+                    "share_change_pp": -1.8754066753117726
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 35.74395814920006,
+                    "value_usd_bn": 2.878171,
+                    "value_change_usd_bn": 0.1872149999999997,
+                    "value_change_pct": 6.957192908393882,
+                    "yoy_change_pp": 12.831202510696453
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 35.452465436521194,
+                    "value_usd_bn": 2.882484,
+                    "value_change_usd_bn": 0.14353099999999985,
+                    "value_change_pct": 5.240360093802261,
+                    "yoy_change_pp": 4.58454635336728
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": 11.477176760230737,
+                    "value_usd_bn": 1.557626,
+                    "value_change_usd_bn": -0.018644000000000105,
+                    "value_change_pct": -1.1827922881232342,
+                    "yoy_change_pp": -2.6317568876688533
+                  }
+                ]
+              },
+              {
+                "period": "2026-09",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 103.18292658122341,
+                    "value_usd_bn": 39.158779,
+                    "share_pct": 44.898512324647555,
+                    "value_change_usd_bn": 6.022147000000004,
+                    "value_change_pct": 18.173684640008087,
+                    "yoy_change_pp": 61.2370917462912,
+                    "share_change_pp": 4.674927060551788
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 45.141476727597,
+                    "value_usd_bn": 31.095393,
+                    "share_pct": 35.65322825439116,
+                    "value_change_usd_bn": -1.0819520000000011,
+                    "value_change_pct": -3.3624651132652525,
+                    "yoy_change_pp": -12.666640722717666,
+                    "share_change_pp": -3.4059066685462653
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 22.912755638503608,
+                    "value_usd_bn": 2.6909560000000003,
+                    "value_change_usd_bn": -0.26498499999999936,
+                    "value_change_pct": -8.964488804072863,
+                    "yoy_change_pp": 0.5548350195820433
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 30.867919083153915,
+                    "value_usd_bn": 2.738953,
+                    "value_change_usd_bn": 0.05784400000000023,
+                    "value_change_pct": 2.1574654368770623,
+                    "yoy_change_pp": 15.701886569938923
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": 14.10893364789959,
+                    "value_usd_bn": 1.57627,
+                    "value_change_usd_bn": 0.0034810000000000674,
+                    "value_change_pct": 0.22132657336744263,
+                    "yoy_change_pp": 15.207123684327756
+                  }
+                ]
+              },
+              {
+                "period": "2026-08",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 41.945834834932214,
+                    "value_usd_bn": 33.136632,
+                    "share_pct": 40.22358526409577,
+                    "value_change_usd_bn": 1.7642029999999984,
+                    "value_change_pct": 5.623418575590683,
+                    "yoy_change_pp": 12.428155265265868,
+                    "share_change_pp": -1.443214548036977
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 57.80811745031467,
+                    "value_usd_bn": 32.177345,
+                    "share_pct": 39.059134922937425,
+                    "value_change_usd_bn": 4.441962,
+                    "value_change_pct": 16.015506257836783,
+                    "yoy_change_pp": 7.264986394002271,
+                    "share_change_pp": 2.2228207448471764
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 22.357920618921565,
+                    "value_usd_bn": 2.9559409999999997,
+                    "value_change_usd_bn": 0.1525979999999998,
+                    "value_change_pct": 5.443429505415491,
+                    "yoy_change_pp": -2.43832535674726
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 15.166032513214992,
+                    "value_usd_bn": 2.6811089999999997,
+                    "value_change_usd_bn": 0.13473799999999958,
+                    "value_change_pct": 5.291373487995251,
+                    "yoy_change_pp": 4.363777454519241
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": -1.0981900364281658,
+                    "value_usd_bn": 1.572789,
+                    "value_change_usd_bn": 0.02587600000000001,
+                    "value_change_pct": 1.6727508269695848,
+                    "yoy_change_pp": -4.934788891140713
+                  }
+                ]
+              },
+              {
+                "period": "2026-07",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 29.517679569666345,
+                    "value_usd_bn": 31.372429,
+                    "share_pct": 41.666799812132744,
+                    "value_change_usd_bn": -2.5441660000000006,
+                    "value_change_pct": -7.501242385917574,
+                    "yoy_change_pp": -42.816778775550475,
+                    "share_change_pp": -3.668360102044744
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 50.5431310563124,
+                    "value_usd_bn": 27.735383000000002,
+                    "share_pct": 36.83631417809025,
+                    "value_change_usd_bn": 2.352527000000002,
+                    "value_change_pct": 9.268172974703878,
+                    "yoy_change_pp": 17.758926099907065,
+                    "share_change_pp": 2.907913174435855
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": 24.796245975668825,
+                    "value_usd_bn": 2.803343,
+                    "value_change_usd_bn": 0.32227499999999987,
+                    "value_change_pct": 12.989365869859265,
+                    "yoy_change_pp": 26.383187424478777
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 10.802255058695751,
+                    "value_usd_bn": 2.546371,
+                    "value_change_usd_bn": 0.0221600000000004,
+                    "value_change_pct": 0.8778980837972896,
+                    "yoy_change_pp": -4.113249953641608
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": 3.8365988547125474,
+                    "value_usd_bn": 1.546913,
+                    "value_change_usd_bn": 0.0020250000000001656,
+                    "value_change_pct": 0.1310774632206455,
+                    "yoy_change_pp": 4.250892534590586
+                  }
+                ]
+              },
+              {
+                "period": "2026-06",
+                "categories": [
+                  {
+                    "name": "資通與視聽產品",
+                    "yoy_pct": 72.33445834521682,
+                    "value_usd_bn": 33.916595,
+                    "share_pct": 45.33515991417749
+                  },
+                  {
+                    "name": "電子零組件",
+                    "yoy_pct": 32.78420495640533,
+                    "value_usd_bn": 25.382856,
+                    "share_pct": 33.92840100365439
+                  },
+                  {
+                    "name": "基本金屬及其製品",
+                    "yoy_pct": -1.5869414488099525,
+                    "value_usd_bn": 2.481068
+                  },
+                  {
+                    "name": "機械",
+                    "yoy_pct": 14.91550501233736,
+                    "value_usd_bn": 2.5242109999999998
+                  },
+                  {
+                    "name": "塑膠、橡膠及其製品",
+                    "yoy_pct": -0.414293679878039,
+                    "value_usd_bn": 1.5448879999999998
+                  }
+                ]
+              }
+            ],
+            "interpretation_limits": "Monthly export-category data is descriptive; it is not a same-day explanation for equity, FX, or fund-flow moves."
+          }
+        ]
+      },
+      "guardrails": [
+        "TAIEX, TSMC, and institutional flows are daily TWSE data.",
+        "Export-category data is monthly Taiwan MOF goods-trade data.",
+        "Daily and monthly data are shown separately and must not be written as same-day causality.",
+        "No missing value, consensus, surprise, forecast, or causal relationship is inferred.",
+        "Partial source failures remain visible at the individual dataset level."
+      ]
+    }
+  },
+  "news_event_context": {
+    "Fed / Macro": [
+      {
+        "title": "最新 FOMC 政策聲明",
+        "source": "Federal Reserve",
+        "date": "2026-12-09",
+        "fact": "最新 FOMC 政策聲明已取得；英文官方政策敘述保留於下方供查核。",
+        "context": "這是目前可驗證的 Fed 政策背景；可與 CPI、PCE、就業及美債殖利率一起觀察政策環境。",
+        "limits": "單一 FOMC statement 或單一通膨／就業數據，都不能保證下一次會議的升息或降息結果。",
+        "original_title": "Latest FOMC Statement",
+        "original_summary": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+      },
+      {
+        "title": "總體經濟脈動",
+        "source": "BLS / BEA via FRED",
+        "date": "",
+        "fact": "CPI 2026-11：MoM -0.08%、YoY +3.73%；核心 PCE 2026-10：YoY +3.26%；失業率 2026-11：4.0%；非農就業月變動 2026-11：-6k",
+        "context": "通膨與就業資料提供 Fed 雙重使命的當期背景，也可搭配 US 10Y 的變化觀察市場利率環境。",
+        "limits": "不同資料的發布月份可能不同，不能把不同期別直接視為同一天的因果關係。",
+        "original_title": "Macro Pulse",
+        "original_summary": null
+      }
+    ],
+    "Oil": [
+      {
+        "title": "EIA 美國原油庫存",
+        "source": "EIA",
+        "date": "2026-12-04",
+        "fact": "美國商業原油庫存（不含 SPR）424.6 百萬桶，週變動 +2.4 百萬桶（截至 2026-12-04 當週）",
+        "context": "庫存的大幅增減是原油供需平衡的重要觀察線索，可與 WTI、Brent 的同期走勢一起閱讀。",
+        "limits": "單一週庫存變動不能單獨解釋油價方向；仍可能同時受到地緣政治、供給政策與需求預期影響。",
+        "original_title": "EIA Crude Inventory",
+        "original_summary": null
+      }
+    ],
+    "AI / Tech": [
+      {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
+        "date": "2026-12-11",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Introducing GPT‑6.3 Astra",
+        "original_summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      },
+      {
+        "title": "Google 官方 AI / 科技更新",
+        "source": "Google",
+        "date": "2026-12-10",
+        "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "New updates to SynthID Detector",
+        "original_summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+      },
+      {
+        "title": "Google 官方 AI / 科技更新",
+        "source": "Google",
+        "date": "2026-12-10",
+        "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Search Live adds new visual responses for your voice conversations.",
+        "original_summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+      },
+      {
+        "title": "OpenAI 官方 AI / 科技更新",
+        "source": "OpenAI",
+        "date": "2026-12-10",
+        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Investing in San Francisco",
+        "original_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      },
+      {
+        "title": "Meta 官方 AI / 科技更新",
+        "source": "Meta",
+        "date": "2026-12-10",
+        "fact": "Meta 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
+        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
+        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
+        "original_title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+        "original_summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative..."
+      }
+    ],
+    "Taiwan": [
+      {
+        "title": "台灣出口動能",
+        "source": "Taiwan MOF",
+        "date": "2026-12-09",
+        "fact": "2026-11 台灣出口 USD 92.7 bn，MoM -4.2%，YoY +44.8%；主要品項：資通與視聽產品 +47.4%、電子零組件 +54.8%、基本金屬及其製品 +35.9%",
+        "context": "出口總額與品項結構可用來觀察台灣外需環境與產業出口動能。",
+        "limits": "出口成長不能直接等同於台積電、AI 伺服器或任何特定公司的訂單、營收、獲利或股價表現。",
+        "original_title": "Taiwan Export Momentum",
+        "original_summary": null
+      },
+      {
+        "title": "台股法人資金流向",
+        "source": "TWSE BFI82U",
+        "date": "2026-12-11",
+        "fact": "外資及陸資 -502 億元；三大法人合計 -708 億元",
+        "context": "法人買賣超提供當日資金方向資訊，可與大盤及匯率同時觀察，但不預設彼此存在因果關係。",
+        "limits": "單日法人流向不能代表長期趨勢，也不能單獨解釋匯率、景氣或未來股市方向。",
+        "original_title": "TWSE Institutional Flow",
+        "original_summary": null
+      }
+    ]
+  },
+  "historical_similarity": {
+    "ok": true,
+    "data": {
+      "source": "FRED / EIA",
+      "current_date": "2026-12-08",
+      "current_features": {
+        "sp": -1.98698036249696,
+        "nd": -3.1207598371777507,
+        "wti": -2.894372693726943,
+        "brent": 3.1339031339031322
+      },
+      "analogs": [
+        {
+          "date": "2026-08-24",
+          "distance": 0.35061535643703157,
+          "sp_5d_after": 0.4348701008511936,
+          "sp_20d_after": 1.46063040484212,
+          "features": {
+            "sp": -1.1904362264462862,
+            "nd": -2.4947353922381468,
+            "wti": 0.3486750348675001,
+            "brent": 0.3029319485015546
+          }
+        },
+        {
+          "date": "2026-06-08",
+          "distance": 0.36450770204210425,
+          "sp_5d_after": 2.0060142619296193,
+          "sp_20d_after": 1.0394653869368784,
+          "features": {
+            "sp": -2.5556713456386673,
+            "nd": -4.272005452100124,
+            "wti": -1.0004168403501394,
+            "brent": -0.8444399226778029
+          }
+        },
+        {
+          "date": "2026-10-22",
+          "distance": 0.38153425597763674,
+          "sp_5d_after": 0.7432703110748065,
+          "sp_20d_after": -6.362686160113687,
+          "features": {
+            "sp": -1.0411851147847526,
+            "nd": -2.636054389936291,
+            "wti": -0.420208194059782,
+            "brent": -0.7597942223980956
+          }
+        }
+      ],
+      "method": "Nearest historical 5-observation cross-asset return patterns; descriptive only."
+    }
+  },
+  "market_data": {
+    "S&P 500": {
+      "ok": true,
+      "data": {
+        "latest": {
+          "date": "2026-12-11",
+          "value": 7066.17
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "value": 7046.57
+        },
+        "change": 19.600000000000364,
+        "change_pct": 0.2781495110387091
+      }
+    },
+    "Nasdaq Composite": {
+      "ok": true,
+      "data": {
+        "latest": {
+          "date": "2026-12-11",
+          "value": 23587.96
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "value": 23334.34
+        },
+        "change": 253.61999999999898,
+        "change_pct": 1.0868959653454908
+      }
+    },
+    "WTI": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "series_id": "PET.RWTC.D",
+        "instrument_name": "WTI Spot",
+        "latest": {
+          "date": "2026-12-08",
+          "value": 84.21
+        },
+        "previous": {
+          "date": "2026-12-07",
+          "value": 83.58
+        },
+        "change": 0.6299999999999955,
+        "change_pct": 0.7537688442211001
+      },
+      "used_fallback": false
+    },
+    "Brent": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "series_id": "PET.RBRTE.D",
+        "instrument_name": "Brent Spot",
+        "latest": {
+          "date": "2026-12-08",
+          "value": 101.36
+        },
+        "previous": {
+          "date": "2026-12-07",
+          "value": 95.19
+        },
+        "change": 6.170000000000002,
+        "change_pct": 6.4817732955142375
+      },
+      "used_fallback": false
+    },
+    "Market Trends": {
+      "ok": true,
+      "data": {
+        "source": "FRED / EIA",
+        "trends": [
+          {
+            "label": "S&P 500",
+            "latest_date": "2026-12-11",
+            "latest_value": 7066.17,
+            "ret_5": -3.164283746764107,
+            "ret_20": -6.931009957325742
+          },
+          {
+            "label": "Nasdaq Composite",
+            "latest_date": "2026-12-11",
+            "latest_value": 23587.96,
+            "ret_5": -2.4758153007552046,
+            "ret_20": -7.00987026380495
+          },
+          {
+            "label": "WTI Spot",
+            "latest_date": "2026-12-08",
+            "latest_value": 84.21,
+            "ret_5": -2.894372693726943,
+            "ret_20": -6.847345132743375
+          },
+          {
+            "label": "Brent Spot",
+            "latest_date": "2026-12-08",
+            "latest_value": 101.36,
+            "ret_5": 3.1339031339031322,
+            "ret_20": 12.422360248447209
+          }
+        ],
+        "failures": []
+      }
+    },
+    "Historical Similarity": {
+      "ok": true,
+      "data": {
+        "source": "FRED / EIA",
+        "current_date": "2026-12-08",
+        "current_features": {
+          "sp": -1.98698036249696,
+          "nd": -3.1207598371777507,
+          "wti": -2.894372693726943,
+          "brent": 3.1339031339031322
+        },
+        "analogs": [
+          {
+            "date": "2026-08-24",
+            "distance": 0.35061535643703157,
+            "sp_5d_after": 0.4348701008511936,
+            "sp_20d_after": 1.46063040484212,
+            "features": {
+              "sp": -1.1904362264462862,
+              "nd": -2.4947353922381468,
+              "wti": 0.3486750348675001,
+              "brent": 0.3029319485015546
+            }
+          },
+          {
+            "date": "2026-06-08",
+            "distance": 0.36450770204210425,
+            "sp_5d_after": 2.0060142619296193,
+            "sp_20d_after": 1.0394653869368784,
+            "features": {
+              "sp": -2.5556713456386673,
+              "nd": -4.272005452100124,
+              "wti": -1.0004168403501394,
+              "brent": -0.8444399226778029
+            }
+          },
+          {
+            "date": "2026-10-22",
+            "distance": 0.38153425597763674,
+            "sp_5d_after": 0.7432703110748065,
+            "sp_20d_after": -6.362686160113687,
+            "features": {
+              "sp": -1.0411851147847526,
+              "nd": -2.636054389936291,
+              "wti": -0.420208194059782,
+              "brent": -0.7597942223980956
+            }
+          }
+        ],
+        "method": "Nearest historical 5-observation cross-asset return patterns; descriptive only."
+      }
+    },
+    "FOMC Statement": {
+      "ok": true,
+      "data": {
+        "source": "Federal Reserve",
+        "title": "Federal Reserve issues FOMC statement",
+        "date": "2026-12-09",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate.",
+        "summary_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. Economic activity is expanding at a strong pace. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated."
+      }
+    },
+    "Fed Intelligence": {
+      "ok": true,
+      "data": {
+        "version": "V29 Fed Intelligence",
+        "source": "Federal Reserve",
+        "source_url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "frequency": "event",
+        "statements": [
+          {
+            "source": "Federal Reserve",
+            "title": "Federal Reserve issues FOMC statement",
+            "date": "2026-12-09",
+            "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "frequency": "event",
+            "fields": {
+              "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate.",
+              "economic_activity": "Economic activity is expanding at a strong pace.",
+              "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "inflation": "Inflation remains elevated.",
+              "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            },
+            "policy_action": {
+              "action": "hike",
+              "rate_range": null,
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          {
+            "source": "Federal Reserve",
+            "title": "Federal Reserve issues FOMC statement",
+            "date": "2026-10-28",
+            "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "frequency": "event",
+            "fields": {
+              "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+              "economic_activity": "Economic activity is expanding at a strong pace.",
+              "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "inflation": "Inflation remains elevated.",
+              "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            },
+            "policy_action": {
+              "action": "hold",
+              "rate_range": {
+                "low": 3.75,
+                "high": 4.0,
+                "text": "3.75-4.00%"
+              },
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          {
+            "source": "Federal Reserve",
+            "title": "Federal Reserve issues FOMC statement",
+            "date": "2026-09-16",
+            "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+            "frequency": "event",
+            "fields": {
+              "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+              "economic_activity": "Economic activity is expanding at a solid pace.",
+              "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "inflation": "Inflation remains elevated.",
+              "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            },
+            "policy_action": {
+              "action": "hike",
+              "rate_range": null,
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          },
+          {
+            "source": "Federal Reserve",
+            "title": "Federal Reserve issues FOMC statement",
+            "date": "2026-07-29",
+            "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+            "frequency": "event",
+            "fields": {
+              "policy_action": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate.",
+              "economic_activity": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East.",
+              "labor_market": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+              "inflation": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy.",
+              "balance_sheet": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+            },
+            "policy_action": {
+              "action": "hold",
+              "rate_range": {
+                "low": 3.5,
+                "high": 3.75,
+                "text": "3.50-3.75%"
+              },
+              "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate."
+            }
+          }
+        ],
+        "comparisons": [
+          {
+            "newer_date": "2026-12-09",
+            "older_date": "2026-10-28",
+            "policy_action": {
+              "status": "changed",
+              "newer_action": {
+                "action": "hike",
+                "rate_range": null,
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+              },
+              "older_action": {
+                "action": "hold",
+                "rate_range": {
+                  "low": 3.75,
+                  "high": 4.0,
+                  "text": "3.75-4.00%"
+                },
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+              }
+            },
+            "wording_changes": [
+              {
+                "field": "economic_activity",
+                "status": "unchanged",
+                "newer_text": "Economic activity is expanding at a strong pace.",
+                "older_text": "Economic activity is expanding at a strong pace."
+              },
+              {
+                "field": "labor_market",
+                "status": "unchanged",
+                "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+                "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+              },
+              {
+                "field": "inflation",
+                "status": "unchanged",
+                "newer_text": "Inflation remains elevated.",
+                "older_text": "Inflation remains elevated."
+              },
+              {
+                "field": "balance_sheet",
+                "status": "unchanged",
+                "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+                "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+              }
+            ],
+            "market_interpretation": {
+              "label": "policy action changed",
+              "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+              "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+            }
+          },
+          {
+            "newer_date": "2026-10-28",
+            "older_date": "2026-09-16",
+            "policy_action": {
+              "status": "changed",
+              "newer_action": {
+                "action": "hold",
+                "rate_range": {
+                  "low": 3.75,
+                  "high": 4.0,
+                  "text": "3.75-4.00%"
+                },
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+              },
+              "older_action": {
+                "action": "hike",
+                "rate_range": null,
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+              }
+            },
+            "wording_changes": [
+              {
+                "field": "economic_activity",
+                "status": "changed",
+                "newer_text": "Economic activity is expanding at a strong pace.",
+                "older_text": "Economic activity is expanding at a solid pace."
+              },
+              {
+                "field": "labor_market",
+                "status": "unchanged",
+                "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+                "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+              },
+              {
+                "field": "inflation",
+                "status": "unchanged",
+                "newer_text": "Inflation remains elevated.",
+                "older_text": "Inflation remains elevated."
+              },
+              {
+                "field": "balance_sheet",
+                "status": "unchanged",
+                "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+                "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+              }
+            ],
+            "market_interpretation": {
+              "label": "policy action changed",
+              "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+              "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+            }
+          },
+          {
+            "newer_date": "2026-09-16",
+            "older_date": "2026-07-29",
+            "policy_action": {
+              "status": "changed",
+              "newer_action": {
+                "action": "hike",
+                "rate_range": null,
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+              },
+              "older_action": {
+                "action": "hold",
+                "rate_range": {
+                  "low": 3.5,
+                  "high": 3.75,
+                  "text": "3.50-3.75%"
+                },
+                "official_text": "--> --> --> --> --> --> The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate."
+              }
+            },
+            "wording_changes": [
+              {
+                "field": "economic_activity",
+                "status": "changed",
+                "newer_text": "Economic activity is expanding at a solid pace.",
+                "older_text": "Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East."
+              },
+              {
+                "field": "labor_market",
+                "status": "unchanged",
+                "newer_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+                "older_text": "Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+              },
+              {
+                "field": "inflation",
+                "status": "changed",
+                "newer_text": "Inflation remains elevated.",
+                "older_text": "Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy."
+              },
+              {
+                "field": "balance_sheet",
+                "status": "unchanged",
+                "newer_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S.",
+                "older_text": "Corporations Dealer Financing Terms Senior Credit Officer Opinion Survey on Dealer Financing Terms Exchange Rates and International Data Foreign Exchange Rates - H.10/G.5 International Summary Statistics Securities Holdings and Transactions Statistics Reported by Banks and Other Financial Firms in the United States Structure and Share Data for U.S."
+              }
+            ],
+            "market_interpretation": {
+              "label": "policy action changed",
+              "text": "Market reading should separate the official rate decision from statement wording; any asset-price reaction requires separate market data.",
+              "limits": "This is a constrained textual interpretation from official statements only, not a price reaction, forecast, or causal claim."
+            }
+          }
+        ],
+        "guardrails": [
+          "Policy action, wording changes, and market interpretation are separated.",
+          "Only official Federal Reserve statements are used for policy text.",
+          "Market interpretation is textual and constrained; it is not a price reaction, forecast, or causal claim."
+        ]
+      }
+    },
+    "AI Official News": {
+      "ok": true,
+      "data": {
+        "source": "Official company news",
+        "items": [
+          {
+            "source": "OpenAI",
+            "date": "2026-12-11",
+            "title": "Introducing GPT‑6.3 Astra",
+            "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+            "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "sort_key": 1797015600.0
+          },
+          {
+            "source": "Google",
+            "date": "2026-12-10",
+            "title": "New updates to SynthID Detector",
+            "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+            "sort_key": 1796922000.0
+          },
+          {
+            "source": "Google",
+            "date": "2026-12-10",
+            "title": "Search Live adds new visual responses for your voice conversations.",
+            "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+            "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+            "sort_key": 1796922000.0
+          },
+          {
+            "source": "OpenAI",
+            "date": "2026-12-10",
+            "title": "Investing in San Francisco",
+            "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+            "link": "https://openai.com/index/investing-in-san-francisco-housing",
+            "sort_key": 1796914800.0
+          },
+          {
+            "source": "Meta",
+            "date": "2026-12-10",
+            "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+            "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
+            "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+            "sort_key": 1796907827.0
+          }
+        ],
+        "source_status": {
+          "OpenAI": {
+            "ok": true,
+            "count": 2
+          },
+          "NVIDIA": {
+            "ok": true,
+            "count": 0
+          },
+          "Google": {
+            "ok": true,
+            "count": 2
+          },
+          "Meta": {
+            "ok": true,
+            "count": 1
+          },
+          "TSMC": {
+            "ok": false,
+            "error": "HTTPError: 403 Client Error: Forbidden for url: https://pr.tsmc.com/english/latest-news"
+          }
+        }
+      }
+    },
+    "CPI": {
+      "ok": true,
+      "data": {
+        "source": "BLS",
+        "series_id": "CUSR0000SA0",
+        "latest": {
+          "date": "2026-11",
+          "value": 337.196
+        },
+        "previous": {
+          "date": "2026-10",
+          "value": 337.476
+        },
+        "year_ago": {
+          "date": "2025-11",
+          "value": 325.063
+        },
+        "mom_pct": -0.08296886297098838,
+        "yoy_pct": 3.732507237058674
+      }
+    },
+    "Core CPI": {
+      "ok": true,
+      "data": {
+        "source": "BLS",
+        "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SA0L1E",
+        "series_id": "CUSR0000SA0L1E",
+        "label": "Core CPI, all items less food and energy",
+        "frequency": "monthly",
+        "latest": {
+          "date": "2026-11",
+          "value": 340.732
+        },
+        "previous": {
+          "date": "2026-10",
+          "value": 339.9
+        },
+        "year_ago": {
+          "date": "2025-11",
+          "value": 331.043
+        },
+        "mom_pct": 0.2447778758458519,
+        "yoy_pct": 2.9268101122814927,
+        "interpretation_limits": "BLS index data only; no consensus, surprise, policy causality, or forecast is inferred."
+      }
+    },
+    "PPI Final Demand": {
+      "ok": true,
+      "data": {
+        "source": "BLS",
+        "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPSFD4",
+        "series_id": "WPSFD4",
+        "label": "PPI final demand, seasonally adjusted",
+        "frequency": "monthly",
+        "latest": {
+          "date": "2026-10",
+          "value": 160.254
+        },
+        "previous": {
+          "date": "2026-09",
+          "value": 159.699
+        },
+        "year_ago": {
+          "date": "2025-10",
+          "value": 150.439
+        },
+        "mom_pct": 0.34752878853341496,
+        "yoy_pct": 6.524239060350041,
+        "interpretation_limits": "BLS index data only; no consensus, surprise, policy causality, or forecast is inferred."
+      }
+    },
+    "Unemployment Rate": {
+      "ok": true,
+      "data": {
+        "source": "BLS",
+        "series_id": "LNS14000000",
+        "latest": {
+          "date": "2026-11",
+          "value": 4.0
+        },
+        "previous": {
+          "date": "2026-10",
+          "value": 4.1
+        },
+        "change_pp": -0.09999999999999964
+      }
+    },
+    "Nonfarm Payrolls": {
+      "ok": true,
+      "data": {
+        "source": "BLS",
+        "series_id": "CES0000000001",
+        "latest": {
+          "date": "2026-11",
+          "value": 159209.0
+        },
+        "previous": {
+          "date": "2026-10",
+          "value": 159215.0
+        },
+        "change_thousands": -6.0
+      }
+    },
+    "PCE": {
+      "ok": true,
+      "data": {
+        "latest": {
+          "date": "2026-10-01",
+          "value": 132.703
+        },
+        "previous": {
+          "date": "2026-09-01",
+          "value": 132.283
+        },
+        "year_ago": {
+          "date": "2025-10-01",
+          "value": 127.79
+        },
+        "mom_pct": 0.31750111503368983,
+        "yoy_pct": 3.844588778464666,
+        "source": "BEA via FRED",
+        "series_id": "PCEPI"
+      }
+    },
+    "Core PCE": {
+      "ok": true,
+      "data": {
+        "latest": {
+          "date": "2026-10-01",
+          "value": 131.312
+        },
+        "previous": {
+          "date": "2026-09-01",
+          "value": 130.929
+        },
+        "year_ago": {
+          "date": "2025-10-01",
+          "value": 127.165
+        },
+        "mom_pct": 0.29252495627401853,
+        "yoy_pct": 3.2611174458380887,
+        "source": "BEA via FRED",
+        "series_id": "PCEPILFE"
+      }
+    },
+    "Initial Jobless Claims": {
+      "ok": true,
+      "data": {
+        "source": "DOL ETA",
+        "source_url": "https://oui.doleta.gov/unemploy/csv/ar539.csv",
+        "series_id": "ETA 539 c3",
+        "label": "Initial jobless claims",
+        "frequency": "weekly",
+        "latest": {
+          "date": "2026-11-28",
+          "value": 265613
+        },
+        "previous": {
+          "date": "2026-11-21",
+          "value": 181457
+        },
+        "change": 84156,
+        "aggregation": "sum of jurisdiction rows",
+        "interpretation_limits": "Official weekly claims data only; no consensus, surprise, seasonal-adjustment assumption, causality, or forecast is inferred."
+      }
+    },
+    "Retail Sales": {
+      "ok": true,
+      "data": {
+        "source": "U.S. Census Bureau MARTS",
+        "source_url": "https://www.census.gov/retail/marts/www/adv44X72.txt",
+        "label": "Retail and food services sales",
+        "frequency": "monthly",
+        "latest": {
+          "date": "2026-10",
+          "value_millions": 748220,
+          "value_usd_bn": 748.22
+        },
+        "previous": {
+          "date": "2026-09",
+          "value_millions": 746637,
+          "value_usd_bn": 746.637
+        },
+        "year_ago": {
+          "date": "2025-10",
+          "value_millions": 700427,
+          "value_usd_bn": 700.427
+        },
+        "mom_pct": 0.21201735247516532,
+        "yoy_pct": 6.823409148990544,
+        "interpretation_limits": "Adjusted sales data are not price-adjusted; no consensus, surprise, causality, or forecast is inferred."
+      }
+    },
+    "EIA Crude Inventory": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "series_id": "PET.WCESTUS1.W",
+        "latest": {
+          "date": "2026-12-04",
+          "value_mmbbl": 424.555
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value_mmbbl": 422.194
+        },
+        "change_mmbbl": 2.361
+      }
+    },
+    "EIA Gasoline Inventory": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WGTSTUS1&f=W",
+        "series_id": "PET.WGTSTUS1.W",
+        "label": "Total motor gasoline stocks",
+        "frequency": "weekly",
+        "group": "Inventories",
+        "unit": "million barrels",
+        "change_unit": "million barrels",
+        "latest": {
+          "date": "2026-12-04",
+          "value": 223.235,
+          "raw_value": 223235.0
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value": 218.82,
+          "raw_value": 218820.0
+        },
+        "change": 4.4150000000000205,
+        "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+      }
+    },
+    "EIA Distillate Inventory": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+        "series_id": "PET.WDISTUS1.W",
+        "label": "Distillate fuel oil stocks",
+        "frequency": "weekly",
+        "group": "Inventories",
+        "unit": "million barrels",
+        "change_unit": "million barrels",
+        "latest": {
+          "date": "2026-12-04",
+          "value": 112.703,
+          "raw_value": 112703.0
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value": 106.809,
+          "raw_value": 106809.0
+        },
+        "change": 5.8940000000000055,
+        "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+      }
+    },
+    "EIA Crude Production": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
+        "series_id": "PET.WCRFPUS2.W",
+        "label": "U.S. crude oil field production",
+        "frequency": "weekly",
+        "group": "Supply",
+        "unit": "million barrels per day",
+        "change_unit": "million barrels per day",
+        "latest": {
+          "date": "2026-12-04",
+          "value": 14.215,
+          "raw_value": 14215.0
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value": 14.088000000000001,
+          "raw_value": 14088.0
+        },
+        "change": 0.1269999999999989,
+        "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+      }
+    },
+    "EIA Crude Imports": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRIMUS2&f=W",
+        "series_id": "PET.WCRIMUS2.W",
+        "label": "U.S. crude oil imports",
+        "frequency": "weekly",
+        "group": "Supply",
+        "unit": "million barrels per day",
+        "change_unit": "million barrels per day",
+        "latest": {
+          "date": "2026-12-04",
+          "value": 6.444,
+          "raw_value": 6444.0
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value": 5.704,
+          "raw_value": 5704.0
+        },
+        "change": 0.7400000000000002,
+        "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+      }
+    },
+    "EIA Refinery Utilization": {
+      "ok": true,
+      "data": {
+        "source": "EIA",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WPULEUS3&f=W",
+        "series_id": "PET.WPULEUS3.W",
+        "label": "Refinery operable capacity utilization",
+        "frequency": "weekly",
+        "group": "Refining",
+        "unit": "percent",
+        "change_unit": "percentage points",
+        "latest": {
+          "date": "2026-12-04",
+          "value": 97.7,
+          "raw_value": 97.7
+        },
+        "previous": {
+          "date": "2026-11-27",
+          "value": 97.8,
+          "raw_value": 97.8
+        },
+        "change": -0.09999999999999432,
+        "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+      }
+    },
+    "Oil Intelligence": {
+      "ok": true,
+      "data": {
+        "version": "V30 Oil Intelligence",
+        "source": "EIA",
+        "frequency": "weekly",
+        "panels": {
+          "Inventories": [
+            {
+              "label": "Commercial crude oil inventories ex-SPR",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 424.555,
+              "value_text": "424.6 million barrels",
+              "change": 2.361,
+              "change_unit": "million barrels",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+              "series_id": "PET.WCESTUS1.W",
+              "group": "Inventories",
+              "interpretation_limits": "EIA weekly petroleum data only; no consensus, surprise, price causality, or forecast is inferred."
+            },
+            {
+              "label": "Total motor gasoline stocks",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 223.235,
+              "value_text": "223.2 million barrels",
+              "change": 4.4150000000000205,
+              "change_unit": "million barrels",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WGTSTUS1&f=W",
+              "series_id": "PET.WGTSTUS1.W",
+              "group": "Inventories",
+              "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+            },
+            {
+              "label": "Distillate fuel oil stocks",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 112.703,
+              "value_text": "112.7 million barrels",
+              "change": 5.8940000000000055,
+              "change_unit": "million barrels",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
+              "series_id": "PET.WDISTUS1.W",
+              "group": "Inventories",
+              "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+            }
+          ],
+          "Supply": [
+            {
+              "label": "U.S. crude oil field production",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 14.215,
+              "value_text": "14.215 million barrels per day",
+              "change": 0.1269999999999989,
+              "change_unit": "million barrels per day",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
+              "series_id": "PET.WCRFPUS2.W",
+              "group": "Supply",
+              "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+            },
+            {
+              "label": "U.S. crude oil imports",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 6.444,
+              "value_text": "6.444 million barrels per day",
+              "change": 0.7400000000000002,
+              "change_unit": "million barrels per day",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRIMUS2&f=W",
+              "series_id": "PET.WCRIMUS2.W",
+              "group": "Supply",
+              "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+            }
+          ],
+          "Refining": [
+            {
+              "label": "Refinery operable capacity utilization",
+              "status": "available",
+              "date": "2026-12-04",
+              "frequency": "weekly",
+              "value": 97.7,
+              "value_text": "97.7 percent",
+              "change": -0.09999999999999432,
+              "change_unit": "percentage points",
+              "source": "EIA",
+              "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WPULEUS3&f=W",
+              "series_id": "PET.WPULEUS3.W",
+              "group": "Refining",
+              "interpretation_limits": "EIA weekly petroleum data only; no inventory-surprise, demand causality, price forecast, or market reaction is inferred."
+            }
+          ]
+        },
+        "guardrails": [
+          "All oil data uses official EIA weekly series.",
+          "Inventory and flow series are not mixed into same-unit calculations.",
+          "No inventory surprise, consensus estimate, causal price claim, or forecast is generated.",
+          "Partial source failures remain visible at the individual dataset level."
+        ]
+      }
+    },
+    "US 10Y Treasury": {
+      "ok": true,
+      "data": {
+        "source": "U.S. Treasury",
+        "latest": {
+          "date": "2026-12-11",
+          "value": 4.88
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "value": 4.93
+        },
+        "change_bps": -4.999999999999982
+      }
+    },
+    "US 2Y Treasury": {
+      "ok": true,
+      "data": {
+        "source": "U.S. Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+        "label": "2-year Treasury par yield",
+        "frequency": "daily",
+        "latest": {
+          "date": "2026-12-11",
+          "value": 4.74
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "value": 4.78
+        },
+        "change_bps": -4.0000000000000036
+      }
+    },
+    "2Y-10Y Yield Spread": {
+      "ok": true,
+      "data": {
+        "source": "U.S. Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+        "label": "2Y-10Y Treasury yield spread",
+        "frequency": "daily",
+        "latest": {
+          "date": "2026-12-11",
+          "spread_bps": 13.999999999999968,
+          "two_year": 4.74,
+          "ten_year": 4.88
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "spread_bps": 14.999999999999947,
+          "two_year": 4.78,
+          "ten_year": 4.93
+        },
+        "change_bps": -0.9999999999999787,
+        "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
+      }
+    },
+    "USD/TWD": {
+      "ok": true,
+      "data": {
+        "source": "CBC Taiwan",
+        "latest": {
+          "date": "2026-12-11",
+          "value": 33.096
+        },
+        "previous": {
+          "date": "2026-12-10",
+          "value": 33.008
+        },
+        "change": 0.08799999999999386,
+        "change_pct": 0.2666020358700735
+      }
+    },
+    "Taiwan Exports": {
+      "ok": true,
+      "data": {
+        "source": "Taiwan MOF",
+        "period": "2026-11",
+        "release_date": "2026-12-09",
+        "value_usd_bn": 92.72999999999999,
+        "mom_pct": -4.2,
+        "yoy_pct": 44.8,
+        "cumulative": {
+          "through_month": 11,
+          "value_usd_bn": 851.0200000000001,
+          "yoy_pct": 47.4
+        },
+        "categories": [
+          {
+            "name": "資通與視聽產品",
+            "yoy_pct": 47.43410631618028,
+            "value_usd_bn": 41.803869,
+            "share_pct": 45.08037658774729
+          },
+          {
+            "name": "電子零組件",
+            "yoy_pct": 54.82755274551666,
+            "value_usd_bn": 33.490285,
+            "share_pct": 36.11518971679354
+          },
+          {
+            "name": "基本金屬及其製品",
+            "yoy_pct": 35.879169320679544,
+            "value_usd_bn": 3.0099940000000003
+          },
+          {
+            "name": "機械",
+            "yoy_pct": 31.909129764339113,
+            "value_usd_bn": 3.1479850000000003
+          },
+          {
+            "name": "塑膠、橡膠及其製品",
+            "yoy_pct": 13.476537264947098,
+            "value_usd_bn": 1.659945
+          }
+        ],
+        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169"
+      }
+    },
+    "Taiwan Export Category History": {
+      "ok": true,
+      "data": {
+        "source": "Taiwan MOF",
+        "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+        "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+        "frequency": "monthly",
+        "latest_period": "2026-11",
+        "periods": [
+          {
+            "period": "2026-11",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 47.43410631618028,
+                "value_usd_bn": 41.803869,
+                "share_pct": 45.08037658774729,
+                "value_change_usd_bn": -5.791713999999999,
+                "value_change_pct": -12.168595560642673,
+                "yoy_change_pp": -25.498678246145275,
+                "share_change_pp": -4.108844198086437
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 54.82755274551666,
+                "value_usd_bn": 33.490285,
+                "share_pct": 36.11518971679354,
+                "value_change_usd_bn": 0.8068010000000001,
+                "value_change_pct": 2.4685281410023485,
+                "yoy_change_pp": -6.555353303648033,
+                "share_change_pp": 2.337368137714151
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 35.879169320679544,
+                "value_usd_bn": 3.0099940000000003,
+                "value_change_usd_bn": 0.13182300000000025,
+                "value_change_pct": 4.580096179135994,
+                "yoy_change_pp": 0.13521117147948303
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 31.909129764339113,
+                "value_usd_bn": 3.1479850000000003,
+                "value_change_usd_bn": 0.26550100000000043,
+                "value_change_pct": 9.21084037240104,
+                "yoy_change_pp": -3.5433356721820815
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": 13.476537264947098,
+                "value_usd_bn": 1.659945,
+                "value_change_usd_bn": 0.10231900000000005,
+                "value_change_pct": 6.568906785069076,
+                "yoy_change_pp": 1.9993605047163605
+              }
+            ]
+          },
+          {
+            "period": "2026-10",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 72.93278456232555,
+                "value_usd_bn": 47.595583,
+                "share_pct": 49.189220785833726,
+                "value_change_usd_bn": 8.436803999999995,
+                "value_change_pct": 21.545115081346115,
+                "yoy_change_pp": -30.25014201889786,
+                "share_change_pp": 4.2907084611861706
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 61.382906049164696,
+                "value_usd_bn": 32.683484,
+                "share_pct": 33.77782157907939,
+                "value_change_usd_bn": 1.5880909999999986,
+                "value_change_pct": 5.107158478427974,
+                "yoy_change_pp": 16.241429321567693,
+                "share_change_pp": -1.8754066753117726
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 35.74395814920006,
+                "value_usd_bn": 2.878171,
+                "value_change_usd_bn": 0.1872149999999997,
+                "value_change_pct": 6.957192908393882,
+                "yoy_change_pp": 12.831202510696453
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 35.452465436521194,
+                "value_usd_bn": 2.882484,
+                "value_change_usd_bn": 0.14353099999999985,
+                "value_change_pct": 5.240360093802261,
+                "yoy_change_pp": 4.58454635336728
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": 11.477176760230737,
+                "value_usd_bn": 1.557626,
+                "value_change_usd_bn": -0.018644000000000105,
+                "value_change_pct": -1.1827922881232342,
+                "yoy_change_pp": -2.6317568876688533
+              }
+            ]
+          },
+          {
+            "period": "2026-09",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 103.18292658122341,
+                "value_usd_bn": 39.158779,
+                "share_pct": 44.898512324647555,
+                "value_change_usd_bn": 6.022147000000004,
+                "value_change_pct": 18.173684640008087,
+                "yoy_change_pp": 61.2370917462912,
+                "share_change_pp": 4.674927060551788
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 45.141476727597,
+                "value_usd_bn": 31.095393,
+                "share_pct": 35.65322825439116,
+                "value_change_usd_bn": -1.0819520000000011,
+                "value_change_pct": -3.3624651132652525,
+                "yoy_change_pp": -12.666640722717666,
+                "share_change_pp": -3.4059066685462653
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 22.912755638503608,
+                "value_usd_bn": 2.6909560000000003,
+                "value_change_usd_bn": -0.26498499999999936,
+                "value_change_pct": -8.964488804072863,
+                "yoy_change_pp": 0.5548350195820433
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 30.867919083153915,
+                "value_usd_bn": 2.738953,
+                "value_change_usd_bn": 0.05784400000000023,
+                "value_change_pct": 2.1574654368770623,
+                "yoy_change_pp": 15.701886569938923
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": 14.10893364789959,
+                "value_usd_bn": 1.57627,
+                "value_change_usd_bn": 0.0034810000000000674,
+                "value_change_pct": 0.22132657336744263,
+                "yoy_change_pp": 15.207123684327756
+              }
+            ]
+          },
+          {
+            "period": "2026-08",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 41.945834834932214,
+                "value_usd_bn": 33.136632,
+                "share_pct": 40.22358526409577,
+                "value_change_usd_bn": 1.7642029999999984,
+                "value_change_pct": 5.623418575590683,
+                "yoy_change_pp": 12.428155265265868,
+                "share_change_pp": -1.443214548036977
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 57.80811745031467,
+                "value_usd_bn": 32.177345,
+                "share_pct": 39.059134922937425,
+                "value_change_usd_bn": 4.441962,
+                "value_change_pct": 16.015506257836783,
+                "yoy_change_pp": 7.264986394002271,
+                "share_change_pp": 2.2228207448471764
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 22.357920618921565,
+                "value_usd_bn": 2.9559409999999997,
+                "value_change_usd_bn": 0.1525979999999998,
+                "value_change_pct": 5.443429505415491,
+                "yoy_change_pp": -2.43832535674726
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 15.166032513214992,
+                "value_usd_bn": 2.6811089999999997,
+                "value_change_usd_bn": 0.13473799999999958,
+                "value_change_pct": 5.291373487995251,
+                "yoy_change_pp": 4.363777454519241
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": -1.0981900364281658,
+                "value_usd_bn": 1.572789,
+                "value_change_usd_bn": 0.02587600000000001,
+                "value_change_pct": 1.6727508269695848,
+                "yoy_change_pp": -4.934788891140713
+              }
+            ]
+          },
+          {
+            "period": "2026-07",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 29.517679569666345,
+                "value_usd_bn": 31.372429,
+                "share_pct": 41.666799812132744,
+                "value_change_usd_bn": -2.5441660000000006,
+                "value_change_pct": -7.501242385917574,
+                "yoy_change_pp": -42.816778775550475,
+                "share_change_pp": -3.668360102044744
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 50.5431310563124,
+                "value_usd_bn": 27.735383000000002,
+                "share_pct": 36.83631417809025,
+                "value_change_usd_bn": 2.352527000000002,
+                "value_change_pct": 9.268172974703878,
+                "yoy_change_pp": 17.758926099907065,
+                "share_change_pp": 2.907913174435855
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": 24.796245975668825,
+                "value_usd_bn": 2.803343,
+                "value_change_usd_bn": 0.32227499999999987,
+                "value_change_pct": 12.989365869859265,
+                "yoy_change_pp": 26.383187424478777
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 10.802255058695751,
+                "value_usd_bn": 2.546371,
+                "value_change_usd_bn": 0.0221600000000004,
+                "value_change_pct": 0.8778980837972896,
+                "yoy_change_pp": -4.113249953641608
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": 3.8365988547125474,
+                "value_usd_bn": 1.546913,
+                "value_change_usd_bn": 0.0020250000000001656,
+                "value_change_pct": 0.1310774632206455,
+                "yoy_change_pp": 4.250892534590586
+              }
+            ]
+          },
+          {
+            "period": "2026-06",
+            "categories": [
+              {
+                "name": "資通與視聽產品",
+                "yoy_pct": 72.33445834521682,
+                "value_usd_bn": 33.916595,
+                "share_pct": 45.33515991417749
+              },
+              {
+                "name": "電子零組件",
+                "yoy_pct": 32.78420495640533,
+                "value_usd_bn": 25.382856,
+                "share_pct": 33.92840100365439
+              },
+              {
+                "name": "基本金屬及其製品",
+                "yoy_pct": -1.5869414488099525,
+                "value_usd_bn": 2.481068
+              },
+              {
+                "name": "機械",
+                "yoy_pct": 14.91550501233736,
+                "value_usd_bn": 2.5242109999999998
+              },
+              {
+                "name": "塑膠、橡膠及其製品",
+                "yoy_pct": -0.414293679878039,
+                "value_usd_bn": 1.5448879999999998
+              }
+            ]
+          }
+        ],
+        "interpretation_limits": "Monthly export-category data is descriptive; it is not a same-day explanation for equity, FX, or fund-flow moves."
+      }
+    },
+    "TAIEX": {
+      "ok": true,
+      "data": {
+        "source": "TWSE OpenAPI",
+        "date": "1151211",
+        "close": "36814.39",
+        "direction": "-",
+        "change": "2,065.73",
+        "change_pct": "-5.31"
+      }
+    },
+    "TAIEX History": {
+      "ok": true,
+      "data": {
+        "source": "TWSE MI_INDEX",
+        "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
+        "frequency": "daily",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "close": 36814.39,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 2065.73,
+            "official_change_pct": -5.31,
+            "previous_close": 38880.12,
+            "consecutive_close_change": -2065.730000000003,
+            "consecutive_close_change_pct": -5.313075165405876
+          },
+          {
+            "date": "2026-12-10",
+            "close": 38880.12,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 246.83,
+            "official_change_pct": 0.64,
+            "previous_close": 38633.29,
+            "consecutive_close_change": 246.83000000000175,
+            "consecutive_close_change_pct": 0.6389049444145237
+          },
+          {
+            "date": "2026-12-09",
+            "close": 38633.29,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 343.52,
+            "official_change_pct": -0.88,
+            "previous_close": 38976.81,
+            "consecutive_close_change": -343.5199999999968,
+            "consecutive_close_change_pct": -0.881344573863271
+          },
+          {
+            "date": "2026-12-08",
+            "close": 38976.81,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 90.53,
+            "official_change_pct": 0.23,
+            "previous_close": 38886.28,
+            "consecutive_close_change": 90.52999999999884,
+            "consecutive_close_change_pct": 0.23280704659843737
+          },
+          {
+            "date": "2026-12-07",
+            "close": 38886.28,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 2077.18,
+            "official_change_pct": -5.07,
+            "previous_close": 40963.46,
+            "consecutive_close_change": -2077.1800000000003,
+            "consecutive_close_change_pct": -5.070811889425357
+          },
+          {
+            "date": "2026-12-04",
+            "close": 40963.46,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 1079.63,
+            "official_change_pct": -2.57,
+            "previous_close": 42043.09,
+            "consecutive_close_change": -1079.6299999999974,
+            "consecutive_close_change_pct": -2.5679130625270346
+          },
+          {
+            "date": "2026-12-03",
+            "close": 42043.09,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 791.08,
+            "official_change_pct": 1.92,
+            "previous_close": 41252.01,
+            "consecutive_close_change": 791.0799999999945,
+            "consecutive_close_change_pct": 1.91767625383586
+          },
+          {
+            "date": "2026-12-02",
+            "close": 41252.01,
+            "official_direction": "<p style ='color:green'>-</p>",
+            "official_change": 288.03,
+            "official_change_pct": -0.69,
+            "previous_close": 41540.04,
+            "consecutive_close_change": -288.02999999999884,
+            "consecutive_close_change_pct": -0.6933792071456812
+          },
+          {
+            "date": "2026-12-01",
+            "close": 41540.04,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 420.49,
+            "official_change_pct": 1.02,
+            "previous_close": 41119.55,
+            "consecutive_close_change": 420.48999999999796,
+            "consecutive_close_change_pct": 1.0226036033954602
+          },
+          {
+            "date": "2026-11-30",
+            "close": 41119.55,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 1811.47,
+            "official_change_pct": 4.61
+          }
+        ],
+        "latest": {
+          "date": "2026-12-11",
+          "close": 36814.39,
+          "official_direction": "<p style ='color:green'>-</p>",
+          "official_change": 2065.73,
+          "official_change_pct": -5.31,
+          "previous_close": 38880.12,
+          "consecutive_close_change": -2065.730000000003,
+          "consecutive_close_change_pct": -5.313075165405876
+        },
+        "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
+      }
+    },
+    "TSMC 2330": {
+      "ok": true,
+      "data": {
+        "date": "115/12/11",
+        "open": "2,010.00",
+        "high": "2,035.00",
+        "low": "2,000.00",
+        "close": "2,010.00",
+        "change": "-100.00"
+      }
+    },
+    "TSMC History": {
+      "ok": true,
+      "data": {
+        "source": "TWSE STOCK_DAY",
+        "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
+        "stock_no": "2330",
+        "frequency": "daily",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "open": 2010.0,
+            "high": 2035.0,
+            "low": 2000.0,
+            "close": 2010.0,
+            "official_change": -100.0,
+            "volume_shares": 39832879.0,
+            "previous_close": 2110.0,
+            "consecutive_close_change": -100.0,
+            "consecutive_close_change_pct": -4.739336492890995
+          },
+          {
+            "date": "2026-12-10",
+            "open": 2160.0,
+            "high": 2160.0,
+            "low": 2110.0,
+            "close": 2110.0,
+            "official_change": null,
+            "volume_shares": 28217385.0,
+            "previous_close": 2120.0,
+            "consecutive_close_change": -10.0,
+            "consecutive_close_change_pct": -0.4716981132075472
+          },
+          {
+            "date": "2026-12-09",
+            "open": 2110.0,
+            "high": 2135.0,
+            "low": 2100.0,
+            "close": 2120.0,
+            "official_change": -10.0,
+            "volume_shares": 30235682.0,
+            "previous_close": 2130.0,
+            "consecutive_close_change": -10.0,
+            "consecutive_close_change_pct": -0.4694835680751174
+          },
+          {
+            "date": "2026-12-08",
+            "open": 2125.0,
+            "high": 2150.0,
+            "low": 2105.0,
+            "close": 2130.0,
+            "official_change": -10.0,
+            "volume_shares": 39129002.0,
+            "previous_close": 2140.0,
+            "consecutive_close_change": -10.0,
+            "consecutive_close_change_pct": -0.46728971962616817
+          },
+          {
+            "date": "2026-12-07",
+            "open": 2215.0,
+            "high": 2235.0,
+            "low": 2140.0,
+            "close": 2140.0,
+            "official_change": -120.0,
+            "volume_shares": 34631897.0,
+            "previous_close": 2260.0,
+            "consecutive_close_change": -120.0,
+            "consecutive_close_change_pct": -5.3097345132743365
+          },
+          {
+            "date": "2026-12-04",
+            "open": 2330.0,
+            "high": 2335.0,
+            "low": 2255.0,
+            "close": 2260.0,
+            "official_change": -55.0,
+            "volume_shares": 29037807.0,
+            "previous_close": 2315.0,
+            "consecutive_close_change": -55.0,
+            "consecutive_close_change_pct": -2.375809935205184
+          },
+          {
+            "date": "2026-12-03",
+            "open": 2300.0,
+            "high": 2330.0,
+            "low": 2280.0,
+            "close": 2315.0,
+            "official_change": 5.0,
+            "volume_shares": 25137280.0,
+            "previous_close": 2310.0,
+            "consecutive_close_change": 5.0,
+            "consecutive_close_change_pct": 0.21645021645021645
+          },
+          {
+            "date": "2026-12-02",
+            "open": 2340.0,
+            "high": 2350.0,
+            "low": 2280.0,
+            "close": 2310.0,
+            "official_change": 30.0,
+            "volume_shares": 30189343.0,
+            "previous_close": 2280.0,
+            "consecutive_close_change": 30.0,
+            "consecutive_close_change_pct": 1.3157894736842104
+          },
+          {
+            "date": "2026-12-01",
+            "open": 2270.0,
+            "high": 2335.0,
+            "low": 2270.0,
+            "close": 2280.0,
+            "official_change": 0.0,
+            "volume_shares": 40249937.0,
+            "previous_close": 2280.0,
+            "consecutive_close_change": 0.0,
+            "consecutive_close_change_pct": 0.0
+          },
+          {
+            "date": "2026-11-30",
+            "open": 2225.0,
+            "high": 2295.0,
+            "low": 2205.0,
+            "close": 2280.0,
+            "official_change": 100.0,
+            "volume_shares": 67300182.0,
+            "previous_close": 2180.0,
+            "consecutive_close_change": 100.0,
+            "consecutive_close_change_pct": 4.587155963302752
+          },
+          {
+            "date": "2026-11-27",
+            "open": 2145.0,
+            "high": 2180.0,
+            "low": 2135.0,
+            "close": 2180.0,
+            "official_change": 35.0,
+            "volume_shares": 42505491.0,
+            "previous_close": 2145.0,
+            "consecutive_close_change": 35.0,
+            "consecutive_close_change_pct": 1.6317016317016315
+          },
+          {
+            "date": "2026-11-26",
+            "open": 2150.0,
+            "high": 2170.0,
+            "low": 2120.0,
+            "close": 2145.0,
+            "official_change": -5.0,
+            "volume_shares": 45892693.0,
+            "previous_close": 2150.0,
+            "consecutive_close_change": -5.0,
+            "consecutive_close_change_pct": -0.23255813953488372
+          },
+          {
+            "date": "2026-11-25",
+            "open": 2150.0,
+            "high": 2170.0,
+            "low": 2020.0,
+            "close": 2150.0,
+            "official_change": -80.0,
+            "volume_shares": 84911914.0,
+            "previous_close": 2230.0,
+            "consecutive_close_change": -80.0,
+            "consecutive_close_change_pct": -3.587443946188341
+          },
+          {
+            "date": "2026-11-24",
+            "open": 2230.0,
+            "high": 2230.0,
+            "low": 2230.0,
+            "close": 2230.0,
+            "official_change": 200.0,
+            "volume_shares": 13213039.0,
+            "previous_close": 2030.0,
+            "consecutive_close_change": 200.0,
+            "consecutive_close_change_pct": 9.852216748768473
+          },
+          {
+            "date": "2026-11-23",
+            "open": 1990.0,
+            "high": 2050.0,
+            "low": 1970.0,
+            "close": 2030.0,
+            "official_change": 30.0,
+            "volume_shares": 69364106.0,
+            "previous_close": 2000.0,
+            "consecutive_close_change": 30.0,
+            "consecutive_close_change_pct": 1.5
+          },
+          {
+            "date": "2026-11-20",
+            "open": 2035.0,
+            "high": 2060.0,
+            "low": 1970.0,
+            "close": 2000.0,
+            "official_change": -100.0,
+            "volume_shares": 88179393.0,
+            "previous_close": 2100.0,
+            "consecutive_close_change": -100.0,
+            "consecutive_close_change_pct": -4.761904761904762
+          },
+          {
+            "date": "2026-11-19",
+            "open": 2165.0,
+            "high": 2190.0,
+            "low": 2085.0,
+            "close": 2100.0,
+            "official_change": -75.0,
+            "volume_shares": 56582314.0,
+            "previous_close": 2175.0,
+            "consecutive_close_change": -75.0,
+            "consecutive_close_change_pct": -3.4482758620689653
+          },
+          {
+            "date": "2026-11-18",
+            "open": 2200.0,
+            "high": 2210.0,
+            "low": 2150.0,
+            "close": 2175.0,
+            "official_change": 5.0,
+            "volume_shares": 50794225.0,
+            "previous_close": 2170.0,
+            "consecutive_close_change": 5.0,
+            "consecutive_close_change_pct": 0.2304147465437788
+          },
+          {
+            "date": "2026-11-17",
+            "open": 2195.0,
+            "high": 2270.0,
+            "low": 2155.0,
+            "close": 2170.0,
+            "official_change": -45.0,
+            "volume_shares": 61610981.0,
+            "previous_close": 2215.0,
+            "consecutive_close_change": -45.0,
+            "consecutive_close_change_pct": -2.0316027088036117
+          },
+          {
+            "date": "2026-11-16",
+            "open": 2340.0,
+            "high": 2350.0,
+            "low": 2215.0,
+            "close": 2215.0,
+            "official_change": -135.0,
+            "volume_shares": 52604545.0,
+            "previous_close": 2350.0,
+            "consecutive_close_change": -135.0,
+            "consecutive_close_change_pct": -5.74468085106383
+          }
+        ],
+        "latest": {
+          "date": "2026-12-11",
+          "open": 2010.0,
+          "high": 2035.0,
+          "low": 2000.0,
+          "close": 2010.0,
+          "official_change": -100.0,
+          "volume_shares": 39832879.0,
+          "previous_close": 2110.0,
+          "consecutive_close_change": -100.0,
+          "consecutive_close_change_pct": -4.739336492890995
+        },
+        "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
+      }
+    },
+    "TWSE Institutional Flows": {
+      "ok": true,
+      "data": {
+        "source": "TWSE BFI82U",
+        "date": "2026-12-11",
+        "foreign_net_twd": -50187919204.0,
+        "investment_trust_net_twd": -9715877066.0,
+        "dealer_proprietary_net_twd": -7577655137.0,
+        "dealer_hedge_net_twd": -3272198929.0,
+        "institutional_total_net_twd": -70753650336.0
+      }
+    },
+    "TWSE Institutional Flow History": {
+      "ok": true,
+      "data": {
+        "source": "TWSE BFI82U",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
+        "frequency": "daily",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "foreign_net_twd": -50187919204.0,
+            "investment_trust_net_twd": -9715877066.0,
+            "dealer_proprietary_net_twd": -7577655137.0,
+            "dealer_hedge_net_twd": -3272198929.0,
+            "institutional_total_net_twd": -70753650336.0,
+            "foreign_net_change_twd": -41890101563.0,
+            "investment_trust_net_change_twd": -11558469174.0,
+            "dealer_proprietary_net_change_twd": -6698255136.0,
+            "dealer_hedge_net_change_twd": -3693077985.0,
+            "institutional_total_net_change_twd": -63839903858.0
+          },
+          {
+            "date": "2026-12-10",
+            "foreign_net_twd": -8297817641.0,
+            "investment_trust_net_twd": 1842592108.0,
+            "dealer_proprietary_net_twd": -879400001.0,
+            "dealer_hedge_net_twd": 420879056.0,
+            "institutional_total_net_twd": -6913746478.0,
+            "foreign_net_change_twd": 27432782235.0,
+            "investment_trust_net_change_twd": -306647446.0,
+            "dealer_proprietary_net_change_twd": 22072136.0,
+            "dealer_hedge_net_change_twd": 1274958234.0,
+            "institutional_total_net_change_twd": 28423165159.0
+          },
+          {
+            "date": "2026-12-09",
+            "foreign_net_twd": -35730599876.0,
+            "investment_trust_net_twd": 2149239554.0,
+            "dealer_proprietary_net_twd": -901472137.0,
+            "dealer_hedge_net_twd": -854079178.0,
+            "institutional_total_net_twd": -35336911637.0,
+            "foreign_net_change_twd": -10784633844.0,
+            "investment_trust_net_change_twd": 7232324511.0,
+            "dealer_proprietary_net_change_twd": -1901684978.0,
+            "dealer_hedge_net_change_twd": -1669913405.0,
+            "institutional_total_net_change_twd": -7123907716.0
+          },
+          {
+            "date": "2026-12-08",
+            "foreign_net_twd": -24945966032.0,
+            "investment_trust_net_twd": -5083084957.0,
+            "dealer_proprietary_net_twd": 1000212841.0,
+            "dealer_hedge_net_twd": 815834227.0,
+            "institutional_total_net_twd": -28213003921.0,
+            "foreign_net_change_twd": -14238831671.0,
+            "investment_trust_net_change_twd": 1641540640.0,
+            "dealer_proprietary_net_change_twd": 2126402531.0,
+            "dealer_hedge_net_change_twd": 2935354031.0,
+            "institutional_total_net_change_twd": -7535534469.0
+          },
+          {
+            "date": "2026-12-07",
+            "foreign_net_twd": -10707134361.0,
+            "investment_trust_net_twd": -6724625597.0,
+            "dealer_proprietary_net_twd": -1126189690.0,
+            "dealer_hedge_net_twd": -2119519804.0,
+            "institutional_total_net_twd": -20677469452.0,
+            "foreign_net_change_twd": 30511224878.0,
+            "investment_trust_net_change_twd": -14129876818.0,
+            "dealer_proprietary_net_change_twd": 1619671075.0,
+            "dealer_hedge_net_change_twd": 55897517.0,
+            "institutional_total_net_change_twd": 18056916652.0
+          },
+          {
+            "date": "2026-12-04",
+            "foreign_net_twd": -41218359239.0,
+            "investment_trust_net_twd": 7405251221.0,
+            "dealer_proprietary_net_twd": -2745860765.0,
+            "dealer_hedge_net_twd": -2175417321.0,
+            "institutional_total_net_twd": -38734386104.0,
+            "foreign_net_change_twd": -75595202714.0,
+            "investment_trust_net_change_twd": -1827033460.0,
+            "dealer_proprietary_net_change_twd": -6968296357.0,
+            "dealer_hedge_net_change_twd": -5183130521.0,
+            "institutional_total_net_change_twd": -89573663052.0
+          },
+          {
+            "date": "2026-12-03",
+            "foreign_net_twd": 34376843475.0,
+            "investment_trust_net_twd": 9232284681.0,
+            "dealer_proprietary_net_twd": 4222435592.0,
+            "dealer_hedge_net_twd": 3007713200.0,
+            "institutional_total_net_twd": 50839276948.0,
+            "foreign_net_change_twd": 34643961532.0,
+            "investment_trust_net_change_twd": 4318198995.0,
+            "dealer_proprietary_net_change_twd": 7435698479.0,
+            "dealer_hedge_net_change_twd": 5489011250.0,
+            "institutional_total_net_change_twd": 51886870256.0
+          },
+          {
+            "date": "2026-12-02",
+            "foreign_net_twd": -267118057.0,
+            "investment_trust_net_twd": 4914085686.0,
+            "dealer_proprietary_net_twd": -3213262887.0,
+            "dealer_hedge_net_twd": -2481298050.0,
+            "institutional_total_net_twd": -1047593308.0,
+            "foreign_net_change_twd": -2027803703.0,
+            "investment_trust_net_change_twd": -19669740202.0,
+            "dealer_proprietary_net_change_twd": -2079169080.0,
+            "dealer_hedge_net_change_twd": -3815123507.0,
+            "institutional_total_net_change_twd": -27591836492.0
+          },
+          {
+            "date": "2026-12-01",
+            "foreign_net_twd": 1760685646.0,
+            "investment_trust_net_twd": 24583825888.0,
+            "dealer_proprietary_net_twd": -1134093807.0,
+            "dealer_hedge_net_twd": 1333825457.0,
+            "institutional_total_net_twd": 26544243184.0,
+            "foreign_net_change_twd": -32493945184.0,
+            "investment_trust_net_change_twd": 12147102611.0,
+            "dealer_proprietary_net_change_twd": -1560548715.0,
+            "dealer_hedge_net_change_twd": -5233098157.0,
+            "institutional_total_net_change_twd": -27140489445.0
+          },
+          {
+            "date": "2026-11-30",
+            "foreign_net_twd": 34254630830.0,
+            "investment_trust_net_twd": 12436723277.0,
+            "dealer_proprietary_net_twd": 426454908.0,
+            "dealer_hedge_net_twd": 6566923614.0,
+            "institutional_total_net_twd": 53684732629.0
+          }
+        ],
+        "latest": {
+          "date": "2026-12-11",
+          "foreign_net_twd": -50187919204.0,
+          "investment_trust_net_twd": -9715877066.0,
+          "dealer_proprietary_net_twd": -7577655137.0,
+          "dealer_hedge_net_twd": -3272198929.0,
+          "institutional_total_net_twd": -70753650336.0,
+          "foreign_net_change_twd": -41890101563.0,
+          "investment_trust_net_change_twd": -11558469174.0,
+          "dealer_proprietary_net_change_twd": -6698255136.0,
+          "dealer_hedge_net_change_twd": -3693077985.0,
+          "institutional_total_net_change_twd": -63839903858.0
+        },
+        "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
+      }
+    },
+    "Taiwan Intelligence": {
+      "ok": true,
+      "data": {
+        "version": "V31 Taiwan Intelligence",
+        "source": "TWSE / Taiwan MOF",
+        "frequency": "mixed",
+        "panels": {
+          "Equity Index": [
+            {
+              "label": "TAIEX multi-day history",
+              "status": "available",
+              "source": "TWSE MI_INDEX",
+              "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
+              "frequency": "daily",
+              "latest": {
+                "date": "2026-12-11",
+                "close": 36814.39,
+                "official_direction": "<p style ='color:green'>-</p>",
+                "official_change": 2065.73,
+                "official_change_pct": -5.31,
+                "previous_close": 38880.12,
+                "consecutive_close_change": -2065.730000000003,
+                "consecutive_close_change_pct": -5.313075165405876
+              },
+              "history": [
+                {
+                  "date": "2026-12-11",
+                  "close": 36814.39,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 2065.73,
+                  "official_change_pct": -5.31,
+                  "previous_close": 38880.12,
+                  "consecutive_close_change": -2065.730000000003,
+                  "consecutive_close_change_pct": -5.313075165405876
+                },
+                {
+                  "date": "2026-12-10",
+                  "close": 38880.12,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 246.83,
+                  "official_change_pct": 0.64,
+                  "previous_close": 38633.29,
+                  "consecutive_close_change": 246.83000000000175,
+                  "consecutive_close_change_pct": 0.6389049444145237
+                },
+                {
+                  "date": "2026-12-09",
+                  "close": 38633.29,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 343.52,
+                  "official_change_pct": -0.88,
+                  "previous_close": 38976.81,
+                  "consecutive_close_change": -343.5199999999968,
+                  "consecutive_close_change_pct": -0.881344573863271
+                },
+                {
+                  "date": "2026-12-08",
+                  "close": 38976.81,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 90.53,
+                  "official_change_pct": 0.23,
+                  "previous_close": 38886.28,
+                  "consecutive_close_change": 90.52999999999884,
+                  "consecutive_close_change_pct": 0.23280704659843737
+                },
+                {
+                  "date": "2026-12-07",
+                  "close": 38886.28,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 2077.18,
+                  "official_change_pct": -5.07,
+                  "previous_close": 40963.46,
+                  "consecutive_close_change": -2077.1800000000003,
+                  "consecutive_close_change_pct": -5.070811889425357
+                },
+                {
+                  "date": "2026-12-04",
+                  "close": 40963.46,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 1079.63,
+                  "official_change_pct": -2.57,
+                  "previous_close": 42043.09,
+                  "consecutive_close_change": -1079.6299999999974,
+                  "consecutive_close_change_pct": -2.5679130625270346
+                },
+                {
+                  "date": "2026-12-03",
+                  "close": 42043.09,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 791.08,
+                  "official_change_pct": 1.92,
+                  "previous_close": 41252.01,
+                  "consecutive_close_change": 791.0799999999945,
+                  "consecutive_close_change_pct": 1.91767625383586
+                },
+                {
+                  "date": "2026-12-02",
+                  "close": 41252.01,
+                  "official_direction": "<p style ='color:green'>-</p>",
+                  "official_change": 288.03,
+                  "official_change_pct": -0.69,
+                  "previous_close": 41540.04,
+                  "consecutive_close_change": -288.02999999999884,
+                  "consecutive_close_change_pct": -0.6933792071456812
+                },
+                {
+                  "date": "2026-12-01",
+                  "close": 41540.04,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 420.49,
+                  "official_change_pct": 1.02,
+                  "previous_close": 41119.55,
+                  "consecutive_close_change": 420.48999999999796,
+                  "consecutive_close_change_pct": 1.0226036033954602
+                },
+                {
+                  "date": "2026-11-30",
+                  "close": 41119.55,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 1811.47,
+                  "official_change_pct": 4.61
+                }
+              ],
+              "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
+            }
+          ],
+          "TSMC": [
+            {
+              "label": "TSMC 2330 multi-day history",
+              "status": "available",
+              "source": "TWSE STOCK_DAY",
+              "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
+              "frequency": "daily",
+              "latest": {
+                "date": "2026-12-11",
+                "open": 2010.0,
+                "high": 2035.0,
+                "low": 2000.0,
+                "close": 2010.0,
+                "official_change": -100.0,
+                "volume_shares": 39832879.0,
+                "previous_close": 2110.0,
+                "consecutive_close_change": -100.0,
+                "consecutive_close_change_pct": -4.739336492890995
+              },
+              "history": [
+                {
+                  "date": "2026-12-11",
+                  "open": 2010.0,
+                  "high": 2035.0,
+                  "low": 2000.0,
+                  "close": 2010.0,
+                  "official_change": -100.0,
+                  "volume_shares": 39832879.0,
+                  "previous_close": 2110.0,
+                  "consecutive_close_change": -100.0,
+                  "consecutive_close_change_pct": -4.739336492890995
+                },
+                {
+                  "date": "2026-12-10",
+                  "open": 2160.0,
+                  "high": 2160.0,
+                  "low": 2110.0,
+                  "close": 2110.0,
+                  "official_change": null,
+                  "volume_shares": 28217385.0,
+                  "previous_close": 2120.0,
+                  "consecutive_close_change": -10.0,
+                  "consecutive_close_change_pct": -0.4716981132075472
+                },
+                {
+                  "date": "2026-12-09",
+                  "open": 2110.0,
+                  "high": 2135.0,
+                  "low": 2100.0,
+                  "close": 2120.0,
+                  "official_change": -10.0,
+                  "volume_shares": 30235682.0,
+                  "previous_close": 2130.0,
+                  "consecutive_close_change": -10.0,
+                  "consecutive_close_change_pct": -0.4694835680751174
+                },
+                {
+                  "date": "2026-12-08",
+                  "open": 2125.0,
+                  "high": 2150.0,
+                  "low": 2105.0,
+                  "close": 2130.0,
+                  "official_change": -10.0,
+                  "volume_shares": 39129002.0,
+                  "previous_close": 2140.0,
+                  "consecutive_close_change": -10.0,
+                  "consecutive_close_change_pct": -0.46728971962616817
+                },
+                {
+                  "date": "2026-12-07",
+                  "open": 2215.0,
+                  "high": 2235.0,
+                  "low": 2140.0,
+                  "close": 2140.0,
+                  "official_change": -120.0,
+                  "volume_shares": 34631897.0,
+                  "previous_close": 2260.0,
+                  "consecutive_close_change": -120.0,
+                  "consecutive_close_change_pct": -5.3097345132743365
+                },
+                {
+                  "date": "2026-12-04",
+                  "open": 2330.0,
+                  "high": 2335.0,
+                  "low": 2255.0,
+                  "close": 2260.0,
+                  "official_change": -55.0,
+                  "volume_shares": 29037807.0,
+                  "previous_close": 2315.0,
+                  "consecutive_close_change": -55.0,
+                  "consecutive_close_change_pct": -2.375809935205184
+                },
+                {
+                  "date": "2026-12-03",
+                  "open": 2300.0,
+                  "high": 2330.0,
+                  "low": 2280.0,
+                  "close": 2315.0,
+                  "official_change": 5.0,
+                  "volume_shares": 25137280.0,
+                  "previous_close": 2310.0,
+                  "consecutive_close_change": 5.0,
+                  "consecutive_close_change_pct": 0.21645021645021645
+                },
+                {
+                  "date": "2026-12-02",
+                  "open": 2340.0,
+                  "high": 2350.0,
+                  "low": 2280.0,
+                  "close": 2310.0,
+                  "official_change": 30.0,
+                  "volume_shares": 30189343.0,
+                  "previous_close": 2280.0,
+                  "consecutive_close_change": 30.0,
+                  "consecutive_close_change_pct": 1.3157894736842104
+                },
+                {
+                  "date": "2026-12-01",
+                  "open": 2270.0,
+                  "high": 2335.0,
+                  "low": 2270.0,
+                  "close": 2280.0,
+                  "official_change": 0.0,
+                  "volume_shares": 40249937.0,
+                  "previous_close": 2280.0,
+                  "consecutive_close_change": 0.0,
+                  "consecutive_close_change_pct": 0.0
+                },
+                {
+                  "date": "2026-11-30",
+                  "open": 2225.0,
+                  "high": 2295.0,
+                  "low": 2205.0,
+                  "close": 2280.0,
+                  "official_change": 100.0,
+                  "volume_shares": 67300182.0,
+                  "previous_close": 2180.0,
+                  "consecutive_close_change": 100.0,
+                  "consecutive_close_change_pct": 4.587155963302752
+                },
+                {
+                  "date": "2026-11-27",
+                  "open": 2145.0,
+                  "high": 2180.0,
+                  "low": 2135.0,
+                  "close": 2180.0,
+                  "official_change": 35.0,
+                  "volume_shares": 42505491.0,
+                  "previous_close": 2145.0,
+                  "consecutive_close_change": 35.0,
+                  "consecutive_close_change_pct": 1.6317016317016315
+                },
+                {
+                  "date": "2026-11-26",
+                  "open": 2150.0,
+                  "high": 2170.0,
+                  "low": 2120.0,
+                  "close": 2145.0,
+                  "official_change": -5.0,
+                  "volume_shares": 45892693.0,
+                  "previous_close": 2150.0,
+                  "consecutive_close_change": -5.0,
+                  "consecutive_close_change_pct": -0.23255813953488372
+                },
+                {
+                  "date": "2026-11-25",
+                  "open": 2150.0,
+                  "high": 2170.0,
+                  "low": 2020.0,
+                  "close": 2150.0,
+                  "official_change": -80.0,
+                  "volume_shares": 84911914.0,
+                  "previous_close": 2230.0,
+                  "consecutive_close_change": -80.0,
+                  "consecutive_close_change_pct": -3.587443946188341
+                },
+                {
+                  "date": "2026-11-24",
+                  "open": 2230.0,
+                  "high": 2230.0,
+                  "low": 2230.0,
+                  "close": 2230.0,
+                  "official_change": 200.0,
+                  "volume_shares": 13213039.0,
+                  "previous_close": 2030.0,
+                  "consecutive_close_change": 200.0,
+                  "consecutive_close_change_pct": 9.852216748768473
+                },
+                {
+                  "date": "2026-11-23",
+                  "open": 1990.0,
+                  "high": 2050.0,
+                  "low": 1970.0,
+                  "close": 2030.0,
+                  "official_change": 30.0,
+                  "volume_shares": 69364106.0,
+                  "previous_close": 2000.0,
+                  "consecutive_close_change": 30.0,
+                  "consecutive_close_change_pct": 1.5
+                },
+                {
+                  "date": "2026-11-20",
+                  "open": 2035.0,
+                  "high": 2060.0,
+                  "low": 1970.0,
+                  "close": 2000.0,
+                  "official_change": -100.0,
+                  "volume_shares": 88179393.0,
+                  "previous_close": 2100.0,
+                  "consecutive_close_change": -100.0,
+                  "consecutive_close_change_pct": -4.761904761904762
+                },
+                {
+                  "date": "2026-11-19",
+                  "open": 2165.0,
+                  "high": 2190.0,
+                  "low": 2085.0,
+                  "close": 2100.0,
+                  "official_change": -75.0,
+                  "volume_shares": 56582314.0,
+                  "previous_close": 2175.0,
+                  "consecutive_close_change": -75.0,
+                  "consecutive_close_change_pct": -3.4482758620689653
+                },
+                {
+                  "date": "2026-11-18",
+                  "open": 2200.0,
+                  "high": 2210.0,
+                  "low": 2150.0,
+                  "close": 2175.0,
+                  "official_change": 5.0,
+                  "volume_shares": 50794225.0,
+                  "previous_close": 2170.0,
+                  "consecutive_close_change": 5.0,
+                  "consecutive_close_change_pct": 0.2304147465437788
+                },
+                {
+                  "date": "2026-11-17",
+                  "open": 2195.0,
+                  "high": 2270.0,
+                  "low": 2155.0,
+                  "close": 2170.0,
+                  "official_change": -45.0,
+                  "volume_shares": 61610981.0,
+                  "previous_close": 2215.0,
+                  "consecutive_close_change": -45.0,
+                  "consecutive_close_change_pct": -2.0316027088036117
+                },
+                {
+                  "date": "2026-11-16",
+                  "open": 2340.0,
+                  "high": 2350.0,
+                  "low": 2215.0,
+                  "close": 2215.0,
+                  "official_change": -135.0,
+                  "volume_shares": 52604545.0,
+                  "previous_close": 2350.0,
+                  "consecutive_close_change": -135.0,
+                  "consecutive_close_change_pct": -5.74468085106383
+                }
+              ],
+              "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
+            }
+          ],
+          "Institutional Flows": [
+            {
+              "label": "TWSE institutional-flow multi-day history",
+              "status": "available",
+              "source": "TWSE BFI82U",
+              "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
+              "frequency": "daily",
+              "latest": {
+                "date": "2026-12-11",
+                "foreign_net_twd": -50187919204.0,
+                "investment_trust_net_twd": -9715877066.0,
+                "dealer_proprietary_net_twd": -7577655137.0,
+                "dealer_hedge_net_twd": -3272198929.0,
+                "institutional_total_net_twd": -70753650336.0,
+                "foreign_net_change_twd": -41890101563.0,
+                "investment_trust_net_change_twd": -11558469174.0,
+                "dealer_proprietary_net_change_twd": -6698255136.0,
+                "dealer_hedge_net_change_twd": -3693077985.0,
+                "institutional_total_net_change_twd": -63839903858.0
+              },
+              "history": [
+                {
+                  "date": "2026-12-11",
+                  "foreign_net_twd": -50187919204.0,
+                  "investment_trust_net_twd": -9715877066.0,
+                  "dealer_proprietary_net_twd": -7577655137.0,
+                  "dealer_hedge_net_twd": -3272198929.0,
+                  "institutional_total_net_twd": -70753650336.0,
+                  "foreign_net_change_twd": -41890101563.0,
+                  "investment_trust_net_change_twd": -11558469174.0,
+                  "dealer_proprietary_net_change_twd": -6698255136.0,
+                  "dealer_hedge_net_change_twd": -3693077985.0,
+                  "institutional_total_net_change_twd": -63839903858.0
+                },
+                {
+                  "date": "2026-12-10",
+                  "foreign_net_twd": -8297817641.0,
+                  "investment_trust_net_twd": 1842592108.0,
+                  "dealer_proprietary_net_twd": -879400001.0,
+                  "dealer_hedge_net_twd": 420879056.0,
+                  "institutional_total_net_twd": -6913746478.0,
+                  "foreign_net_change_twd": 27432782235.0,
+                  "investment_trust_net_change_twd": -306647446.0,
+                  "dealer_proprietary_net_change_twd": 22072136.0,
+                  "dealer_hedge_net_change_twd": 1274958234.0,
+                  "institutional_total_net_change_twd": 28423165159.0
+                },
+                {
+                  "date": "2026-12-09",
+                  "foreign_net_twd": -35730599876.0,
+                  "investment_trust_net_twd": 2149239554.0,
+                  "dealer_proprietary_net_twd": -901472137.0,
+                  "dealer_hedge_net_twd": -854079178.0,
+                  "institutional_total_net_twd": -35336911637.0,
+                  "foreign_net_change_twd": -10784633844.0,
+                  "investment_trust_net_change_twd": 7232324511.0,
+                  "dealer_proprietary_net_change_twd": -1901684978.0,
+                  "dealer_hedge_net_change_twd": -1669913405.0,
+                  "institutional_total_net_change_twd": -7123907716.0
+                },
+                {
+                  "date": "2026-12-08",
+                  "foreign_net_twd": -24945966032.0,
+                  "investment_trust_net_twd": -5083084957.0,
+                  "dealer_proprietary_net_twd": 1000212841.0,
+                  "dealer_hedge_net_twd": 815834227.0,
+                  "institutional_total_net_twd": -28213003921.0,
+                  "foreign_net_change_twd": -14238831671.0,
+                  "investment_trust_net_change_twd": 1641540640.0,
+                  "dealer_proprietary_net_change_twd": 2126402531.0,
+                  "dealer_hedge_net_change_twd": 2935354031.0,
+                  "institutional_total_net_change_twd": -7535534469.0
+                },
+                {
+                  "date": "2026-12-07",
+                  "foreign_net_twd": -10707134361.0,
+                  "investment_trust_net_twd": -6724625597.0,
+                  "dealer_proprietary_net_twd": -1126189690.0,
+                  "dealer_hedge_net_twd": -2119519804.0,
+                  "institutional_total_net_twd": -20677469452.0,
+                  "foreign_net_change_twd": 30511224878.0,
+                  "investment_trust_net_change_twd": -14129876818.0,
+                  "dealer_proprietary_net_change_twd": 1619671075.0,
+                  "dealer_hedge_net_change_twd": 55897517.0,
+                  "institutional_total_net_change_twd": 18056916652.0
+                },
+                {
+                  "date": "2026-12-04",
+                  "foreign_net_twd": -41218359239.0,
+                  "investment_trust_net_twd": 7405251221.0,
+                  "dealer_proprietary_net_twd": -2745860765.0,
+                  "dealer_hedge_net_twd": -2175417321.0,
+                  "institutional_total_net_twd": -38734386104.0,
+                  "foreign_net_change_twd": -75595202714.0,
+                  "investment_trust_net_change_twd": -1827033460.0,
+                  "dealer_proprietary_net_change_twd": -6968296357.0,
+                  "dealer_hedge_net_change_twd": -5183130521.0,
+                  "institutional_total_net_change_twd": -89573663052.0
+                },
+                {
+                  "date": "2026-12-03",
+                  "foreign_net_twd": 34376843475.0,
+                  "investment_trust_net_twd": 9232284681.0,
+                  "dealer_proprietary_net_twd": 4222435592.0,
+                  "dealer_hedge_net_twd": 3007713200.0,
+                  "institutional_total_net_twd": 50839276948.0,
+                  "foreign_net_change_twd": 34643961532.0,
+                  "investment_trust_net_change_twd": 4318198995.0,
+                  "dealer_proprietary_net_change_twd": 7435698479.0,
+                  "dealer_hedge_net_change_twd": 5489011250.0,
+                  "institutional_total_net_change_twd": 51886870256.0
+                },
+                {
+                  "date": "2026-12-02",
+                  "foreign_net_twd": -267118057.0,
+                  "investment_trust_net_twd": 4914085686.0,
+                  "dealer_proprietary_net_twd": -3213262887.0,
+                  "dealer_hedge_net_twd": -2481298050.0,
+                  "institutional_total_net_twd": -1047593308.0,
+                  "foreign_net_change_twd": -2027803703.0,
+                  "investment_trust_net_change_twd": -19669740202.0,
+                  "dealer_proprietary_net_change_twd": -2079169080.0,
+                  "dealer_hedge_net_change_twd": -3815123507.0,
+                  "institutional_total_net_change_twd": -27591836492.0
+                },
+                {
+                  "date": "2026-12-01",
+                  "foreign_net_twd": 1760685646.0,
+                  "investment_trust_net_twd": 24583825888.0,
+                  "dealer_proprietary_net_twd": -1134093807.0,
+                  "dealer_hedge_net_twd": 1333825457.0,
+                  "institutional_total_net_twd": 26544243184.0,
+                  "foreign_net_change_twd": -32493945184.0,
+                  "investment_trust_net_change_twd": 12147102611.0,
+                  "dealer_proprietary_net_change_twd": -1560548715.0,
+                  "dealer_hedge_net_change_twd": -5233098157.0,
+                  "institutional_total_net_change_twd": -27140489445.0
+                },
+                {
+                  "date": "2026-11-30",
+                  "foreign_net_twd": 34254630830.0,
+                  "investment_trust_net_twd": 12436723277.0,
+                  "dealer_proprietary_net_twd": 426454908.0,
+                  "dealer_hedge_net_twd": 6566923614.0,
+                  "institutional_total_net_twd": 53684732629.0
+                }
+              ],
+              "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
+            }
+          ],
+          "Export Categories": [
+            {
+              "label": "Taiwan export categories",
+              "status": "available",
+              "source": "Taiwan MOF",
+              "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/表2.xlsx",
+              "article_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+              "frequency": "monthly",
+              "latest_period": "2026-11",
+              "periods": [
+                {
+                  "period": "2026-11",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 47.43410631618028,
+                      "value_usd_bn": 41.803869,
+                      "share_pct": 45.08037658774729,
+                      "value_change_usd_bn": -5.791713999999999,
+                      "value_change_pct": -12.168595560642673,
+                      "yoy_change_pp": -25.498678246145275,
+                      "share_change_pp": -4.108844198086437
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 54.82755274551666,
+                      "value_usd_bn": 33.490285,
+                      "share_pct": 36.11518971679354,
+                      "value_change_usd_bn": 0.8068010000000001,
+                      "value_change_pct": 2.4685281410023485,
+                      "yoy_change_pp": -6.555353303648033,
+                      "share_change_pp": 2.337368137714151
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 35.879169320679544,
+                      "value_usd_bn": 3.0099940000000003,
+                      "value_change_usd_bn": 0.13182300000000025,
+                      "value_change_pct": 4.580096179135994,
+                      "yoy_change_pp": 0.13521117147948303
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 31.909129764339113,
+                      "value_usd_bn": 3.1479850000000003,
+                      "value_change_usd_bn": 0.26550100000000043,
+                      "value_change_pct": 9.21084037240104,
+                      "yoy_change_pp": -3.5433356721820815
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": 13.476537264947098,
+                      "value_usd_bn": 1.659945,
+                      "value_change_usd_bn": 0.10231900000000005,
+                      "value_change_pct": 6.568906785069076,
+                      "yoy_change_pp": 1.9993605047163605
+                    }
+                  ]
+                },
+                {
+                  "period": "2026-10",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 72.93278456232555,
+                      "value_usd_bn": 47.595583,
+                      "share_pct": 49.189220785833726,
+                      "value_change_usd_bn": 8.436803999999995,
+                      "value_change_pct": 21.545115081346115,
+                      "yoy_change_pp": -30.25014201889786,
+                      "share_change_pp": 4.2907084611861706
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 61.382906049164696,
+                      "value_usd_bn": 32.683484,
+                      "share_pct": 33.77782157907939,
+                      "value_change_usd_bn": 1.5880909999999986,
+                      "value_change_pct": 5.107158478427974,
+                      "yoy_change_pp": 16.241429321567693,
+                      "share_change_pp": -1.8754066753117726
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 35.74395814920006,
+                      "value_usd_bn": 2.878171,
+                      "value_change_usd_bn": 0.1872149999999997,
+                      "value_change_pct": 6.957192908393882,
+                      "yoy_change_pp": 12.831202510696453
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 35.452465436521194,
+                      "value_usd_bn": 2.882484,
+                      "value_change_usd_bn": 0.14353099999999985,
+                      "value_change_pct": 5.240360093802261,
+                      "yoy_change_pp": 4.58454635336728
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": 11.477176760230737,
+                      "value_usd_bn": 1.557626,
+                      "value_change_usd_bn": -0.018644000000000105,
+                      "value_change_pct": -1.1827922881232342,
+                      "yoy_change_pp": -2.6317568876688533
+                    }
+                  ]
+                },
+                {
+                  "period": "2026-09",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 103.18292658122341,
+                      "value_usd_bn": 39.158779,
+                      "share_pct": 44.898512324647555,
+                      "value_change_usd_bn": 6.022147000000004,
+                      "value_change_pct": 18.173684640008087,
+                      "yoy_change_pp": 61.2370917462912,
+                      "share_change_pp": 4.674927060551788
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 45.141476727597,
+                      "value_usd_bn": 31.095393,
+                      "share_pct": 35.65322825439116,
+                      "value_change_usd_bn": -1.0819520000000011,
+                      "value_change_pct": -3.3624651132652525,
+                      "yoy_change_pp": -12.666640722717666,
+                      "share_change_pp": -3.4059066685462653
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 22.912755638503608,
+                      "value_usd_bn": 2.6909560000000003,
+                      "value_change_usd_bn": -0.26498499999999936,
+                      "value_change_pct": -8.964488804072863,
+                      "yoy_change_pp": 0.5548350195820433
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 30.867919083153915,
+                      "value_usd_bn": 2.738953,
+                      "value_change_usd_bn": 0.05784400000000023,
+                      "value_change_pct": 2.1574654368770623,
+                      "yoy_change_pp": 15.701886569938923
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": 14.10893364789959,
+                      "value_usd_bn": 1.57627,
+                      "value_change_usd_bn": 0.0034810000000000674,
+                      "value_change_pct": 0.22132657336744263,
+                      "yoy_change_pp": 15.207123684327756
+                    }
+                  ]
+                },
+                {
+                  "period": "2026-08",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 41.945834834932214,
+                      "value_usd_bn": 33.136632,
+                      "share_pct": 40.22358526409577,
+                      "value_change_usd_bn": 1.7642029999999984,
+                      "value_change_pct": 5.623418575590683,
+                      "yoy_change_pp": 12.428155265265868,
+                      "share_change_pp": -1.443214548036977
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 57.80811745031467,
+                      "value_usd_bn": 32.177345,
+                      "share_pct": 39.059134922937425,
+                      "value_change_usd_bn": 4.441962,
+                      "value_change_pct": 16.015506257836783,
+                      "yoy_change_pp": 7.264986394002271,
+                      "share_change_pp": 2.2228207448471764
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 22.357920618921565,
+                      "value_usd_bn": 2.9559409999999997,
+                      "value_change_usd_bn": 0.1525979999999998,
+                      "value_change_pct": 5.443429505415491,
+                      "yoy_change_pp": -2.43832535674726
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 15.166032513214992,
+                      "value_usd_bn": 2.6811089999999997,
+                      "value_change_usd_bn": 0.13473799999999958,
+                      "value_change_pct": 5.291373487995251,
+                      "yoy_change_pp": 4.363777454519241
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": -1.0981900364281658,
+                      "value_usd_bn": 1.572789,
+                      "value_change_usd_bn": 0.02587600000000001,
+                      "value_change_pct": 1.6727508269695848,
+                      "yoy_change_pp": -4.934788891140713
+                    }
+                  ]
+                },
+                {
+                  "period": "2026-07",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 29.517679569666345,
+                      "value_usd_bn": 31.372429,
+                      "share_pct": 41.666799812132744,
+                      "value_change_usd_bn": -2.5441660000000006,
+                      "value_change_pct": -7.501242385917574,
+                      "yoy_change_pp": -42.816778775550475,
+                      "share_change_pp": -3.668360102044744
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 50.5431310563124,
+                      "value_usd_bn": 27.735383000000002,
+                      "share_pct": 36.83631417809025,
+                      "value_change_usd_bn": 2.352527000000002,
+                      "value_change_pct": 9.268172974703878,
+                      "yoy_change_pp": 17.758926099907065,
+                      "share_change_pp": 2.907913174435855
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": 24.796245975668825,
+                      "value_usd_bn": 2.803343,
+                      "value_change_usd_bn": 0.32227499999999987,
+                      "value_change_pct": 12.989365869859265,
+                      "yoy_change_pp": 26.383187424478777
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 10.802255058695751,
+                      "value_usd_bn": 2.546371,
+                      "value_change_usd_bn": 0.0221600000000004,
+                      "value_change_pct": 0.8778980837972896,
+                      "yoy_change_pp": -4.113249953641608
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": 3.8365988547125474,
+                      "value_usd_bn": 1.546913,
+                      "value_change_usd_bn": 0.0020250000000001656,
+                      "value_change_pct": 0.1310774632206455,
+                      "yoy_change_pp": 4.250892534590586
+                    }
+                  ]
+                },
+                {
+                  "period": "2026-06",
+                  "categories": [
+                    {
+                      "name": "資通與視聽產品",
+                      "yoy_pct": 72.33445834521682,
+                      "value_usd_bn": 33.916595,
+                      "share_pct": 45.33515991417749
+                    },
+                    {
+                      "name": "電子零組件",
+                      "yoy_pct": 32.78420495640533,
+                      "value_usd_bn": 25.382856,
+                      "share_pct": 33.92840100365439
+                    },
+                    {
+                      "name": "基本金屬及其製品",
+                      "yoy_pct": -1.5869414488099525,
+                      "value_usd_bn": 2.481068
+                    },
+                    {
+                      "name": "機械",
+                      "yoy_pct": 14.91550501233736,
+                      "value_usd_bn": 2.5242109999999998
+                    },
+                    {
+                      "name": "塑膠、橡膠及其製品",
+                      "yoy_pct": -0.414293679878039,
+                      "value_usd_bn": 1.5448879999999998
+                    }
+                  ]
+                }
+              ],
+              "interpretation_limits": "Monthly export-category data is descriptive; it is not a same-day explanation for equity, FX, or fund-flow moves."
+            }
+          ]
+        },
+        "guardrails": [
+          "TAIEX, TSMC, and institutional flows are daily TWSE data.",
+          "Export-category data is monthly Taiwan MOF goods-trade data.",
+          "Daily and monthly data are shown separately and must not be written as same-day causality.",
+          "No missing value, consensus, surprise, forecast, or causal relationship is inferred.",
+          "Partial source failures remain visible at the individual dataset level."
+        ]
+      }
+    }
+  }
+}
