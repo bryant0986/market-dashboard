@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-24",
-  "generated_at": "2026-12-24T12:38:19.941516+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-24\n\n🔑 Today in 3\n- 台灣11月出口金額達927億美元，年增44.8%，其中資通與視聽產品及電子零組件為主要成長項目。\n- S&P 500指數上漲0.82%收於7,378.44點，而資料日期較舊的Nasdaq指數（12/22⚠️）則下跌1.08%收於24,745.98點。\n- 美國11月CPI年增率為3.73%、Core PCE年增率為3.41%，Fed在12月9日聲明中已宣布升息1碼至4%至4.25%區間。\n\n🌐 Cross-Market\n- 美國市場：S&P 500指數上漲0.82%，美債10年期殖利率上揚1.0 bps至5.03%。\n- 原油市場（12/22⚠️較舊資料）：WTI原油期貨價格收於每桶86.64美元，布蘭特原油收於93.05美元；EIA週度原油庫存資料取得失敗。\n- 台灣市場：加權指數收在37,271.13點，下跌1,396.36點；台積電收於2,065.00元，單日下跌80.00元。\n- 籌碼與匯率：三大法人合計賣超49億元，其中外資買超104億元；美元兌新台幣收在33.096元，兩者同時呈現外資買超與匯率微幅變動。\n- AI動態：OpenAI發布AI生成動畫預覽與多Agent行為研究，Google則整理了2026年度70項Gemini與搜尋Prompt實用提示。\n\n🚨 Event Focus\n- 美國11月PCE與Core PCE數據估計發布窗口落在12月28日，市場關注通膨數據對政策預期的方向性影響。\n- EIA週度石油庫存估計發布窗口落在12月30日，用以補齊當前資料缺口。\n\n👀 Watch Next\n- 觀察12月28日美國11月PCE與Core PCE發布後，美債10年期殖利率與通膨預期的相應變化。\n- 觀察台灣總體出口數據與個別企業基本面表現，台灣出口統計屬總體外需線索，個股基本面需等待企業官方發布之營收、財報與財測數據進行獨立驗證。\n\n🎯 Bottom Line\n當前市場呈現台灣11月出口年增率達44.8%與美國通膨年增率維持在3.7%附近的雙重環境，主要不確定性在於通膨路徑對Fed政策預期的影響及跨市場資產價格走勢的分歧。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜OpenAI｜Google｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-25T12:18:06.715365+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-25\n\n🔑 Today in 3\n1. 台灣市場最新交易日（12/24）加權指數上漲2.06%收於38040.02點，台積電收於2120元，集中市場三大法人合計淨買超224億元（其中外資淨買超253億元）。\n2. 美國11月總體數據顯示通膨仍處高位，CPI年增3.73%、Core PCE年增3.41%，勞動市場失業率為4.0%且非農就業月減6千人。\n3. 美股最新資料（12/23⚠️）S&P 500與Nasdaq指數同步走揚，美國10年期公債殖利率收於5.04%（+1.0 bps）。\n\n🌐 Cross-Market\n* 台灣11月出口金額927億美元（年增44.8%），其中資通與視聽產品年增47.4%、電子零組件年增54.8%。\n* 原油價格最新資料（12/22⚠️）WTI原油收在每桶86.64美元，Brent原油收在93.05美元。\n* 新台幣兌美元匯率收在33.043（升值0.16%），與外資淨買超方向一致。\n* OpenAI（12/23）發布AI可編輯動畫技術預覽與多Agent協同行為研究；Google（12/21）發布2026年度Gemini提示詞指引。\n\n🚨 Event Focus\n* 2026-12-28 美國 PCE / Core PCE 數據公布（估計發布窗口）。\n* 2026-12-30 EIA 週度石油庫存報告（估計發布窗口，前期數據取得失敗）。\n\n👀 Watch Next\n* 觀察估計將發布的月度PCE與Core PCE數據，作為市場評估聯準會後續利率政策方向的參考。\n* 後續需等待企業官方公布之營收、財報或財測數據，獨立驗證個別公司營運與接單表現。\n\n🎯 Bottom Line\n當前市場主線聚焦於通膨數據表現與台灣外需出口動能，主要不確定性來自美國通膨降溫速度及週度原油庫存數據缺口。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜OpenAI｜Google｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 30,
@@ -34,8 +34,8 @@
       {
         "name": "Nasdaq",
         "score": 1,
-        "direction": "down",
-        "evidence": "-1.08%"
+        "direction": "up",
+        "evidence": "+1.14%"
       },
       {
         "name": "US 10Y",
@@ -47,7 +47,7 @@
         "name": "TWSE Foreign Flow",
         "score": 0,
         "direction": "buy",
-        "evidence": "+104 億元"
+        "evidence": "+253 億元"
       }
     ],
     "notable": [
@@ -66,8 +66,8 @@
       {
         "name": "Nasdaq",
         "score": 1,
-        "direction": "down",
-        "evidence": "-1.08%"
+        "direction": "up",
+        "evidence": "+1.14%"
       }
     ]
   },
@@ -94,7 +94,7 @@
       "name": "Taiwan Foreign Flow",
       "score": 0,
       "label": "net-buy",
-      "evidence": "+104 億元"
+      "evidence": "+253 億元"
     }
   ],
   "events": [
@@ -102,7 +102,7 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "priority": "WATCH",
       "related_data": [
         "PCE",
@@ -114,7 +114,7 @@
       "date": "2026-12-30",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 6,
+      "days_ahead": 5,
       "priority": "WATCH",
       "related_data": [
         "WTI",
@@ -126,7 +126,7 @@
       "date": "2027-01-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 15,
+      "days_ahead": 14,
       "priority": "MONITOR",
       "related_data": [
         "Taiwan Exports",
@@ -139,7 +139,7 @@
       "date": "2027-01-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 17,
+      "days_ahead": 16,
       "priority": "MONITOR",
       "related_data": [
         "CPI",
@@ -260,35 +260,35 @@
         {
           "label": "US 2Y Treasury",
           "status": "available",
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "frequency": "daily",
-          "value": 4.86,
-          "value_text": "4.86%",
-          "change_bps": 1.0000000000000675,
+          "value": 4.85,
+          "value_text": "4.85%",
+          "change_bps": -1.0000000000000675,
           "source": "U.S. Treasury",
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
         },
         {
           "label": "US 10Y Treasury",
           "status": "available",
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "frequency": "daily",
-          "value": 5.03,
-          "value_text": "5.03%",
-          "change_bps": 1.0000000000000675,
+          "value": 5.04,
+          "value_text": "5.04%",
+          "change_bps": 0.9999999999999787,
           "source": "U.S. Treasury",
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
         },
         {
           "label": "2Y-10Y yield spread",
           "status": "available",
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "frequency": "daily",
-          "spread_bps": 16.999999999999993,
-          "value_text": "+17.0 bps",
-          "two_year": 4.86,
-          "ten_year": 5.03,
-          "change_bps": 0.0,
+          "spread_bps": 19.00000000000004,
+          "value_text": "+19.0 bps",
+          "two_year": 4.85,
+          "ten_year": 5.04,
+          "change_bps": 2.000000000000046,
           "source": "U.S. Treasury",
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
           "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
@@ -642,16 +642,26 @@
             "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-23",
-              "close": 37271.13,
-              "official_direction": "<p style ='color:green'>-</p>",
-              "official_change": 1396.36,
-              "official_change_pct": -3.61,
-              "previous_close": 38667.49,
-              "consecutive_close_change": -1396.3600000000006,
-              "consecutive_close_change_pct": -3.6111989684357604
+              "date": "2026-12-24",
+              "close": 38040.02,
+              "official_direction": "<p style ='color:red'>+</p>",
+              "official_change": 768.89,
+              "official_change_pct": 2.06,
+              "previous_close": 37271.13,
+              "consecutive_close_change": 768.8899999999994,
+              "consecutive_close_change_pct": 2.062964015311582
             },
             "history": [
+              {
+                "date": "2026-12-24",
+                "close": 38040.02,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 768.89,
+                "official_change_pct": 2.06,
+                "previous_close": 37271.13,
+                "consecutive_close_change": 768.8899999999994,
+                "consecutive_close_change_pct": 2.062964015311582
+              },
               {
                 "date": "2026-12-23",
                 "close": 37271.13,
@@ -737,17 +747,7 @@
                 "close": 36814.39,
                 "official_direction": "<p style ='color:green'>-</p>",
                 "official_change": 2065.73,
-                "official_change_pct": -5.31,
-                "previous_close": 38880.12,
-                "consecutive_close_change": -2065.730000000003,
-                "consecutive_close_change_pct": -5.313075165405876
-              },
-              {
-                "date": "2026-12-10",
-                "close": 38880.12,
-                "official_direction": "<p style ='color:red'>+</p>",
-                "official_change": 246.83,
-                "official_change_pct": 0.64
+                "official_change_pct": -5.31
               }
             ],
             "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
@@ -761,18 +761,30 @@
             "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-23",
-              "open": 2125.0,
-              "high": 2135.0,
-              "low": 2060.0,
-              "close": 2065.0,
-              "official_change": -80.0,
-              "volume_shares": 26016548.0,
-              "previous_close": 2145.0,
-              "consecutive_close_change": -80.0,
-              "consecutive_close_change_pct": -3.7296037296037294
+              "date": "2026-12-24",
+              "open": 2100.0,
+              "high": 2140.0,
+              "low": 2095.0,
+              "close": 2120.0,
+              "official_change": 55.0,
+              "volume_shares": 14879244.0,
+              "previous_close": 2065.0,
+              "consecutive_close_change": 55.0,
+              "consecutive_close_change_pct": 2.663438256658596
             },
             "history": [
+              {
+                "date": "2026-12-24",
+                "open": 2100.0,
+                "high": 2140.0,
+                "low": 2095.0,
+                "close": 2120.0,
+                "official_change": 55.0,
+                "volume_shares": 14879244.0,
+                "previous_close": 2065.0,
+                "consecutive_close_change": 55.0,
+                "consecutive_close_change_pct": 2.663438256658596
+              },
               {
                 "date": "2026-12-23",
                 "open": 2125.0,
@@ -1000,18 +1012,6 @@
                 "previous_close": 2145.0,
                 "consecutive_close_change": 35.0,
                 "consecutive_close_change_pct": 1.6317016317016315
-              },
-              {
-                "date": "2026-11-26",
-                "open": 2150.0,
-                "high": 2170.0,
-                "low": 2120.0,
-                "close": 2145.0,
-                "official_change": -5.0,
-                "volume_shares": 45892693.0,
-                "previous_close": 2150.0,
-                "consecutive_close_change": -5.0,
-                "consecutive_close_change_pct": -0.23255813953488372
               }
             ],
             "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
@@ -1025,19 +1025,32 @@
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
             "frequency": "daily",
             "latest": {
-              "date": "2026-12-23",
-              "foreign_net_twd": 10437493070.0,
-              "investment_trust_net_twd": -9511529290.0,
-              "dealer_proprietary_net_twd": -3593278507.0,
-              "dealer_hedge_net_twd": -2281250838.0,
-              "institutional_total_net_twd": -4948565565.0,
-              "foreign_net_change_twd": 26248372506.0,
-              "investment_trust_net_change_twd": -7451502016.0,
-              "dealer_proprietary_net_change_twd": -3985071351.0,
-              "dealer_hedge_net_change_twd": -1901007292.0,
-              "institutional_total_net_change_twd": 12910791847.0
+              "date": "2026-12-24",
+              "foreign_net_twd": 25299859370.0,
+              "investment_trust_net_twd": -4989672547.0,
+              "dealer_proprietary_net_twd": 1450511336.0,
+              "dealer_hedge_net_twd": 618372445.0,
+              "institutional_total_net_twd": 22379070604.0,
+              "foreign_net_change_twd": 14862366300.0,
+              "investment_trust_net_change_twd": 4521856743.0,
+              "dealer_proprietary_net_change_twd": 5043789843.0,
+              "dealer_hedge_net_change_twd": 2899623283.0,
+              "institutional_total_net_change_twd": 27327636169.0
             },
             "history": [
+              {
+                "date": "2026-12-24",
+                "foreign_net_twd": 25299859370.0,
+                "investment_trust_net_twd": -4989672547.0,
+                "dealer_proprietary_net_twd": 1450511336.0,
+                "dealer_hedge_net_twd": 618372445.0,
+                "institutional_total_net_twd": 22379070604.0,
+                "foreign_net_change_twd": 14862366300.0,
+                "investment_trust_net_change_twd": 4521856743.0,
+                "dealer_proprietary_net_change_twd": 5043789843.0,
+                "dealer_hedge_net_change_twd": 2899623283.0,
+                "institutional_total_net_change_twd": 27327636169.0
+              },
               {
                 "date": "2026-12-23",
                 "foreign_net_twd": 10437493070.0,
@@ -1148,20 +1161,7 @@
                 "investment_trust_net_twd": -9715877066.0,
                 "dealer_proprietary_net_twd": -7577655137.0,
                 "dealer_hedge_net_twd": -3272198929.0,
-                "institutional_total_net_twd": -70753650336.0,
-                "foreign_net_change_twd": -41890101563.0,
-                "investment_trust_net_change_twd": -11558469174.0,
-                "dealer_proprietary_net_change_twd": -6698255136.0,
-                "dealer_hedge_net_change_twd": -3693077985.0,
-                "institutional_total_net_change_twd": -63839903858.0
-              },
-              {
-                "date": "2026-12-10",
-                "foreign_net_twd": -8297817641.0,
-                "investment_trust_net_twd": 1842592108.0,
-                "dealer_proprietary_net_twd": -879400001.0,
-                "dealer_hedge_net_twd": 420879056.0,
-                "institutional_total_net_twd": -6913746478.0
+                "institutional_total_net_twd": -70753650336.0
               }
             ],
             "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
@@ -1538,8 +1538,8 @@
       {
         "title": "台股法人資金流向",
         "source": "TWSE BFI82U",
-        "date": "2026-12-23",
-        "fact": "外資及陸資 +104 億元；三大法人合計 -49 億元",
+        "date": "2026-12-24",
+        "fact": "外資及陸資 +253 億元；三大法人合計 +224 億元",
         "context": "法人買賣超提供當日資金方向資訊，可與大盤及匯率同時觀察，但不預設彼此存在因果關係。",
         "limits": "單日法人流向不能代表長期趨勢，也不能單獨解釋匯率、景氣或未來股市方向。",
         "original_title": "TWSE Institutional Flow",
@@ -1571,15 +1571,15 @@
       "ok": true,
       "data": {
         "latest": {
+          "date": "2026-12-23",
+          "value": 25028.96
+        },
+        "previous": {
           "date": "2026-12-22",
           "value": 24745.98
         },
-        "previous": {
-          "date": "2026-12-21",
-          "value": 25017.28
-        },
-        "change": -271.2999999999993,
-        "change_pct": -1.0844504278642575
+        "change": 282.97999999999956,
+        "change_pct": 1.1435392738537715
       }
     },
     "WTI": {
@@ -1634,10 +1634,10 @@
           },
           {
             "label": "Nasdaq Composite",
-            "latest_date": "2026-12-22",
-            "latest_value": 24745.98,
-            "ret_5": 7.095643939803765,
-            "ret_20": 2.724914859383061
+            "latest_date": "2026-12-23",
+            "latest_value": 25028.96,
+            "ret_5": 6.74013263108514,
+            "ret_20": 5.458182807958687
           }
         ],
         "failures": [
@@ -2230,14 +2230,14 @@
       "data": {
         "source": "U.S. Treasury",
         "latest": {
+          "date": "2026-12-24",
+          "value": 5.04
+        },
+        "previous": {
           "date": "2026-12-23",
           "value": 5.03
         },
-        "previous": {
-          "date": "2026-12-22",
-          "value": 5.02
-        },
-        "change_bps": 1.0000000000000675
+        "change_bps": 0.9999999999999787
       }
     },
     "US 2Y Treasury": {
@@ -2248,14 +2248,14 @@
         "label": "2-year Treasury par yield",
         "frequency": "daily",
         "latest": {
+          "date": "2026-12-24",
+          "value": 4.85
+        },
+        "previous": {
           "date": "2026-12-23",
           "value": 4.86
         },
-        "previous": {
-          "date": "2026-12-22",
-          "value": 4.85
-        },
-        "change_bps": 1.0000000000000675
+        "change_bps": -1.0000000000000675
       }
     },
     "2Y-10Y Yield Spread": {
@@ -2266,18 +2266,18 @@
         "label": "2Y-10Y Treasury yield spread",
         "frequency": "daily",
         "latest": {
+          "date": "2026-12-24",
+          "spread_bps": 19.00000000000004,
+          "two_year": 4.85,
+          "ten_year": 5.04
+        },
+        "previous": {
           "date": "2026-12-23",
           "spread_bps": 16.999999999999993,
           "two_year": 4.86,
           "ten_year": 5.03
         },
-        "previous": {
-          "date": "2026-12-22",
-          "spread_bps": 16.999999999999993,
-          "two_year": 4.85,
-          "ten_year": 5.02
-        },
-        "change_bps": 0.0,
+        "change_bps": 2.000000000000046,
         "interpretation_limits": "Spread is computed only from same-date official Treasury curve fields; it is not a recession forecast."
       }
     },
@@ -2286,15 +2286,15 @@
       "data": {
         "source": "CBC Taiwan",
         "latest": {
+          "date": "2026-12-24",
+          "value": 33.043
+        },
+        "previous": {
           "date": "2026-12-23",
           "value": 33.096
         },
-        "previous": {
-          "date": "2026-12-22",
-          "value": 33.12
-        },
-        "change": -0.02400000000000091,
-        "change_pct": -0.07246376811594478
+        "change": -0.05299999999999727,
+        "change_pct": -0.16014019821125597
       }
     },
     "Taiwan Exports": {
@@ -2637,11 +2637,11 @@
       "ok": true,
       "data": {
         "source": "TWSE OpenAPI",
-        "date": "1151223",
-        "close": "37271.13",
-        "direction": "-",
-        "change": "1,396.36",
-        "change_pct": "-3.61"
+        "date": "1151224",
+        "close": "38040.02",
+        "direction": "+",
+        "change": "768.89",
+        "change_pct": "2.06"
       }
     },
     "TAIEX History": {
@@ -2651,6 +2651,16 @@
         "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
         "frequency": "daily",
         "history": [
+          {
+            "date": "2026-12-24",
+            "close": 38040.02,
+            "official_direction": "<p style ='color:red'>+</p>",
+            "official_change": 768.89,
+            "official_change_pct": 2.06,
+            "previous_close": 37271.13,
+            "consecutive_close_change": 768.8899999999994,
+            "consecutive_close_change_pct": 2.062964015311582
+          },
           {
             "date": "2026-12-23",
             "close": 37271.13,
@@ -2736,28 +2746,18 @@
             "close": 36814.39,
             "official_direction": "<p style ='color:green'>-</p>",
             "official_change": 2065.73,
-            "official_change_pct": -5.31,
-            "previous_close": 38880.12,
-            "consecutive_close_change": -2065.730000000003,
-            "consecutive_close_change_pct": -5.313075165405876
-          },
-          {
-            "date": "2026-12-10",
-            "close": 38880.12,
-            "official_direction": "<p style ='color:red'>+</p>",
-            "official_change": 246.83,
-            "official_change_pct": 0.64
+            "official_change_pct": -5.31
           }
         ],
         "latest": {
-          "date": "2026-12-23",
-          "close": 37271.13,
-          "official_direction": "<p style ='color:green'>-</p>",
-          "official_change": 1396.36,
-          "official_change_pct": -3.61,
-          "previous_close": 38667.49,
-          "consecutive_close_change": -1396.3600000000006,
-          "consecutive_close_change_pct": -3.6111989684357604
+          "date": "2026-12-24",
+          "close": 38040.02,
+          "official_direction": "<p style ='color:red'>+</p>",
+          "official_change": 768.89,
+          "official_change_pct": 2.06,
+          "previous_close": 37271.13,
+          "consecutive_close_change": 768.8899999999994,
+          "consecutive_close_change_pct": 2.062964015311582
         },
         "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
       }
@@ -2765,12 +2765,12 @@
     "TSMC 2330": {
       "ok": true,
       "data": {
-        "date": "115/12/23",
-        "open": "2,125.00",
-        "high": "2,135.00",
-        "low": "2,060.00",
-        "close": "2,065.00",
-        "change": "-80.00"
+        "date": "115/12/24",
+        "open": "2,100.00",
+        "high": "2,140.00",
+        "low": "2,095.00",
+        "close": "2,120.00",
+        "change": "+55.00"
       }
     },
     "TSMC History": {
@@ -2781,6 +2781,18 @@
         "stock_no": "2330",
         "frequency": "daily",
         "history": [
+          {
+            "date": "2026-12-24",
+            "open": 2100.0,
+            "high": 2140.0,
+            "low": 2095.0,
+            "close": 2120.0,
+            "official_change": 55.0,
+            "volume_shares": 14879244.0,
+            "previous_close": 2065.0,
+            "consecutive_close_change": 55.0,
+            "consecutive_close_change_pct": 2.663438256658596
+          },
           {
             "date": "2026-12-23",
             "open": 2125.0,
@@ -3008,31 +3020,19 @@
             "previous_close": 2145.0,
             "consecutive_close_change": 35.0,
             "consecutive_close_change_pct": 1.6317016317016315
-          },
-          {
-            "date": "2026-11-26",
-            "open": 2150.0,
-            "high": 2170.0,
-            "low": 2120.0,
-            "close": 2145.0,
-            "official_change": -5.0,
-            "volume_shares": 45892693.0,
-            "previous_close": 2150.0,
-            "consecutive_close_change": -5.0,
-            "consecutive_close_change_pct": -0.23255813953488372
           }
         ],
         "latest": {
-          "date": "2026-12-23",
-          "open": 2125.0,
-          "high": 2135.0,
-          "low": 2060.0,
-          "close": 2065.0,
-          "official_change": -80.0,
-          "volume_shares": 26016548.0,
-          "previous_close": 2145.0,
-          "consecutive_close_change": -80.0,
-          "consecutive_close_change_pct": -3.7296037296037294
+          "date": "2026-12-24",
+          "open": 2100.0,
+          "high": 2140.0,
+          "low": 2095.0,
+          "close": 2120.0,
+          "official_change": 55.0,
+          "volume_shares": 14879244.0,
+          "previous_close": 2065.0,
+          "consecutive_close_change": 55.0,
+          "consecutive_close_change_pct": 2.663438256658596
         },
         "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
       }
@@ -3041,12 +3041,12 @@
       "ok": true,
       "data": {
         "source": "TWSE BFI82U",
-        "date": "2026-12-23",
-        "foreign_net_twd": 10437493070.0,
-        "investment_trust_net_twd": -9511529290.0,
-        "dealer_proprietary_net_twd": -3593278507.0,
-        "dealer_hedge_net_twd": -2281250838.0,
-        "institutional_total_net_twd": -4948565565.0
+        "date": "2026-12-24",
+        "foreign_net_twd": 25299859370.0,
+        "investment_trust_net_twd": -4989672547.0,
+        "dealer_proprietary_net_twd": 1450511336.0,
+        "dealer_hedge_net_twd": 618372445.0,
+        "institutional_total_net_twd": 22379070604.0
       }
     },
     "TWSE Institutional Flow History": {
@@ -3056,6 +3056,19 @@
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
         "frequency": "daily",
         "history": [
+          {
+            "date": "2026-12-24",
+            "foreign_net_twd": 25299859370.0,
+            "investment_trust_net_twd": -4989672547.0,
+            "dealer_proprietary_net_twd": 1450511336.0,
+            "dealer_hedge_net_twd": 618372445.0,
+            "institutional_total_net_twd": 22379070604.0,
+            "foreign_net_change_twd": 14862366300.0,
+            "investment_trust_net_change_twd": 4521856743.0,
+            "dealer_proprietary_net_change_twd": 5043789843.0,
+            "dealer_hedge_net_change_twd": 2899623283.0,
+            "institutional_total_net_change_twd": 27327636169.0
+          },
           {
             "date": "2026-12-23",
             "foreign_net_twd": 10437493070.0,
@@ -3166,34 +3179,21 @@
             "investment_trust_net_twd": -9715877066.0,
             "dealer_proprietary_net_twd": -7577655137.0,
             "dealer_hedge_net_twd": -3272198929.0,
-            "institutional_total_net_twd": -70753650336.0,
-            "foreign_net_change_twd": -41890101563.0,
-            "investment_trust_net_change_twd": -11558469174.0,
-            "dealer_proprietary_net_change_twd": -6698255136.0,
-            "dealer_hedge_net_change_twd": -3693077985.0,
-            "institutional_total_net_change_twd": -63839903858.0
-          },
-          {
-            "date": "2026-12-10",
-            "foreign_net_twd": -8297817641.0,
-            "investment_trust_net_twd": 1842592108.0,
-            "dealer_proprietary_net_twd": -879400001.0,
-            "dealer_hedge_net_twd": 420879056.0,
-            "institutional_total_net_twd": -6913746478.0
+            "institutional_total_net_twd": -70753650336.0
           }
         ],
         "latest": {
-          "date": "2026-12-23",
-          "foreign_net_twd": 10437493070.0,
-          "investment_trust_net_twd": -9511529290.0,
-          "dealer_proprietary_net_twd": -3593278507.0,
-          "dealer_hedge_net_twd": -2281250838.0,
-          "institutional_total_net_twd": -4948565565.0,
-          "foreign_net_change_twd": 26248372506.0,
-          "investment_trust_net_change_twd": -7451502016.0,
-          "dealer_proprietary_net_change_twd": -3985071351.0,
-          "dealer_hedge_net_change_twd": -1901007292.0,
-          "institutional_total_net_change_twd": 12910791847.0
+          "date": "2026-12-24",
+          "foreign_net_twd": 25299859370.0,
+          "investment_trust_net_twd": -4989672547.0,
+          "dealer_proprietary_net_twd": 1450511336.0,
+          "dealer_hedge_net_twd": 618372445.0,
+          "institutional_total_net_twd": 22379070604.0,
+          "foreign_net_change_twd": 14862366300.0,
+          "investment_trust_net_change_twd": 4521856743.0,
+          "dealer_proprietary_net_change_twd": 5043789843.0,
+          "dealer_hedge_net_change_twd": 2899623283.0,
+          "institutional_total_net_change_twd": 27327636169.0
         },
         "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
       }
@@ -3213,16 +3213,26 @@
               "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-23",
-                "close": 37271.13,
-                "official_direction": "<p style ='color:green'>-</p>",
-                "official_change": 1396.36,
-                "official_change_pct": -3.61,
-                "previous_close": 38667.49,
-                "consecutive_close_change": -1396.3600000000006,
-                "consecutive_close_change_pct": -3.6111989684357604
+                "date": "2026-12-24",
+                "close": 38040.02,
+                "official_direction": "<p style ='color:red'>+</p>",
+                "official_change": 768.89,
+                "official_change_pct": 2.06,
+                "previous_close": 37271.13,
+                "consecutive_close_change": 768.8899999999994,
+                "consecutive_close_change_pct": 2.062964015311582
               },
               "history": [
+                {
+                  "date": "2026-12-24",
+                  "close": 38040.02,
+                  "official_direction": "<p style ='color:red'>+</p>",
+                  "official_change": 768.89,
+                  "official_change_pct": 2.06,
+                  "previous_close": 37271.13,
+                  "consecutive_close_change": 768.8899999999994,
+                  "consecutive_close_change_pct": 2.062964015311582
+                },
                 {
                   "date": "2026-12-23",
                   "close": 37271.13,
@@ -3308,17 +3318,7 @@
                   "close": 36814.39,
                   "official_direction": "<p style ='color:green'>-</p>",
                   "official_change": 2065.73,
-                  "official_change_pct": -5.31,
-                  "previous_close": 38880.12,
-                  "consecutive_close_change": -2065.730000000003,
-                  "consecutive_close_change_pct": -5.313075165405876
-                },
-                {
-                  "date": "2026-12-10",
-                  "close": 38880.12,
-                  "official_direction": "<p style ='color:red'>+</p>",
-                  "official_change": 246.83,
-                  "official_change_pct": 0.64
+                  "official_change_pct": -5.31
                 }
               ],
               "interpretation_limits": "TAIEX history is daily market data; it does not explain monthly exports or fund flows without same-date evidence."
@@ -3332,18 +3332,30 @@
               "source_url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-23",
-                "open": 2125.0,
-                "high": 2135.0,
-                "low": 2060.0,
-                "close": 2065.0,
-                "official_change": -80.0,
-                "volume_shares": 26016548.0,
-                "previous_close": 2145.0,
-                "consecutive_close_change": -80.0,
-                "consecutive_close_change_pct": -3.7296037296037294
+                "date": "2026-12-24",
+                "open": 2100.0,
+                "high": 2140.0,
+                "low": 2095.0,
+                "close": 2120.0,
+                "official_change": 55.0,
+                "volume_shares": 14879244.0,
+                "previous_close": 2065.0,
+                "consecutive_close_change": 55.0,
+                "consecutive_close_change_pct": 2.663438256658596
               },
               "history": [
+                {
+                  "date": "2026-12-24",
+                  "open": 2100.0,
+                  "high": 2140.0,
+                  "low": 2095.0,
+                  "close": 2120.0,
+                  "official_change": 55.0,
+                  "volume_shares": 14879244.0,
+                  "previous_close": 2065.0,
+                  "consecutive_close_change": 55.0,
+                  "consecutive_close_change_pct": 2.663438256658596
+                },
                 {
                   "date": "2026-12-23",
                   "open": 2125.0,
@@ -3571,18 +3583,6 @@
                   "previous_close": 2145.0,
                   "consecutive_close_change": 35.0,
                   "consecutive_close_change_pct": 1.6317016317016315
-                },
-                {
-                  "date": "2026-11-26",
-                  "open": 2150.0,
-                  "high": 2170.0,
-                  "low": 2120.0,
-                  "close": 2145.0,
-                  "official_change": -5.0,
-                  "volume_shares": 45892693.0,
-                  "previous_close": 2150.0,
-                  "consecutive_close_change": -5.0,
-                  "consecutive_close_change_pct": -0.23255813953488372
                 }
               ],
               "interpretation_limits": "TSMC price history describes one listed stock only; it is not used to infer orders, demand, or macro causality."
@@ -3596,19 +3596,32 @@
               "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
               "frequency": "daily",
               "latest": {
-                "date": "2026-12-23",
-                "foreign_net_twd": 10437493070.0,
-                "investment_trust_net_twd": -9511529290.0,
-                "dealer_proprietary_net_twd": -3593278507.0,
-                "dealer_hedge_net_twd": -2281250838.0,
-                "institutional_total_net_twd": -4948565565.0,
-                "foreign_net_change_twd": 26248372506.0,
-                "investment_trust_net_change_twd": -7451502016.0,
-                "dealer_proprietary_net_change_twd": -3985071351.0,
-                "dealer_hedge_net_change_twd": -1901007292.0,
-                "institutional_total_net_change_twd": 12910791847.0
+                "date": "2026-12-24",
+                "foreign_net_twd": 25299859370.0,
+                "investment_trust_net_twd": -4989672547.0,
+                "dealer_proprietary_net_twd": 1450511336.0,
+                "dealer_hedge_net_twd": 618372445.0,
+                "institutional_total_net_twd": 22379070604.0,
+                "foreign_net_change_twd": 14862366300.0,
+                "investment_trust_net_change_twd": 4521856743.0,
+                "dealer_proprietary_net_change_twd": 5043789843.0,
+                "dealer_hedge_net_change_twd": 2899623283.0,
+                "institutional_total_net_change_twd": 27327636169.0
               },
               "history": [
+                {
+                  "date": "2026-12-24",
+                  "foreign_net_twd": 25299859370.0,
+                  "investment_trust_net_twd": -4989672547.0,
+                  "dealer_proprietary_net_twd": 1450511336.0,
+                  "dealer_hedge_net_twd": 618372445.0,
+                  "institutional_total_net_twd": 22379070604.0,
+                  "foreign_net_change_twd": 14862366300.0,
+                  "investment_trust_net_change_twd": 4521856743.0,
+                  "dealer_proprietary_net_change_twd": 5043789843.0,
+                  "dealer_hedge_net_change_twd": 2899623283.0,
+                  "institutional_total_net_change_twd": 27327636169.0
+                },
                 {
                   "date": "2026-12-23",
                   "foreign_net_twd": 10437493070.0,
@@ -3719,20 +3732,7 @@
                   "investment_trust_net_twd": -9715877066.0,
                   "dealer_proprietary_net_twd": -7577655137.0,
                   "dealer_hedge_net_twd": -3272198929.0,
-                  "institutional_total_net_twd": -70753650336.0,
-                  "foreign_net_change_twd": -41890101563.0,
-                  "investment_trust_net_change_twd": -11558469174.0,
-                  "dealer_proprietary_net_change_twd": -6698255136.0,
-                  "dealer_hedge_net_change_twd": -3693077985.0,
-                  "institutional_total_net_change_twd": -63839903858.0
-                },
-                {
-                  "date": "2026-12-10",
-                  "foreign_net_twd": -8297817641.0,
-                  "investment_trust_net_twd": 1842592108.0,
-                  "dealer_proprietary_net_twd": -879400001.0,
-                  "dealer_hedge_net_twd": 420879056.0,
-                  "institutional_total_net_twd": -6913746478.0
+                  "institutional_total_net_twd": -70753650336.0
                 }
               ],
               "interpretation_limits": "Institutional-flow history is descriptive daily trading data; it is not a causal explanation for TAIEX, TSMC, FX, or exports."
