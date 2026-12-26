@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T12:18:06.715365+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-25\n\n🔑 Today in 3\n1. 台灣市場最新交易日（12/24）加權指數上漲2.06%收於38040.02點，台積電收於2120元，集中市場三大法人合計淨買超224億元（其中外資淨買超253億元）。\n2. 美國11月總體數據顯示通膨仍處高位，CPI年增3.73%、Core PCE年增3.41%，勞動市場失業率為4.0%且非農就業月減6千人。\n3. 美股最新資料（12/23⚠️）S&P 500與Nasdaq指數同步走揚，美國10年期公債殖利率收於5.04%（+1.0 bps）。\n\n🌐 Cross-Market\n* 台灣11月出口金額927億美元（年增44.8%），其中資通與視聽產品年增47.4%、電子零組件年增54.8%。\n* 原油價格最新資料（12/22⚠️）WTI原油收在每桶86.64美元，Brent原油收在93.05美元。\n* 新台幣兌美元匯率收在33.043（升值0.16%），與外資淨買超方向一致。\n* OpenAI（12/23）發布AI可編輯動畫技術預覽與多Agent協同行為研究；Google（12/21）發布2026年度Gemini提示詞指引。\n\n🚨 Event Focus\n* 2026-12-28 美國 PCE / Core PCE 數據公布（估計發布窗口）。\n* 2026-12-30 EIA 週度石油庫存報告（估計發布窗口，前期數據取得失敗）。\n\n👀 Watch Next\n* 觀察估計將發布的月度PCE與Core PCE數據，作為市場評估聯準會後續利率政策方向的參考。\n* 後續需等待企業官方公布之營收、財報或財測數據，獨立驗證個別公司營運與接單表現。\n\n🎯 Bottom Line\n當前市場主線聚焦於通膨數據表現與台灣外需出口動能，主要不確定性來自美國通膨降溫速度及週度原油庫存數據缺口。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜OpenAI｜Google｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T12:30:37.954898+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-26\n\n🔑 Today in 3\n1. 台灣 11 月出口年增率達 44.8%，展現外需成長動能。\n2. 美國通膨壓力依然存在，11 月 CPI 年增 3.73% 且 Core PCE 年增 3.41%，維持高利率通膨環境。\n3. 美國勞動市場呈現混合訊號，11 月失業率降至 4.0%，但非農就業人數減少 6 千人。\n\n🌐 Cross-Market\n- 聯準會於 12 月 9 日決議調升聯邦基金利率一碼至 4.00% 至 4.25% 區間。\n- 最新可得的美股標普 500 指數（12/23資料⚠️）上漲 0.82% 至 7,378.44 點，那斯達克指數（12/24資料⚠️）上漲 0.63% 至 25,187.15 點。\n- 原油市場（12/22資料🔴）WTI 原油上漲 2.57% 至每桶 86.64 美元，Brent 原油上漲 1.13% 至每桶 93.05 美元。\n- 台灣市場最新可得資料（12/24）加權指數收在 38,040.02 點（+2.06%），同日外資買超 253 億元。\n- 美國 10 年期公債殖利率（12/24資料）上升 1.0 bps 至 5.04%。\n\n🚨 Event Focus\n- 12 月 28 日：美國 PCE / Core PCE 數據（估計發布窗口），關注最新個人消費支出價格變動對政策預期的影響。\n- 12 月 30 日：EIA 週度石油庫存報告（前次資料取得失敗），關注補齊後之庫存數據與油價變化。\n\n👀 Watch Next\n- 觀察後續公布之美聯儲政策相關數據與通膨指標，評估未來利率政策的方向性影響。\n- 個別企業之營運展望與產業需求，需獨立等待各公司官方營收、財報或財測資料驗證。\n\n🎯 Bottom Line\n當前市場主要由高通膨環境下的聯準會政策路徑與勞動市場變動所主導。最大不確定性源於未來通膨數據的演變及其對貨幣政策預期的持續擾動。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜OpenAI｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 30,
@@ -33,9 +33,9 @@
       },
       {
         "name": "Nasdaq",
-        "score": 1,
+        "score": 0,
         "direction": "up",
-        "evidence": "+1.14%"
+        "evidence": "+0.63%"
       },
       {
         "name": "US 10Y",
@@ -62,12 +62,6 @@
         "score": 1,
         "direction": "up",
         "evidence": "+0.82%"
-      },
-      {
-        "name": "Nasdaq",
-        "score": 1,
-        "direction": "up",
-        "evidence": "+1.14%"
       }
     ]
   },
@@ -102,8 +96,8 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 3,
-      "priority": "WATCH",
+      "days_ahead": 2,
+      "priority": "HIGH",
       "related_data": [
         "PCE",
         "Core PCE",
@@ -114,7 +108,7 @@
       "date": "2026-12-30",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 5,
+      "days_ahead": 4,
       "priority": "WATCH",
       "related_data": [
         "WTI",
@@ -126,7 +120,7 @@
       "date": "2027-01-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 14,
+      "days_ahead": 13,
       "priority": "MONITOR",
       "related_data": [
         "Taiwan Exports",
@@ -139,7 +133,7 @@
       "date": "2027-01-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 16,
+      "days_ahead": 15,
       "priority": "MONITOR",
       "related_data": [
         "CPI",
@@ -1512,16 +1506,6 @@
         "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
         "original_title": "A Sonnet for Another Machine",
         "original_summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-      },
-      {
-        "title": "Google 官方 AI / 科技更新",
-        "source": "Google",
-        "date": "2026-12-21",
-        "fact": "Google 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "70 of our most helpful tips and prompts of 2026",
-        "original_summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
       }
     ],
     "Taiwan": [
@@ -1571,15 +1555,15 @@
       "ok": true,
       "data": {
         "latest": {
+          "date": "2026-12-24",
+          "value": 25187.15
+        },
+        "previous": {
           "date": "2026-12-23",
           "value": 25028.96
         },
-        "previous": {
-          "date": "2026-12-22",
-          "value": 24745.98
-        },
-        "change": 282.97999999999956,
-        "change_pct": 1.1435392738537715
+        "change": 158.19000000000233,
+        "change_pct": 0.6320278589282269
       }
     },
     "WTI": {
@@ -1634,10 +1618,10 @@
           },
           {
             "label": "Nasdaq Composite",
-            "latest_date": "2026-12-23",
-            "latest_value": 25028.96,
-            "ret_5": 6.74013263108514,
-            "ret_20": 5.458182807958687
+            "latest_date": "2026-12-24",
+            "latest_value": 25187.15,
+            "ret_5": 3.1407221404592476,
+            "ret_20": 6.7894665434286825
           }
         ],
         "failures": [
@@ -1939,14 +1923,6 @@
             "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
             "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
             "sort_key": 1797984000.0
-          },
-          {
-            "source": "Google",
-            "date": "2026-12-21",
-            "title": "70 of our most helpful tips and prompts of 2026",
-            "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-            "sort_key": 1797868800.0
           }
         ],
         "source_status": {
@@ -1960,7 +1936,7 @@
           },
           "Google": {
             "ok": true,
-            "count": 1
+            "count": 0
           },
           "Meta": {
             "ok": true,
