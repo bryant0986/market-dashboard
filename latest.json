@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-26",
-  "generated_at": "2026-12-26T12:30:37.954898+08:00",
-  "message": "📊 Daily Market Brief\n日期：2026-12-26\n\n🔑 Today in 3\n1. 台灣 11 月出口年增率達 44.8%，展現外需成長動能。\n2. 美國通膨壓力依然存在，11 月 CPI 年增 3.73% 且 Core PCE 年增 3.41%，維持高利率通膨環境。\n3. 美國勞動市場呈現混合訊號，11 月失業率降至 4.0%，但非農就業人數減少 6 千人。\n\n🌐 Cross-Market\n- 聯準會於 12 月 9 日決議調升聯邦基金利率一碼至 4.00% 至 4.25% 區間。\n- 最新可得的美股標普 500 指數（12/23資料⚠️）上漲 0.82% 至 7,378.44 點，那斯達克指數（12/24資料⚠️）上漲 0.63% 至 25,187.15 點。\n- 原油市場（12/22資料🔴）WTI 原油上漲 2.57% 至每桶 86.64 美元，Brent 原油上漲 1.13% 至每桶 93.05 美元。\n- 台灣市場最新可得資料（12/24）加權指數收在 38,040.02 點（+2.06%），同日外資買超 253 億元。\n- 美國 10 年期公債殖利率（12/24資料）上升 1.0 bps 至 5.04%。\n\n🚨 Event Focus\n- 12 月 28 日：美國 PCE / Core PCE 數據（估計發布窗口），關注最新個人消費支出價格變動對政策預期的影響。\n- 12 月 30 日：EIA 週度石油庫存報告（前次資料取得失敗），關注補齊後之庫存數據與油價變化。\n\n👀 Watch Next\n- 觀察後續公布之美聯儲政策相關數據與通膨指標，評估未來利率政策的方向性影響。\n- 個別企業之營運展望與產業需求，需獨立等待各公司官方營收、財報或財測資料驗證。\n\n🎯 Bottom Line\n當前市場主要由高通膨環境下的聯準會政策路徑與勞動市場變動所主導。最大不確定性源於未來通膨數據的演變及其對貨幣政策預期的持續擾動。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜OpenAI｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T11:57:14.462094+08:00",
+  "message": "📊 Daily Market Brief\n日期：2026-12-27\n\n🔑 Today in 3\n1. [HIGH] Taiwan Exports YoY: +44.8%\n2. [WATCH] S&P 500: +0.82%\n\n🌐 Cross-Market\n- S&P 500 +0.82%（12/23）\n- US 10Y 5.04%，+1.0 bps\n- 台灣出口 YoY +44.8%（11月）\n- 外資及陸資 +253 億元\n\n🚨 Event Focus\n- 12-28 PCE / Core PCE（估計）\n- 12-30 EIA 週度石油庫存\n\n👀 Watch Next\n- 下一批通膨 / 就業與利率資料更新\n- EIA 庫存、台灣出口與法人資金延續性\n\n🎯 Bottom Line\n本版為精簡備援摘要；只整理已驗證資料，不建立未經證實的因果關係。\n\n📚 Sources\nFRED fallback｜Federal Reserve｜BEA via FRED｜BLS｜U.S. Treasury｜Taiwan MOF｜CBC Taiwan｜TWSE",
   "data_health": {
     "total": 38,
     "success": 30,
@@ -96,7 +96,7 @@
       "date": "2026-12-28",
       "label": "PCE / Core PCE",
       "certainty": "estimated-window",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "priority": "HIGH",
       "related_data": [
         "PCE",
@@ -108,7 +108,7 @@
       "date": "2026-12-30",
       "label": "EIA 週度石油庫存",
       "certainty": "scheduled-cadence",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "priority": "WATCH",
       "related_data": [
         "WTI",
@@ -120,7 +120,7 @@
       "date": "2027-01-08",
       "label": "台灣出口",
       "certainty": "estimated-window",
-      "days_ahead": 13,
+      "days_ahead": 12,
       "priority": "MONITOR",
       "related_data": [
         "Taiwan Exports",
@@ -133,7 +133,7 @@
       "date": "2027-01-10",
       "label": "美國 CPI",
       "certainty": "estimated-window",
-      "days_ahead": 15,
+      "days_ahead": 14,
       "priority": "MONITOR",
       "related_data": [
         "CPI",
@@ -1486,28 +1486,7 @@
       }
     ],
     "Oil": [],
-    "AI / Tech": [
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-23",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "Animating worlds",
-        "original_summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-      },
-      {
-        "title": "OpenAI 官方 AI / 科技更新",
-        "source": "OpenAI",
-        "date": "2026-12-23",
-        "fact": "OpenAI 發布官方 AI / 科技公告；英文原標題與摘要保留於下方供查核。",
-        "context": "這是官方 AI／科技公司公告，可用來追蹤產品、研究、基礎設施或商業化方向的最新進展。",
-        "limits": "官方公告本身不等同於晶片訂單、營收成長、資本支出增加或股價影響；未有明確數據時不做延伸推論。",
-        "original_title": "A Sonnet for Another Machine",
-        "original_summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-      }
-    ],
+    "AI / Tech": [],
     "Taiwan": [
       {
         "title": "台灣出口動能",
@@ -1907,28 +1886,11 @@
       "ok": true,
       "data": {
         "source": "Official company news",
-        "items": [
-          {
-            "source": "OpenAI",
-            "date": "2026-12-23",
-            "title": "Animating worlds",
-            "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-            "link": "https://openai.com/index/animating-worlds",
-            "sort_key": 1797984000.0
-          },
-          {
-            "source": "OpenAI",
-            "date": "2026-12-23",
-            "title": "A Sonnet for Another Machine",
-            "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-            "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-            "sort_key": 1797984000.0
-          }
-        ],
+        "items": [],
         "source_status": {
           "OpenAI": {
             "ok": true,
-            "count": 2
+            "count": 0
           },
           "NVIDIA": {
             "ok": true,
